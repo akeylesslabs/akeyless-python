@@ -22,7 +22,7 @@ VERSION = "5.0.45"
 # prerequisite: setuptools
 # http://pypi.python.org/pypi/setuptools
 
-REQUIRES = ["urllib3 >= 2.1.0", "six >= 1.10", "certifi", "python-dateutil", "psutil >= 7.0.0"]
+REQUIRES = ["urllib3 >= 1.25.3", "six >= 1.10", "certifi", "python-dateutil", "psutil >= 7.0.0"]
 
 setup(
     name=NAME,
