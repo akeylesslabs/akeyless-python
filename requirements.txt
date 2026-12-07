@@ -4,6 +4,6 @@ six >= 1.17.0
 python_dateutil >= 2.9.0
 setuptools >= 78.1.0
 urllib3 >= 2.1.0
-psutil >= 7.0.0
+psutil >= 7.2.2
 tox >= 4.25.0
 pluggy >= 1.5
