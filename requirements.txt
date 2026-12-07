@@ -6,4 +6,4 @@ setuptools >= 78.1.0
 urllib3 >= 2.1.0
 psutil >= 7.0.0
 tox >= 4.25.0
-pluggy >= 1.5
+pluggy >= 1.7.0
