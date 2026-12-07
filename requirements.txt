@@ -1,4 +1,4 @@
-certifi >= 2025.1.31
+certifi >= 2026.11.20
 future; python_version<="2.7"
 six >= 1.17.0
 python_dateutil >= 2.9.0
