@@ -4,6 +4,7 @@ F5BigIpTargetDetails defines details related to connecting to an F5 BIG-IP appli
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **password** | **str** | F5 password | [optional] 
 **url** | **str** | F5 BIG-IP management URL | [optional] 
 **username** | **str** | F5 username with permission to manage certificates / users | [optional] 

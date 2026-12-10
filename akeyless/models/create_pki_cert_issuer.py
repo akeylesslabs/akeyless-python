@@ -76,8 +76,10 @@ class CreatePKICertIssuer(object):
         'postal_code': 'str',
         'protect_certificates': 'bool',
         'province': 'str',
+        'scep_azure_target': 'str',
         'scep_challenge_type': 'str',
         'scep_password': 'str',
+        'scep_ra_key_name': 'str',
         'scheduled_renew': 'int',
         'server_flag': 'bool',
         'signer_key_name': 'str',
@@ -132,8 +134,10 @@ class CreatePKICertIssuer(object):
         'postal_code': 'postal-code',
         'protect_certificates': 'protect-certificates',
         'province': 'province',
+        'scep_azure_target': 'scep-azure-target',
         'scep_challenge_type': 'scep-challenge-type',
         'scep_password': 'scep-password',
+        'scep_ra_key_name': 'scep-ra-key-name',
         'scheduled_renew': 'scheduled-renew',
         'server_flag': 'server-flag',
         'signer_key_name': 'signer-key-name',
@@ -145,7 +149,7 @@ class CreatePKICertIssuer(object):
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, allow_any_name=None, allow_copy_ext_from_csr=None, allow_subdomains=None, allowed_domains=None, allowed_extra_extensions=None, allowed_ip_sans=None, allowed_uri_sans=None, auto_renew=None, basic_constraints=None, ca_target=None, client_flag=None, code_signing_flag=None, country=None, create_private_crl=None, create_private_ocsp=None, create_public_crl=None, create_public_ocsp=None, critical_key_usage='true', delete_protection=None, description=None, destination_path=None, disable_wildcards=None, enable_acme=None, enable_scep=None, expiration_event_in=None, gw_cluster_url=None, is_ca=None, item_custom_fields=None, json=False, key_usage='DigitalSignature,KeyAgreement,KeyEncipherment', locality=None, max_path_len=-1, metadata=None, name=None, not_enforce_hostnames=None, not_require_cn=None, ocsp_ttl=None, organizational_units=None, organizations=None, postal_code=None, protect_certificates=None, province=None, scep_challenge_type=None, scep_password=None, scheduled_renew=None, server_flag=None, signer_key_name=None, split_certificate_chain=None, street_address=None, tag=None, token=None, ttl=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, allow_any_name=None, allow_copy_ext_from_csr=None, allow_subdomains=None, allowed_domains=None, allowed_extra_extensions=None, allowed_ip_sans=None, allowed_uri_sans=None, auto_renew=None, basic_constraints=None, ca_target=None, client_flag=None, code_signing_flag=None, country=None, create_private_crl=None, create_private_ocsp=None, create_public_crl=None, create_public_ocsp=None, critical_key_usage='true', delete_protection=None, description=None, destination_path=None, disable_wildcards=None, enable_acme=None, enable_scep=None, expiration_event_in=None, gw_cluster_url=None, is_ca=None, item_custom_fields=None, json=False, key_usage='DigitalSignature,KeyAgreement,KeyEncipherment', locality=None, max_path_len=-1, metadata=None, name=None, not_enforce_hostnames=None, not_require_cn=None, ocsp_ttl=None, organizational_units=None, organizations=None, postal_code=None, protect_certificates=None, province=None, scep_azure_target=None, scep_challenge_type=None, scep_password=None, scep_ra_key_name=None, scheduled_renew=None, server_flag=None, signer_key_name=None, split_certificate_chain=None, street_address=None, tag=None, token=None, ttl=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """CreatePKICertIssuer - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -193,8 +197,10 @@ class CreatePKICertIssuer(object):
         self._postal_code = None
         self._protect_certificates = None
         self._province = None
+        self._scep_azure_target = None
         self._scep_challenge_type = None
         self._scep_password = None
+        self._scep_ra_key_name = None
         self._scheduled_renew = None
         self._server_flag = None
         self._signer_key_name = None
@@ -252,8 +258,7 @@ class CreatePKICertIssuer(object):
             self.disable_wildcards = disable_wildcards
         if enable_acme is not None:
             self.enable_acme = enable_acme
-        if enable_scep is not None:
-            self.enable_scep = enable_scep
+        self.enable_scep = enable_scep
         if expiration_event_in is not None:
             self.expiration_event_in = expiration_event_in
         if gw_cluster_url is not None:
@@ -289,10 +294,14 @@ class CreatePKICertIssuer(object):
             self.protect_certificates = protect_certificates
         if province is not None:
             self.province = province
+        if scep_azure_target is not None:
+            self.scep_azure_target = scep_azure_target
         if scep_challenge_type is not None:
             self.scep_challenge_type = scep_challenge_type
         if scep_password is not None:
             self.scep_password = scep_password
+        if scep_ra_key_name is not None:
+            self.scep_ra_key_name = scep_ra_key_name
         if scheduled_renew is not None:
             self.scheduled_renew = scheduled_renew
         if server_flag is not None:
@@ -775,7 +784,7 @@ class CreatePKICertIssuer(object):
     def destination_path(self):
         """Gets the destination_path of this CreatePKICertIssuer.  # noqa: E501
 
-        A path in which to save generated certificates  # noqa: E501
+        A path in which to save generated certificates. SCEP-issued certificates are never stored.  # noqa: E501
 
         :return: The destination_path of this CreatePKICertIssuer.  # noqa: E501
         :rtype: str
@@ -786,7 +795,7 @@ class CreatePKICertIssuer(object):
     def destination_path(self, destination_path):
         """Sets the destination_path of this CreatePKICertIssuer.
 
-        A path in which to save generated certificates  # noqa: E501
+        A path in which to save generated certificates. SCEP-issued certificates are never stored.  # noqa: E501
 
         :param destination_path: The destination_path of this CreatePKICertIssuer.  # noqa: E501
         :type: str
@@ -1280,10 +1289,33 @@ class CreatePKICertIssuer(object):
         self._province = province
 
     @property
+    def scep_azure_target(self):
+        """Gets the scep_azure_target of this CreatePKICertIssuer.  # noqa: E501
+
+        Existing Azure target to associate in dynamic mode  # noqa: E501
+
+        :return: The scep_azure_target of this CreatePKICertIssuer.  # noqa: E501
+        :rtype: str
+        """
+        return self._scep_azure_target
+
+    @scep_azure_target.setter
+    def scep_azure_target(self, scep_azure_target):
+        """Sets the scep_azure_target of this CreatePKICertIssuer.
+
+        Existing Azure target to associate in dynamic mode  # noqa: E501
+
+        :param scep_azure_target: The scep_azure_target of this CreatePKICertIssuer.  # noqa: E501
+        :type: str
+        """
+
+        self._scep_azure_target = scep_azure_target
+
+    @property
     def scep_challenge_type(self):
         """Gets the scep_challenge_type of this CreatePKICertIssuer.  # noqa: E501
 
-        SCEP challenge type. Only static is supported in this stage  # noqa: E501
+        SCEP challenge type. Supported values: static and dynamic  # noqa: E501
 
         :return: The scep_challenge_type of this CreatePKICertIssuer.  # noqa: E501
         :rtype: str
@@ -1294,7 +1326,7 @@ class CreatePKICertIssuer(object):
     def scep_challenge_type(self, scep_challenge_type):
         """Sets the scep_challenge_type of this CreatePKICertIssuer.
 
-        SCEP challenge type. Only static is supported in this stage  # noqa: E501
+        SCEP challenge type. Supported values: static and dynamic  # noqa: E501
 
         :param scep_challenge_type: The scep_challenge_type of this CreatePKICertIssuer.  # noqa: E501
         :type: str
@@ -1324,6 +1356,29 @@ class CreatePKICertIssuer(object):
         """
 
         self._scep_password = scep_password
+
+    @property
+    def scep_ra_key_name(self):
+        """Gets the scep_ra_key_name of this CreatePKICertIssuer.  # noqa: E501
+
+        SCEP RA key name (intune mode only)  # noqa: E501
+
+        :return: The scep_ra_key_name of this CreatePKICertIssuer.  # noqa: E501
+        :rtype: str
+        """
+        return self._scep_ra_key_name
+
+    @scep_ra_key_name.setter
+    def scep_ra_key_name(self, scep_ra_key_name):
+        """Sets the scep_ra_key_name of this CreatePKICertIssuer.
+
+        SCEP RA key name (intune mode only)  # noqa: E501
+
+        :param scep_ra_key_name: The scep_ra_key_name of this CreatePKICertIssuer.  # noqa: E501
+        :type: str
+        """
+
+        self._scep_ra_key_name = scep_ra_key_name
 
     @property
     def scheduled_renew(self):

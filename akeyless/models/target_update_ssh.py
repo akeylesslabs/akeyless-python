@@ -34,6 +34,7 @@ class TargetUpdateSsh(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_field': 'dict(str, str)',
         'delete_protection': 'str',
         'description': 'str',
         'host': 'str',
@@ -56,6 +57,7 @@ class TargetUpdateSsh(object):
     }
 
     attribute_map = {
+        'custom_field': 'custom-field',
         'delete_protection': 'delete_protection',
         'description': 'description',
         'host': 'host',
@@ -77,12 +79,13 @@ class TargetUpdateSsh(object):
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, delete_protection=None, description=None, host=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, port='22', private_key=None, private_key_password=None, rotate_on_unlock=None, ssh_password=None, ssh_username=None, token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_field=None, delete_protection=None, description=None, host=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, port='22', private_key=None, private_key_password=None, rotate_on_unlock=None, ssh_password=None, ssh_username=None, token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """TargetUpdateSsh - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_field = None
         self._delete_protection = None
         self._description = None
         self._host = None
@@ -104,6 +107,8 @@ class TargetUpdateSsh(object):
         self._uid_token = None
         self.discriminator = None
 
+        if custom_field is not None:
+            self.custom_field = custom_field
         if delete_protection is not None:
             self.delete_protection = delete_protection
         if description is not None:
@@ -141,6 +146,29 @@ class TargetUpdateSsh(object):
             self.token = token
         if uid_token is not None:
             self.uid_token = uid_token
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this TargetUpdateSsh.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this TargetUpdateSsh.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this TargetUpdateSsh.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this TargetUpdateSsh.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def delete_protection(self):

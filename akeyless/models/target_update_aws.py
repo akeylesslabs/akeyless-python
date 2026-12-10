@@ -36,6 +36,7 @@ class TargetUpdateAws(object):
     openapi_types = {
         'access_key': 'str',
         'access_key_id': 'str',
+        'custom_field': 'dict(str, str)',
         'delete_protection': 'str',
         'description': 'str',
         'generate_external_id': 'bool',
@@ -59,6 +60,7 @@ class TargetUpdateAws(object):
     attribute_map = {
         'access_key': 'access-key',
         'access_key_id': 'access-key-id',
+        'custom_field': 'custom-field',
         'delete_protection': 'delete_protection',
         'description': 'description',
         'generate_external_id': 'generate-external-id',
@@ -79,7 +81,7 @@ class TargetUpdateAws(object):
         'use_gw_cloud_identity': 'use-gw-cloud-identity'
     }
 
-    def __init__(self, access_key=None, access_key_id=None, delete_protection=None, description=None, generate_external_id=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, region='us-east-2', role_arn=None, rotate_on_unlock=None, session_token=None, token=None, uid_token=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_key=None, access_key_id=None, custom_field=None, delete_protection=None, description=None, generate_external_id=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, region='us-east-2', role_arn=None, rotate_on_unlock=None, session_token=None, token=None, uid_token=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
         """TargetUpdateAws - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -87,6 +89,7 @@ class TargetUpdateAws(object):
 
         self._access_key = None
         self._access_key_id = None
+        self._custom_field = None
         self._delete_protection = None
         self._description = None
         self._generate_external_id = None
@@ -109,6 +112,8 @@ class TargetUpdateAws(object):
 
         self.access_key = access_key
         self.access_key_id = access_key_id
+        if custom_field is not None:
+            self.custom_field = custom_field
         if delete_protection is not None:
             self.delete_protection = delete_protection
         if description is not None:
@@ -194,6 +199,29 @@ class TargetUpdateAws(object):
             raise ValueError("Invalid value for `access_key_id`, must not be `None`")  # noqa: E501
 
         self._access_key_id = access_key_id
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this TargetUpdateAws.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this TargetUpdateAws.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this TargetUpdateAws.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this TargetUpdateAws.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def delete_protection(self):

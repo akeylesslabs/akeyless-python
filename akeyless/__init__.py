@@ -15,7 +15,7 @@
 
 from __future__ import absolute_import
 
-__version__ = "5.0.45"
+__version__ = "5.0.46"
 
 # import apis into sdk package
 from akeyless.api.v2_api import V2Api
@@ -29,7 +29,9 @@ from akeyless.exceptions import ApiValueError
 from akeyless.exceptions import ApiKeyError
 from akeyless.exceptions import ApiException
 # import models into sdk package
+from akeyless.models.ai_connector_output import AIConnectorOutput
 from akeyless.models.api_key_access_rules import APIKeyAccessRules
+from akeyless.models.ara_allowed_hosts import ARAAllowedHosts
 from akeyless.models.aws_gateway_cloud_identity_external_id_opt import AWSGatewayCloudIdentityExternalIdOpt
 from akeyless.models.awsiam_access_rules import AWSIAMAccessRules
 from akeyless.models.aws_payload import AWSPayload
@@ -55,6 +57,9 @@ from akeyless.models.admins_config_part import AdminsConfigPart
 from akeyless.models.aerospike_target_details import AerospikeTargetDetails
 from akeyless.models.agentic_rule import AgenticRule
 from akeyless.models.agentic_rules import AgenticRules
+from akeyless.models.ai_connector_add import AiConnectorAdd
+from akeyless.models.ai_connector_list import AiConnectorList
+from akeyless.models.ai_connector_remove import AiConnectorRemove
 from akeyless.models.ai_insights_config_part import AiInsightsConfigPart
 from akeyless.models.ai_insights_setting import AiInsightsSetting
 from akeyless.models.ai_model_entry import AiModelEntry
@@ -688,6 +693,7 @@ from akeyless.models.generate_csr import GenerateCsr
 from akeyless.models.generate_csr_output import GenerateCsrOutput
 from akeyless.models.generate_intermediate_ca import GenerateIntermediateCA
 from akeyless.models.generate_intermediate_ca_output import GenerateIntermediateCAOutput
+from akeyless.models.generic_acme_target_details import GenericACMETargetDetails
 from akeyless.models.get_account_settings import GetAccountSettings
 from akeyless.models.get_account_settings_command_output import GetAccountSettingsCommandOutput
 from akeyless.models.get_analytics_data import GetAnalyticsData
@@ -889,6 +895,7 @@ from akeyless.models.okta_target_details import OktaTargetDetails
 from akeyless.models.one_password_migration import OnePasswordMigration
 from akeyless.models.one_password_payload import OnePasswordPayload
 from akeyless.models.open_ai_target_details import OpenAITargetDetails
+from akeyless.models.oracle_standby_details import OracleStandbyDetails
 from akeyless.models.pki_certificate_issue_details import PKICertificateIssueDetails
 from akeyless.models.password_breach_info import PasswordBreachInfo
 from akeyless.models.password_expiration_info import PasswordExpirationInfo
@@ -1088,6 +1095,7 @@ from akeyless.models.target_create_eks import TargetCreateEks
 from akeyless.models.target_create_f5_big_ip import TargetCreateF5BigIp
 from akeyless.models.target_create_gcp import TargetCreateGcp
 from akeyless.models.target_create_gemini import TargetCreateGemini
+from akeyless.models.target_create_generic_acme import TargetCreateGenericACME
 from akeyless.models.target_create_github import TargetCreateGithub
 from akeyless.models.target_create_gitlab import TargetCreateGitlab
 from akeyless.models.target_create_gke import TargetCreateGke
@@ -1141,6 +1149,7 @@ from akeyless.models.target_update_eks import TargetUpdateEks
 from akeyless.models.target_update_f5_big_ip import TargetUpdateF5BigIp
 from akeyless.models.target_update_gcp import TargetUpdateGcp
 from akeyless.models.target_update_gemini import TargetUpdateGemini
+from akeyless.models.target_update_generic_acme import TargetUpdateGenericACME
 from akeyless.models.target_update_github import TargetUpdateGithub
 from akeyless.models.target_update_gitlab import TargetUpdateGitlab
 from akeyless.models.target_update_gke import TargetUpdateGke

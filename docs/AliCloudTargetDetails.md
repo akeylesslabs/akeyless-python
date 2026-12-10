@@ -5,6 +5,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **access_key** | **str** |  | [optional] 
 **access_key_id** | **str** |  | [optional] 
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **gw_cloud_identity_external_id_opt** | [**AWSGatewayCloudIdentityExternalIdOpt**](AWSGatewayCloudIdentityExternalIdOpt.md) |  | [optional] 
 **region** | **str** |  | [optional] 
 **session_token** | **str** |  | [optional] 

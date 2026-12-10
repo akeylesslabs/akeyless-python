@@ -35,6 +35,7 @@ class BastionConfigReplyObj(object):
     """
     openapi_types = {
         'cluster_id': 'str',
+        'deployment_locked': 'list[str]',
         'desktop_app': 'SraDesktopAppConf',
         'gator_cluster_id': 'int',
         '_global': 'BastionGlobalConf',
@@ -44,6 +45,7 @@ class BastionConfigReplyObj(object):
 
     attribute_map = {
         'cluster_id': 'cluster_id',
+        'deployment_locked': 'deployment_locked',
         'desktop_app': 'desktop_app',
         'gator_cluster_id': 'gator_cluster_id',
         '_global': 'global',
@@ -51,13 +53,14 @@ class BastionConfigReplyObj(object):
         'web_bastion': 'web_bastion'
     }
 
-    def __init__(self, cluster_id=None, desktop_app=None, gator_cluster_id=None, _global=None, ssh_bastion=None, web_bastion=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, cluster_id=None, deployment_locked=None, desktop_app=None, gator_cluster_id=None, _global=None, ssh_bastion=None, web_bastion=None, local_vars_configuration=None):  # noqa: E501
         """BastionConfigReplyObj - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._cluster_id = None
+        self._deployment_locked = None
         self._desktop_app = None
         self._gator_cluster_id = None
         self.__global = None
@@ -67,6 +70,8 @@ class BastionConfigReplyObj(object):
 
         if cluster_id is not None:
             self.cluster_id = cluster_id
+        if deployment_locked is not None:
+            self.deployment_locked = deployment_locked
         if desktop_app is not None:
             self.desktop_app = desktop_app
         if gator_cluster_id is not None:
@@ -98,6 +103,29 @@ class BastionConfigReplyObj(object):
         """
 
         self._cluster_id = cluster_id
+
+    @property
+    def deployment_locked(self):
+        """Gets the deployment_locked of this BastionConfigReplyObj.  # noqa: E501
+
+        Remote Access settings that a bastion's deployment configuration fixes, as paths in this config, shown read only. Ignored on update  # noqa: E501
+
+        :return: The deployment_locked of this BastionConfigReplyObj.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._deployment_locked
+
+    @deployment_locked.setter
+    def deployment_locked(self, deployment_locked):
+        """Sets the deployment_locked of this BastionConfigReplyObj.
+
+        Remote Access settings that a bastion's deployment configuration fixes, as paths in this config, shown read only. Ignored on update  # noqa: E501
+
+        :param deployment_locked: The deployment_locked of this BastionConfigReplyObj.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._deployment_locked = deployment_locked
 
     @property
     def desktop_app(self):

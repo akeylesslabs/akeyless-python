@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **azure_tenant_id** | **str** |  | [optional] 
 **azure_username** | **str** |  | [optional] 
 **connection_type** | **str** |  | [optional] 
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **expiration_date** | **datetime** |  | [optional] 
 **grace_rotated_secret_key** | **str** |  | [optional] 
 **use_gw_cloud_identity** | **bool** |  | [optional] 

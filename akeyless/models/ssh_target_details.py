@@ -35,6 +35,7 @@ class SSHTargetDetails(object):
     """
     openapi_types = {
         'auth_type': 'str',
+        'custom_fields': 'dict(str, str)',
         'host': 'str',
         'password': 'str',
         'port': 'str',
@@ -45,6 +46,7 @@ class SSHTargetDetails(object):
 
     attribute_map = {
         'auth_type': 'auth_type',
+        'custom_fields': 'custom_fields',
         'host': 'host',
         'password': 'password',
         'port': 'port',
@@ -53,13 +55,14 @@ class SSHTargetDetails(object):
         'username': 'username'
     }
 
-    def __init__(self, auth_type=None, host=None, password=None, port=None, private_key=None, private_key_password=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, auth_type=None, custom_fields=None, host=None, password=None, port=None, private_key=None, private_key_password=None, username=None, local_vars_configuration=None):  # noqa: E501
         """SSHTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._auth_type = None
+        self._custom_fields = None
         self._host = None
         self._password = None
         self._port = None
@@ -70,6 +73,8 @@ class SSHTargetDetails(object):
 
         if auth_type is not None:
             self.auth_type = auth_type
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if host is not None:
             self.host = host
         if password is not None:
@@ -105,6 +110,27 @@ class SSHTargetDetails(object):
         """
 
         self._auth_type = auth_type
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this SSHTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this SSHTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this SSHTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this SSHTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def host(self):

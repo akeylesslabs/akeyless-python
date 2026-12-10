@@ -3,6 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**azure_target_id** | **int** |  | [optional] 
 **client** | **str** |  | [optional] 
 **name** | **str** |  | [optional] 
 **secret** | **str** |  | [optional] 

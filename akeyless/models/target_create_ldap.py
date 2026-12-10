@@ -36,6 +36,7 @@ class TargetCreateLdap(object):
     openapi_types = {
         'bind_dn': 'str',
         'bind_dn_password': 'str',
+        'custom_field': 'dict(str, str)',
         'delete_protection': 'str',
         'description': 'str',
         'json': 'bool',
@@ -57,6 +58,7 @@ class TargetCreateLdap(object):
     attribute_map = {
         'bind_dn': 'bind-dn',
         'bind_dn_password': 'bind-dn-password',
+        'custom_field': 'custom-field',
         'delete_protection': 'delete_protection',
         'description': 'description',
         'json': 'json',
@@ -75,7 +77,7 @@ class TargetCreateLdap(object):
         'username': 'username'
     }
 
-    def __init__(self, bind_dn=None, bind_dn_password=None, delete_protection=None, description=None, json=False, key=None, ldap_ca_cert=None, ldap_url=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, rotate_on_unlock=None, server_type='OpenLDAP', token=None, token_expiration=None, uid_token=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, bind_dn=None, bind_dn_password=None, custom_field=None, delete_protection=None, description=None, json=False, key=None, ldap_ca_cert=None, ldap_url=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, rotate_on_unlock=None, server_type='OpenLDAP', token=None, token_expiration=None, uid_token=None, username=None, local_vars_configuration=None):  # noqa: E501
         """TargetCreateLdap - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -83,6 +85,7 @@ class TargetCreateLdap(object):
 
         self._bind_dn = None
         self._bind_dn_password = None
+        self._custom_field = None
         self._delete_protection = None
         self._description = None
         self._json = None
@@ -103,6 +106,8 @@ class TargetCreateLdap(object):
 
         self.bind_dn = bind_dn
         self.bind_dn_password = bind_dn_password
+        if custom_field is not None:
+            self.custom_field = custom_field
         if delete_protection is not None:
             self.delete_protection = delete_protection
         if description is not None:
@@ -183,6 +188,29 @@ class TargetCreateLdap(object):
             raise ValueError("Invalid value for `bind_dn_password`, must not be `None`")  # noqa: E501
 
         self._bind_dn_password = bind_dn_password
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this TargetCreateLdap.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this TargetCreateLdap.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this TargetCreateLdap.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this TargetCreateLdap.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def delete_protection(self):

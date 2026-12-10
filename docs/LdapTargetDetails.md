@@ -4,6 +4,7 @@ LdapTargetDetails
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **implementation_type** | **str** |  | [optional] 
 **ldap_audience** | **str** |  | [optional] 
 **ldap_bind_dn** | **str** |  | [optional] 

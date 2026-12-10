@@ -36,6 +36,7 @@ class TargetUpdateAnthropic(object):
     openapi_types = {
         'anthropic_url': 'str',
         'api_key': 'str',
+        'compliance_key': 'str',
         'delete_protection': 'str',
         'description': 'str',
         'json': 'bool',
@@ -62,6 +63,7 @@ class TargetUpdateAnthropic(object):
     attribute_map = {
         'anthropic_url': 'anthropic-url',
         'api_key': 'api-key',
+        'compliance_key': 'compliance-key',
         'delete_protection': 'delete_protection',
         'description': 'description',
         'json': 'json',
@@ -85,7 +87,7 @@ class TargetUpdateAnthropic(object):
         'wif_workspace_id': 'wif-workspace-id'
     }
 
-    def __init__(self, anthropic_url='https://api.anthropic.com', api_key=None, delete_protection=None, description='default_comment', json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_comment='default_comment', new_name=None, rotate_on_unlock=None, token=None, uid_token=None, use_gw_cloud_identity=None, wif_azure_audience=None, wif_federation_rule_id=None, wif_identity_token_source=None, wif_organization_id=None, wif_service_account_id=None, wif_workspace_id=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, anthropic_url='https://api.anthropic.com', api_key=None, compliance_key=None, delete_protection=None, description='default_comment', json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_comment='default_comment', new_name=None, rotate_on_unlock=None, token=None, uid_token=None, use_gw_cloud_identity=None, wif_azure_audience=None, wif_federation_rule_id=None, wif_identity_token_source=None, wif_organization_id=None, wif_service_account_id=None, wif_workspace_id=None, local_vars_configuration=None):  # noqa: E501
         """TargetUpdateAnthropic - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -93,6 +95,7 @@ class TargetUpdateAnthropic(object):
 
         self._anthropic_url = None
         self._api_key = None
+        self._compliance_key = None
         self._delete_protection = None
         self._description = None
         self._json = None
@@ -120,6 +123,8 @@ class TargetUpdateAnthropic(object):
             self.anthropic_url = anthropic_url
         if api_key is not None:
             self.api_key = api_key
+        if compliance_key is not None:
+            self.compliance_key = compliance_key
         if delete_protection is not None:
             self.delete_protection = delete_protection
         if description is not None:
@@ -207,6 +212,29 @@ class TargetUpdateAnthropic(object):
         """
 
         self._api_key = api_key
+
+    @property
+    def compliance_key(self):
+        """Gets the compliance_key of this TargetUpdateAnthropic.  # noqa: E501
+
+        Optional Compliance key for ISI scanning, next to the API key or the Gateway cloud identity  # noqa: E501
+
+        :return: The compliance_key of this TargetUpdateAnthropic.  # noqa: E501
+        :rtype: str
+        """
+        return self._compliance_key
+
+    @compliance_key.setter
+    def compliance_key(self, compliance_key):
+        """Sets the compliance_key of this TargetUpdateAnthropic.
+
+        Optional Compliance key for ISI scanning, next to the API key or the Gateway cloud identity  # noqa: E501
+
+        :param compliance_key: The compliance_key of this TargetUpdateAnthropic.  # noqa: E501
+        :type: str
+        """
+
+        self._compliance_key = compliance_key
 
     @property
     def delete_protection(self):
@@ -605,7 +633,7 @@ class TargetUpdateAnthropic(object):
     def wif_identity_token_source(self):
         """Gets the wif_identity_token_source of this TargetUpdateAnthropic.  # noqa: E501
 
-        Where the Gateway reads its identity token: file (default), gcp, aws or azure  # noqa: E501
+        Where the Gateway reads its identity token: file (default), kubernetes, gcp, aws or azure  # noqa: E501
 
         :return: The wif_identity_token_source of this TargetUpdateAnthropic.  # noqa: E501
         :rtype: str
@@ -616,7 +644,7 @@ class TargetUpdateAnthropic(object):
     def wif_identity_token_source(self, wif_identity_token_source):
         """Sets the wif_identity_token_source of this TargetUpdateAnthropic.
 
-        Where the Gateway reads its identity token: file (default), gcp, aws or azure  # noqa: E501
+        Where the Gateway reads its identity token: file (default), kubernetes, gcp, aws or azure  # noqa: E501
 
         :param wif_identity_token_source: The wif_identity_token_source of this TargetUpdateAnthropic.  # noqa: E501
         :type: str

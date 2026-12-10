@@ -35,6 +35,7 @@ class CreateWebTarget(object):
     """
     openapi_types = {
         'comment': 'str',
+        'custom_field': 'dict(str, str)',
         'description': 'str',
         'json': 'bool',
         'key': 'str',
@@ -50,6 +51,7 @@ class CreateWebTarget(object):
 
     attribute_map = {
         'comment': 'comment',
+        'custom_field': 'custom-field',
         'description': 'description',
         'json': 'json',
         'key': 'key',
@@ -63,13 +65,14 @@ class CreateWebTarget(object):
         'url': 'url'
     }
 
-    def __init__(self, comment=None, description=None, json=False, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, rotate_on_unlock=None, token=None, uid_token=None, url=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, comment=None, custom_field=None, description=None, json=False, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, rotate_on_unlock=None, token=None, uid_token=None, url=None, local_vars_configuration=None):  # noqa: E501
         """CreateWebTarget - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._comment = None
+        self._custom_field = None
         self._description = None
         self._json = None
         self._key = None
@@ -85,6 +88,8 @@ class CreateWebTarget(object):
 
         if comment is not None:
             self.comment = comment
+        if custom_field is not None:
+            self.custom_field = custom_field
         if description is not None:
             self.description = description
         if json is not None:
@@ -129,6 +134,29 @@ class CreateWebTarget(object):
         """
 
         self._comment = comment
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this CreateWebTarget.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this CreateWebTarget.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this CreateWebTarget.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this CreateWebTarget.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def description(self):

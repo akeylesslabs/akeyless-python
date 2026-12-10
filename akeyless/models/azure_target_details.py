@@ -43,6 +43,7 @@ class AzureTargetDetails(object):
         'azure_tenant_id': 'str',
         'azure_username': 'str',
         'connection_type': 'str',
+        'custom_fields': 'dict(str, str)',
         'expiration_date': 'datetime',
         'grace_rotated_secret_key': 'str',
         'use_gw_cloud_identity': 'bool'
@@ -58,12 +59,13 @@ class AzureTargetDetails(object):
         'azure_tenant_id': 'azure_tenant_id',
         'azure_username': 'azure_username',
         'connection_type': 'connection_type',
+        'custom_fields': 'custom_fields',
         'expiration_date': 'expiration_date',
         'grace_rotated_secret_key': 'grace_rotated_secret_key',
         'use_gw_cloud_identity': 'use_gw_cloud_identity'
     }
 
-    def __init__(self, azure_client_id=None, azure_client_secret=None, azure_cloud=None, azure_resource_group_name=None, azure_resource_name=None, azure_subscription_id=None, azure_tenant_id=None, azure_username=None, connection_type=None, expiration_date=None, grace_rotated_secret_key=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, azure_client_id=None, azure_client_secret=None, azure_cloud=None, azure_resource_group_name=None, azure_resource_name=None, azure_subscription_id=None, azure_tenant_id=None, azure_username=None, connection_type=None, custom_fields=None, expiration_date=None, grace_rotated_secret_key=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
         """AzureTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -78,6 +80,7 @@ class AzureTargetDetails(object):
         self._azure_tenant_id = None
         self._azure_username = None
         self._connection_type = None
+        self._custom_fields = None
         self._expiration_date = None
         self._grace_rotated_secret_key = None
         self._use_gw_cloud_identity = None
@@ -101,6 +104,8 @@ class AzureTargetDetails(object):
             self.azure_username = azure_username
         if connection_type is not None:
             self.connection_type = connection_type
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if expiration_date is not None:
             self.expiration_date = expiration_date
         if grace_rotated_secret_key is not None:
@@ -296,6 +301,27 @@ class AzureTargetDetails(object):
         """
 
         self._connection_type = connection_type
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this AzureTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this AzureTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this AzureTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this AzureTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def expiration_date(self):

@@ -45,6 +45,8 @@ class GenerateIntermediateCA(object):
         'max_path_len': 'int',
         'name': 'str',
         'parent_ca_name': 'str',
+        'scep_azure_target': 'str',
+        'scep_challenge_type': 'str',
         'scep_password': 'str',
         'split_level': 'int',
         'token': 'str',
@@ -64,6 +66,8 @@ class GenerateIntermediateCA(object):
         'max_path_len': 'max-path-len',
         'name': 'name',
         'parent_ca_name': 'parent-ca-name',
+        'scep_azure_target': 'scep-azure-target',
+        'scep_challenge_type': 'scep-challenge-type',
         'scep_password': 'scep-password',
         'split_level': 'split-level',
         'token': 'token',
@@ -71,7 +75,7 @@ class GenerateIntermediateCA(object):
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, alg=None, allowed_domains=None, common_name=None, delete_protection=None, destination_path=None, enable_scep=None, extended_key_usage='serverauth,clientauth', json=False, max_path_len=0, name=None, parent_ca_name=None, scep_password=None, split_level=3, token=None, ttl=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, alg=None, allowed_domains=None, common_name=None, delete_protection=None, destination_path=None, enable_scep=None, extended_key_usage='serverauth,clientauth', json=False, max_path_len=0, name=None, parent_ca_name=None, scep_azure_target=None, scep_challenge_type=None, scep_password=None, split_level=3, token=None, ttl=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """GenerateIntermediateCA - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -88,6 +92,8 @@ class GenerateIntermediateCA(object):
         self._max_path_len = None
         self._name = None
         self._parent_ca_name = None
+        self._scep_azure_target = None
+        self._scep_challenge_type = None
         self._scep_password = None
         self._split_level = None
         self._token = None
@@ -116,6 +122,10 @@ class GenerateIntermediateCA(object):
         self.name = name
         if parent_ca_name is not None:
             self.parent_ca_name = parent_ca_name
+        if scep_azure_target is not None:
+            self.scep_azure_target = scep_azure_target
+        if scep_challenge_type is not None:
+            self.scep_challenge_type = scep_challenge_type
         if scep_password is not None:
             self.scep_password = scep_password
         if split_level is not None:
@@ -221,7 +231,7 @@ class GenerateIntermediateCA(object):
     def destination_path(self):
         """Gets the destination_path of this GenerateIntermediateCA.  # noqa: E501
 
-        Destination path for SCEP-issued leaf certificates. Not derived from the CA certificate item path.  # noqa: E501
+        Optional destination path, used only when SCEP is provisioned, for certificates issued by the new issuer through regular PKI issuance. SCEP-issued certificates are never stored. Not derived from the CA certificate item path.  # noqa: E501
 
         :return: The destination_path of this GenerateIntermediateCA.  # noqa: E501
         :rtype: str
@@ -232,7 +242,7 @@ class GenerateIntermediateCA(object):
     def destination_path(self, destination_path):
         """Sets the destination_path of this GenerateIntermediateCA.
 
-        Destination path for SCEP-issued leaf certificates. Not derived from the CA certificate item path.  # noqa: E501
+        Optional destination path, used only when SCEP is provisioned, for certificates issued by the new issuer through regular PKI issuance. SCEP-issued certificates are never stored. Not derived from the CA certificate item path.  # noqa: E501
 
         :param destination_path: The destination_path of this GenerateIntermediateCA.  # noqa: E501
         :type: str
@@ -244,7 +254,7 @@ class GenerateIntermediateCA(object):
     def enable_scep(self):
         """Gets the enable_scep of this GenerateIntermediateCA.  # noqa: E501
 
-        Enable the fixed SCEP Stage 1 profile  # noqa: E501
+        Enable SCEP issuance for static or dynamic challenge type  # noqa: E501
 
         :return: The enable_scep of this GenerateIntermediateCA.  # noqa: E501
         :rtype: bool
@@ -255,7 +265,7 @@ class GenerateIntermediateCA(object):
     def enable_scep(self, enable_scep):
         """Sets the enable_scep of this GenerateIntermediateCA.
 
-        Enable the fixed SCEP Stage 1 profile  # noqa: E501
+        Enable SCEP issuance for static or dynamic challenge type  # noqa: E501
 
         :param enable_scep: The enable_scep of this GenerateIntermediateCA.  # noqa: E501
         :type: bool
@@ -381,10 +391,56 @@ class GenerateIntermediateCA(object):
         self._parent_ca_name = parent_ca_name
 
     @property
+    def scep_azure_target(self):
+        """Gets the scep_azure_target of this GenerateIntermediateCA.  # noqa: E501
+
+        Existing Azure target to associate for dynamic SCEP mode  # noqa: E501
+
+        :return: The scep_azure_target of this GenerateIntermediateCA.  # noqa: E501
+        :rtype: str
+        """
+        return self._scep_azure_target
+
+    @scep_azure_target.setter
+    def scep_azure_target(self, scep_azure_target):
+        """Sets the scep_azure_target of this GenerateIntermediateCA.
+
+        Existing Azure target to associate for dynamic SCEP mode  # noqa: E501
+
+        :param scep_azure_target: The scep_azure_target of this GenerateIntermediateCA.  # noqa: E501
+        :type: str
+        """
+
+        self._scep_azure_target = scep_azure_target
+
+    @property
+    def scep_challenge_type(self):
+        """Gets the scep_challenge_type of this GenerateIntermediateCA.  # noqa: E501
+
+        SCEP challenge type. Supported values: static and dynamic  # noqa: E501
+
+        :return: The scep_challenge_type of this GenerateIntermediateCA.  # noqa: E501
+        :rtype: str
+        """
+        return self._scep_challenge_type
+
+    @scep_challenge_type.setter
+    def scep_challenge_type(self, scep_challenge_type):
+        """Sets the scep_challenge_type of this GenerateIntermediateCA.
+
+        SCEP challenge type. Supported values: static and dynamic  # noqa: E501
+
+        :param scep_challenge_type: The scep_challenge_type of this GenerateIntermediateCA.  # noqa: E501
+        :type: str
+        """
+
+        self._scep_challenge_type = scep_challenge_type
+
+    @property
     def scep_password(self):
         """Gets the scep_password of this GenerateIntermediateCA.  # noqa: E501
 
-        SCEP static challenge password. Request-only; never returned  # noqa: E501
+        SCEP static challenge password. Request-only; never returned. Not allowed for intune.  # noqa: E501
 
         :return: The scep_password of this GenerateIntermediateCA.  # noqa: E501
         :rtype: str
@@ -395,7 +451,7 @@ class GenerateIntermediateCA(object):
     def scep_password(self, scep_password):
         """Sets the scep_password of this GenerateIntermediateCA.
 
-        SCEP static challenge password. Request-only; never returned  # noqa: E501
+        SCEP static challenge password. Request-only; never returned. Not allowed for intune.  # noqa: E501
 
         :param scep_password: The scep_password of this GenerateIntermediateCA.  # noqa: E501
         :type: str

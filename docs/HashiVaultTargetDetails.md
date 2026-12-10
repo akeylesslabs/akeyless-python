@@ -4,6 +4,7 @@ HashiVaultTargetDetails
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **vault_namespaces** | **str** |  | [optional] 
 **vault_token** | **str** |  | [optional] 
 **vault_url** | **str** |  | [optional] 

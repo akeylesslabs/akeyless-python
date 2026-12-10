@@ -36,6 +36,7 @@ class SplunkTargetDetails(object):
     openapi_types = {
         'audience': 'str',
         'auth_mode': 'str',
+        'custom_fields': 'dict(str, str)',
         'password': 'str',
         'splunk_payload': 'SplunkPayload',
         'splunk_url': 'str',
@@ -48,6 +49,7 @@ class SplunkTargetDetails(object):
     attribute_map = {
         'audience': 'audience',
         'auth_mode': 'auth_mode',
+        'custom_fields': 'custom_fields',
         'password': 'password',
         'splunk_payload': 'splunk_payload',
         'splunk_url': 'splunk_url',
@@ -57,7 +59,7 @@ class SplunkTargetDetails(object):
         'username': 'username'
     }
 
-    def __init__(self, audience=None, auth_mode=None, password=None, splunk_payload=None, splunk_url=None, token=None, token_owner=None, use_tls=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, audience=None, auth_mode=None, custom_fields=None, password=None, splunk_payload=None, splunk_url=None, token=None, token_owner=None, use_tls=None, username=None, local_vars_configuration=None):  # noqa: E501
         """SplunkTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -65,6 +67,7 @@ class SplunkTargetDetails(object):
 
         self._audience = None
         self._auth_mode = None
+        self._custom_fields = None
         self._password = None
         self._splunk_payload = None
         self._splunk_url = None
@@ -78,6 +81,8 @@ class SplunkTargetDetails(object):
             self.audience = audience
         if auth_mode is not None:
             self.auth_mode = auth_mode
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if password is not None:
             self.password = password
         if splunk_payload is not None:
@@ -138,6 +143,27 @@ class SplunkTargetDetails(object):
         """
 
         self._auth_mode = auth_mode
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this SplunkTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this SplunkTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this SplunkTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this SplunkTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def password(self):

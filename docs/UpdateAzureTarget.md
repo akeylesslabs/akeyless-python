@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **client_secret** | **str** | Azure client secret | [optional] 
 **comment** | **str** | Deprecated - use description | [optional] 
 **connection_type** | **str** | Type of connection [credentials/cloud-identity] | [optional] [default to 'credentials']
+**custom_field** | **dict(str, str)** | Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1&#x3D;value1 -c fieldName2&#x3D;value2 | [optional] 
 **description** | **str** | Description of the object | [optional] 
 **json** | **bool** | Set output format to JSON | [optional] [default to False]
 **keep_prev_version** | **str** | Whether to keep previous version [true/false]. If not set, use default according to account settings | [optional] 

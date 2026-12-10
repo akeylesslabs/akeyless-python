@@ -36,6 +36,7 @@ class ListItems(object):
     openapi_types = {
         'accessibility': 'str',
         'advanced_filter': 'str',
+        'ai_connector_only': 'bool',
         'ara_only': 'bool',
         'auto_pagination': 'str',
         'current_folder': 'bool',
@@ -56,6 +57,7 @@ class ListItems(object):
     attribute_map = {
         'accessibility': 'accessibility',
         'advanced_filter': 'advanced-filter',
+        'ai_connector_only': 'ai-connector-only',
         'ara_only': 'ara-only',
         'auto_pagination': 'auto-pagination',
         'current_folder': 'current-folder',
@@ -73,7 +75,7 @@ class ListItems(object):
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, accessibility='regular', advanced_filter=None, ara_only=False, auto_pagination='enabled', current_folder=False, filter=None, json=False, minimal_view=None, modified_after=None, pagination_token=None, path=None, sra_only=False, sub_types=None, tag=None, token=None, type=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, accessibility='regular', advanced_filter=None, ai_connector_only=False, ara_only=False, auto_pagination='enabled', current_folder=False, filter=None, json=False, minimal_view=None, modified_after=None, pagination_token=None, path=None, sra_only=False, sub_types=None, tag=None, token=None, type=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """ListItems - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -81,6 +83,7 @@ class ListItems(object):
 
         self._accessibility = None
         self._advanced_filter = None
+        self._ai_connector_only = None
         self._ara_only = None
         self._auto_pagination = None
         self._current_folder = None
@@ -102,6 +105,8 @@ class ListItems(object):
             self.accessibility = accessibility
         if advanced_filter is not None:
             self.advanced_filter = advanced_filter
+        if ai_connector_only is not None:
+            self.ai_connector_only = ai_connector_only
         if ara_only is not None:
             self.ara_only = ara_only
         if auto_pagination is not None:
@@ -180,10 +185,33 @@ class ListItems(object):
         self._advanced_filter = advanced_filter
 
     @property
+    def ai_connector_only(self):
+        """Gets the ai_connector_only of this ListItems.  # noqa: E501
+
+        Filter by items that are AI connectors. Folders under the path are still listed. An older gateway or SaaS ignores it and returns the unfiltered list, which --minimal-view cannot reveal because it omits the marker.  # noqa: E501
+
+        :return: The ai_connector_only of this ListItems.  # noqa: E501
+        :rtype: bool
+        """
+        return self._ai_connector_only
+
+    @ai_connector_only.setter
+    def ai_connector_only(self, ai_connector_only):
+        """Sets the ai_connector_only of this ListItems.
+
+        Filter by items that are AI connectors. Folders under the path are still listed. An older gateway or SaaS ignores it and returns the unfiltered list, which --minimal-view cannot reveal because it omits the marker.  # noqa: E501
+
+        :param ai_connector_only: The ai_connector_only of this ListItems.  # noqa: E501
+        :type: bool
+        """
+
+        self._ai_connector_only = ai_connector_only
+
+    @property
     def ara_only(self):
         """Gets the ara_only of this ListItems.  # noqa: E501
 
-        Filter by items with ARA functionality enabled  # noqa: E501
+        Filter by AI connectors that an ARA rule lets the caller use  # noqa: E501
 
         :return: The ara_only of this ListItems.  # noqa: E501
         :rtype: bool
@@ -194,7 +222,7 @@ class ListItems(object):
     def ara_only(self, ara_only):
         """Sets the ara_only of this ListItems.
 
-        Filter by items with ARA functionality enabled  # noqa: E501
+        Filter by AI connectors that an ARA rule lets the caller use  # noqa: E501
 
         :param ara_only: The ara_only of this ListItems.  # noqa: E501
         :type: bool
@@ -413,6 +441,7 @@ class ListItems(object):
     def sub_types(self):
         """Gets the sub_types of this ListItems.  # noqa: E501
 
+        The item sub types to filter by: generic, password, file, a dynamic secret type (e.g. aws, mysql) or a rotated secret target type. Items match when any value matches. A rotated secret on a linked target matches linked, not its parent target type.  # noqa: E501
 
         :return: The sub_types of this ListItems.  # noqa: E501
         :rtype: list[str]
@@ -423,6 +452,7 @@ class ListItems(object):
     def sub_types(self, sub_types):
         """Sets the sub_types of this ListItems.
 
+        The item sub types to filter by: generic, password, file, a dynamic secret type (e.g. aws, mysql) or a rotated secret target type. Items match when any value matches. A rotated secret on a linked target matches linked, not its parent target type.  # noqa: E501
 
         :param sub_types: The sub_types of this ListItems.  # noqa: E501
         :type: list[str]

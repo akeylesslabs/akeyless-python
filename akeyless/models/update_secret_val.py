@@ -153,7 +153,7 @@ class UpdateSecretVal(object):
     def custom_field(self):
         """Gets the custom_field of this UpdateSecretVal.  # noqa: E501
 
-        For Password Management use, additional fields  # noqa: E501
+        Additional fields, for type 'password' or for a json/key-value format secret  # noqa: E501
 
         :return: The custom_field of this UpdateSecretVal.  # noqa: E501
         :rtype: dict(str, str)
@@ -164,7 +164,7 @@ class UpdateSecretVal(object):
     def custom_field(self, custom_field):
         """Sets the custom_field of this UpdateSecretVal.
 
-        For Password Management use, additional fields  # noqa: E501
+        Additional fields, for type 'password' or for a json/key-value format secret  # noqa: E501
 
         :param custom_field: The custom_field of this UpdateSecretVal.  # noqa: E501
         :type: dict(str, str)

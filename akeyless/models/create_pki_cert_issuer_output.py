@@ -34,24 +34,29 @@ class CreatePKICertIssuerOutput(object):
                             and the value is json key in definition.
     """
     openapi_types = {
-        'name': 'str'
+        'name': 'str',
+        'ra_key_name': 'str'
     }
 
     attribute_map = {
-        'name': 'name'
+        'name': 'name',
+        'ra_key_name': 'ra_key_name'
     }
 
-    def __init__(self, name=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, name=None, ra_key_name=None, local_vars_configuration=None):  # noqa: E501
         """CreatePKICertIssuerOutput - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._name = None
+        self._ra_key_name = None
         self.discriminator = None
 
         if name is not None:
             self.name = name
+        if ra_key_name is not None:
+            self.ra_key_name = ra_key_name
 
     @property
     def name(self):
@@ -73,6 +78,27 @@ class CreatePKICertIssuerOutput(object):
         """
 
         self._name = name
+
+    @property
+    def ra_key_name(self):
+        """Gets the ra_key_name of this CreatePKICertIssuerOutput.  # noqa: E501
+
+
+        :return: The ra_key_name of this CreatePKICertIssuerOutput.  # noqa: E501
+        :rtype: str
+        """
+        return self._ra_key_name
+
+    @ra_key_name.setter
+    def ra_key_name(self, ra_key_name):
+        """Sets the ra_key_name of this CreatePKICertIssuerOutput.
+
+
+        :param ra_key_name: The ra_key_name of this CreatePKICertIssuerOutput.  # noqa: E501
+        :type: str
+        """
+
+        self._ra_key_name = ra_key_name
 
     def to_dict(self):
         """Returns the model properties as a dict"""

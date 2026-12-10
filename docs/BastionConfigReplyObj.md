@@ -4,6 +4,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **cluster_id** | **str** |  | [optional] 
+**deployment_locked** | **list[str]** | Remote Access settings that a bastion&#39;s deployment configuration fixes, as paths in this config, shown read only. Ignored on update | [optional] 
 **desktop_app** | [**SraDesktopAppConf**](SraDesktopAppConf.md) |  | [optional] 
 **gator_cluster_id** | **int** |  | [optional] 
 **_global** | [**BastionGlobalConf**](BastionGlobalConf.md) |  | [optional] 

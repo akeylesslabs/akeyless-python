@@ -37,6 +37,7 @@ class UpdateLdapTarget(object):
         'bind_dn': 'str',
         'bind_dn_password': 'str',
         'comment': 'str',
+        'custom_field': 'dict(str, str)',
         'description': 'str',
         'json': 'bool',
         'keep_prev_version': 'str',
@@ -61,6 +62,7 @@ class UpdateLdapTarget(object):
         'bind_dn': 'bind-dn',
         'bind_dn_password': 'bind-dn-password',
         'comment': 'comment',
+        'custom_field': 'custom-field',
         'description': 'description',
         'json': 'json',
         'keep_prev_version': 'keep-prev-version',
@@ -81,7 +83,7 @@ class UpdateLdapTarget(object):
         'username': 'username'
     }
 
-    def __init__(self, bind_dn=None, bind_dn_password=None, comment=None, description=None, json=False, keep_prev_version=None, key=None, ldap_ca_cert=None, ldap_url=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, rotate_on_unlock=None, server_type=None, token=None, token_expiration=None, uid_token=None, update_version=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, bind_dn=None, bind_dn_password=None, comment=None, custom_field=None, description=None, json=False, keep_prev_version=None, key=None, ldap_ca_cert=None, ldap_url=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, rotate_on_unlock=None, server_type=None, token=None, token_expiration=None, uid_token=None, update_version=None, username=None, local_vars_configuration=None):  # noqa: E501
         """UpdateLdapTarget - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -90,6 +92,7 @@ class UpdateLdapTarget(object):
         self._bind_dn = None
         self._bind_dn_password = None
         self._comment = None
+        self._custom_field = None
         self._description = None
         self._json = None
         self._keep_prev_version = None
@@ -114,6 +117,8 @@ class UpdateLdapTarget(object):
         self.bind_dn_password = bind_dn_password
         if comment is not None:
             self.comment = comment
+        if custom_field is not None:
+            self.custom_field = custom_field
         if description is not None:
             self.description = description
         if json is not None:
@@ -221,6 +226,29 @@ class UpdateLdapTarget(object):
         """
 
         self._comment = comment
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this UpdateLdapTarget.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this UpdateLdapTarget.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this UpdateLdapTarget.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this UpdateLdapTarget.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def description(self):

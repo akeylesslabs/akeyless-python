@@ -257,7 +257,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def ara_enabled(self):
         """Gets the ara_enabled of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
 
-        Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.  # noqa: E501
+        Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.  # noqa: E501
 
         :return: The ara_enabled of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :rtype: bool
@@ -268,7 +268,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def ara_enabled(self, ara_enabled):
         """Sets the ara_enabled of this DynamicSecretUpdateGoogleWorkspace.
 
-        Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.  # noqa: E501
+        Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.  # noqa: E501
 
         :param ara_enabled: The ara_enabled of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :type: bool
@@ -326,7 +326,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def enable_agentic_runtime_authority(self):
         """Gets the enable_agentic_runtime_authority of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
 
-        EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.  # noqa: E501
+        Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.  # noqa: E501
 
         :return: The enable_agentic_runtime_authority of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :rtype: bool
@@ -337,7 +337,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def enable_agentic_runtime_authority(self, enable_agentic_runtime_authority):
         """Sets the enable_agentic_runtime_authority of this DynamicSecretUpdateGoogleWorkspace.
 
-        EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.  # noqa: E501
+        Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.  # noqa: E501
 
         :param enable_agentic_runtime_authority: The enable_agentic_runtime_authority of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :type: bool
@@ -349,7 +349,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def enable_ai_quorum(self):
         """Gets the enable_ai_quorum of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
 
-        Turns on AI Quorum checks for this item.  # noqa: E501
+        Deprecated, use update-item. Turns on AI Quorum checks for this item.  # noqa: E501
 
         :return: The enable_ai_quorum of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :rtype: bool
@@ -360,7 +360,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def enable_ai_quorum(self, enable_ai_quorum):
         """Sets the enable_ai_quorum of this DynamicSecretUpdateGoogleWorkspace.
 
-        Turns on AI Quorum checks for this item.  # noqa: E501
+        Deprecated, use update-item. Turns on AI Quorum checks for this item.  # noqa: E501
 
         :param enable_ai_quorum: The enable_ai_quorum of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :type: bool
@@ -462,7 +462,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def input_rule(self):
         """Gets the input_rule of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
 
-        Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).  # noqa: E501
+        Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)  # noqa: E501
 
         :return: The input_rule of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :rtype: list[str]
@@ -473,7 +473,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def input_rule(self, input_rule):
         """Sets the input_rule of this DynamicSecretUpdateGoogleWorkspace.
 
-        Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).  # noqa: E501
+        Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)  # noqa: E501
 
         :param input_rule: The input_rule of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :type: list[str]
@@ -579,7 +579,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def output_rule(self):
         """Gets the output_rule of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
 
-        Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
+        Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
 
         :return: The output_rule of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :rtype: list[str]
@@ -590,7 +590,7 @@ class DynamicSecretUpdateGoogleWorkspace(object):
     def output_rule(self, output_rule):
         """Sets the output_rule of this DynamicSecretUpdateGoogleWorkspace.
 
-        Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
+        Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
 
         :param output_rule: The output_rule of this DynamicSecretUpdateGoogleWorkspace.  # noqa: E501
         :type: list[str]

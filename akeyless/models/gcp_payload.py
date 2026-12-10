@@ -35,29 +35,34 @@ class GCPPayload(object):
     """
     openapi_types = {
         'gcp_credentials_json': 'str',
+        'gcp_target_id': 'int',
         'project_id': 'str',
         'use_gw_cloud_identity': 'bool'
     }
 
     attribute_map = {
         'gcp_credentials_json': 'gcp_credentials_json',
+        'gcp_target_id': 'gcp_target_id',
         'project_id': 'project_id',
         'use_gw_cloud_identity': 'use_gw_cloud_identity'
     }
 
-    def __init__(self, gcp_credentials_json=None, project_id=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, gcp_credentials_json=None, gcp_target_id=None, project_id=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
         """GCPPayload - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._gcp_credentials_json = None
+        self._gcp_target_id = None
         self._project_id = None
         self._use_gw_cloud_identity = None
         self.discriminator = None
 
         if gcp_credentials_json is not None:
             self.gcp_credentials_json = gcp_credentials_json
+        if gcp_target_id is not None:
+            self.gcp_target_id = gcp_target_id
         if project_id is not None:
             self.project_id = project_id
         if use_gw_cloud_identity is not None:
@@ -83,6 +88,27 @@ class GCPPayload(object):
         """
 
         self._gcp_credentials_json = gcp_credentials_json
+
+    @property
+    def gcp_target_id(self):
+        """Gets the gcp_target_id of this GCPPayload.  # noqa: E501
+
+
+        :return: The gcp_target_id of this GCPPayload.  # noqa: E501
+        :rtype: int
+        """
+        return self._gcp_target_id
+
+    @gcp_target_id.setter
+    def gcp_target_id(self, gcp_target_id):
+        """Sets the gcp_target_id of this GCPPayload.
+
+
+        :param gcp_target_id: The gcp_target_id of this GCPPayload.  # noqa: E501
+        :type: int
+        """
+
+        self._gcp_target_id = gcp_target_id
 
     @property
     def project_id(self):

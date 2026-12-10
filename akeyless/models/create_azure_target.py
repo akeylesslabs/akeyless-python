@@ -39,6 +39,7 @@ class CreateAzureTarget(object):
         'client_secret': 'str',
         'comment': 'str',
         'connection_type': 'str',
+        'custom_field': 'dict(str, str)',
         'description': 'str',
         'json': 'bool',
         'key': 'str',
@@ -62,6 +63,7 @@ class CreateAzureTarget(object):
         'client_secret': 'client-secret',
         'comment': 'comment',
         'connection_type': 'connection-type',
+        'custom_field': 'custom-field',
         'description': 'description',
         'json': 'json',
         'key': 'key',
@@ -79,7 +81,7 @@ class CreateAzureTarget(object):
         'use_gw_cloud_identity': 'use-gw-cloud-identity'
     }
 
-    def __init__(self, azure_cloud='AzureCloud', client_id=None, client_secret=None, comment=None, connection_type='credentials', description=None, json=False, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, resource_group_name=None, resource_name=None, rotate_on_unlock=None, subscription_id=None, tenant_id=None, token=None, uid_token=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, azure_cloud='AzureCloud', client_id=None, client_secret=None, comment=None, connection_type='credentials', custom_field=None, description=None, json=False, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, resource_group_name=None, resource_name=None, rotate_on_unlock=None, subscription_id=None, tenant_id=None, token=None, uid_token=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
         """CreateAzureTarget - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -90,6 +92,7 @@ class CreateAzureTarget(object):
         self._client_secret = None
         self._comment = None
         self._connection_type = None
+        self._custom_field = None
         self._description = None
         self._json = None
         self._key = None
@@ -117,6 +120,8 @@ class CreateAzureTarget(object):
             self.comment = comment
         if connection_type is not None:
             self.connection_type = connection_type
+        if custom_field is not None:
+            self.custom_field = custom_field
         if description is not None:
             self.description = description
         if json is not None:
@@ -261,6 +266,29 @@ class CreateAzureTarget(object):
         """
 
         self._connection_type = connection_type
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this CreateAzureTarget.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this CreateAzureTarget.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this CreateAzureTarget.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this CreateAzureTarget.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def description(self):

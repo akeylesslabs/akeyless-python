@@ -35,6 +35,7 @@ class ItemGeneralInfo(object):
     """
     openapi_types = {
         'agentic_rules': 'AgenticRules',
+        'ai_connector': 'bool',
         'cert_issue_details': 'CertificateIssueInfo',
         'certificate_chain_info': 'CertificateChainInfo',
         'certificate_format': 'str',
@@ -61,6 +62,7 @@ class ItemGeneralInfo(object):
 
     attribute_map = {
         'agentic_rules': 'agentic_rules',
+        'ai_connector': 'ai_connector',
         'cert_issue_details': 'cert_issue_details',
         'certificate_chain_info': 'certificate_chain_info',
         'certificate_format': 'certificate_format',
@@ -85,13 +87,14 @@ class ItemGeneralInfo(object):
         'tokenizer_info': 'tokenizer_info'
     }
 
-    def __init__(self, agentic_rules=None, cert_issue_details=None, certificate_chain_info=None, certificate_format=None, certificates_template_info=None, classic_key_details=None, cluster_gw_url=None, display_metadata=None, dynamic_secret_producer_details=None, expiration_events=None, importer_info=None, issuer_overview_info=None, lock_on_read=None, lock_ttl=None, next_rotation_events=None, oidc_client_info=None, password_policy=None, pending_rotate_on_unlock=None, rotate_on_unlock=None, rotated_secret_details=None, secure_remote_access_details=None, static_secret_info=None, tokenizer_info=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, agentic_rules=None, ai_connector=None, cert_issue_details=None, certificate_chain_info=None, certificate_format=None, certificates_template_info=None, classic_key_details=None, cluster_gw_url=None, display_metadata=None, dynamic_secret_producer_details=None, expiration_events=None, importer_info=None, issuer_overview_info=None, lock_on_read=None, lock_ttl=None, next_rotation_events=None, oidc_client_info=None, password_policy=None, pending_rotate_on_unlock=None, rotate_on_unlock=None, rotated_secret_details=None, secure_remote_access_details=None, static_secret_info=None, tokenizer_info=None, local_vars_configuration=None):  # noqa: E501
         """ItemGeneralInfo - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._agentic_rules = None
+        self._ai_connector = None
         self._cert_issue_details = None
         self._certificate_chain_info = None
         self._certificate_format = None
@@ -118,6 +121,8 @@ class ItemGeneralInfo(object):
 
         if agentic_rules is not None:
             self.agentic_rules = agentic_rules
+        if ai_connector is not None:
+            self.ai_connector = ai_connector
         if cert_issue_details is not None:
             self.cert_issue_details = cert_issue_details
         if certificate_chain_info is not None:
@@ -183,6 +188,27 @@ class ItemGeneralInfo(object):
         """
 
         self._agentic_rules = agentic_rules
+
+    @property
+    def ai_connector(self):
+        """Gets the ai_connector of this ItemGeneralInfo.  # noqa: E501
+
+
+        :return: The ai_connector of this ItemGeneralInfo.  # noqa: E501
+        :rtype: bool
+        """
+        return self._ai_connector
+
+    @ai_connector.setter
+    def ai_connector(self, ai_connector):
+        """Sets the ai_connector of this ItemGeneralInfo.
+
+
+        :param ai_connector: The ai_connector of this ItemGeneralInfo.  # noqa: E501
+        :type: bool
+        """
+
+        self._ai_connector = ai_connector
 
     @property
     def cert_issue_details(self):

@@ -39,6 +39,7 @@ class AWSTargetDetails(object):
         'aws_secret_access_key': 'str',
         'aws_session_token': 'str',
         'aws_user_name': 'str',
+        'custom_fields': 'dict(str, str)',
         'gw_cloud_identity_external_id_opt': 'AWSGatewayCloudIdentityExternalIdOpt',
         'use_gw_cloud_identity': 'bool'
     }
@@ -49,11 +50,12 @@ class AWSTargetDetails(object):
         'aws_secret_access_key': 'aws_secret_access_key',
         'aws_session_token': 'aws_session_token',
         'aws_user_name': 'aws_user_name',
+        'custom_fields': 'custom_fields',
         'gw_cloud_identity_external_id_opt': 'gw_cloud_identity_external_id_opt',
         'use_gw_cloud_identity': 'use_gw_cloud_identity'
     }
 
-    def __init__(self, aws_access_key_id=None, aws_region=None, aws_secret_access_key=None, aws_session_token=None, aws_user_name=None, gw_cloud_identity_external_id_opt=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, aws_access_key_id=None, aws_region=None, aws_secret_access_key=None, aws_session_token=None, aws_user_name=None, custom_fields=None, gw_cloud_identity_external_id_opt=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
         """AWSTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -64,6 +66,7 @@ class AWSTargetDetails(object):
         self._aws_secret_access_key = None
         self._aws_session_token = None
         self._aws_user_name = None
+        self._custom_fields = None
         self._gw_cloud_identity_external_id_opt = None
         self._use_gw_cloud_identity = None
         self.discriminator = None
@@ -78,6 +81,8 @@ class AWSTargetDetails(object):
             self.aws_session_token = aws_session_token
         if aws_user_name is not None:
             self.aws_user_name = aws_user_name
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if gw_cloud_identity_external_id_opt is not None:
             self.gw_cloud_identity_external_id_opt = gw_cloud_identity_external_id_opt
         if use_gw_cloud_identity is not None:
@@ -187,6 +192,27 @@ class AWSTargetDetails(object):
         """
 
         self._aws_user_name = aws_user_name
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this AWSTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this AWSTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this AWSTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this AWSTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def gw_cloud_identity_external_id_opt(self):

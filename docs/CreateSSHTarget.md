@@ -5,6 +5,7 @@ createSSHTarget is a command that creates a new target. [Deprecated: Use target-
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **comment** | **str** | Deprecated - use description | [optional] 
+**custom_field** | **dict(str, str)** | Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1&#x3D;value1 -c fieldName2&#x3D;value2 | [optional] 
 **description** | **str** | Description of the object | [optional] 
 **host** | **str** | SSH host name | [optional] 
 **json** | **bool** | Set output format to JSON | [optional] [default to False]

@@ -37,6 +37,7 @@ class K8SPayload(object):
         'ca': 'list[int]',
         'client_cert': 'list[int]',
         'client_key': 'list[int]',
+        'k8s_target_id': 'int',
         'namespace': 'str',
         'password': 'str',
         'server': 'str',
@@ -49,6 +50,7 @@ class K8SPayload(object):
         'ca': 'ca',
         'client_cert': 'client_cert',
         'client_key': 'client_key',
+        'k8s_target_id': 'k8s_target_id',
         'namespace': 'namespace',
         'password': 'password',
         'server': 'server',
@@ -57,7 +59,7 @@ class K8SPayload(object):
         'username': 'username'
     }
 
-    def __init__(self, ca=None, client_cert=None, client_key=None, namespace=None, password=None, server=None, skip_system=None, token=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, ca=None, client_cert=None, client_key=None, k8s_target_id=None, namespace=None, password=None, server=None, skip_system=None, token=None, username=None, local_vars_configuration=None):  # noqa: E501
         """K8SPayload - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -66,6 +68,7 @@ class K8SPayload(object):
         self._ca = None
         self._client_cert = None
         self._client_key = None
+        self._k8s_target_id = None
         self._namespace = None
         self._password = None
         self._server = None
@@ -80,6 +83,8 @@ class K8SPayload(object):
             self.client_cert = client_cert
         if client_key is not None:
             self.client_key = client_key
+        if k8s_target_id is not None:
+            self.k8s_target_id = k8s_target_id
         if namespace is not None:
             self.namespace = namespace
         if password is not None:
@@ -155,6 +160,27 @@ class K8SPayload(object):
         """
 
         self._client_key = client_key
+
+    @property
+    def k8s_target_id(self):
+        """Gets the k8s_target_id of this K8SPayload.  # noqa: E501
+
+
+        :return: The k8s_target_id of this K8SPayload.  # noqa: E501
+        :rtype: int
+        """
+        return self._k8s_target_id
+
+    @k8s_target_id.setter
+    def k8s_target_id(self, k8s_target_id):
+        """Sets the k8s_target_id of this K8SPayload.
+
+
+        :param k8s_target_id: The k8s_target_id of this K8SPayload.  # noqa: E501
+        :type: int
+        """
+
+        self._k8s_target_id = k8s_target_id
 
     @property
     def namespace(self):

@@ -53,6 +53,7 @@ class DbTargetDetails(object):
         'db_tenant_id': 'str',
         'db_user_name': 'str',
         'enable_mtls': 'bool',
+        'oracle_standby_details': 'OracleStandbyDetails',
         'oracle_wallet_details': 'WalletDetails',
         'sf_account': 'str',
         'skip_server_name_validation': 'str',
@@ -80,6 +81,7 @@ class DbTargetDetails(object):
         'db_tenant_id': 'db_tenant_id',
         'db_user_name': 'db_user_name',
         'enable_mtls': 'enable_mtls',
+        'oracle_standby_details': 'oracle_standby_details',
         'oracle_wallet_details': 'oracle_wallet_details',
         'sf_account': 'sf_account',
         'skip_server_name_validation': 'skip_server_name_validation',
@@ -87,7 +89,7 @@ class DbTargetDetails(object):
         'ssl_connection_mode': 'ssl_connection_mode'
     }
 
-    def __init__(self, client_certificate=None, client_key_passphrase=None, client_private_key=None, cloud_service_provider=None, cluster_mode=None, connection_type=None, db_client_id=None, db_client_secret=None, db_host_name=None, db_name=None, db_port=None, db_private_key=None, db_private_key_passphrase=None, db_pwd=None, db_server_certificates=None, db_server_name=None, db_tenant_id=None, db_user_name=None, enable_mtls=None, oracle_wallet_details=None, sf_account=None, skip_server_name_validation=None, ssl_connection_certificate=None, ssl_connection_mode=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, client_certificate=None, client_key_passphrase=None, client_private_key=None, cloud_service_provider=None, cluster_mode=None, connection_type=None, db_client_id=None, db_client_secret=None, db_host_name=None, db_name=None, db_port=None, db_private_key=None, db_private_key_passphrase=None, db_pwd=None, db_server_certificates=None, db_server_name=None, db_tenant_id=None, db_user_name=None, enable_mtls=None, oracle_standby_details=None, oracle_wallet_details=None, sf_account=None, skip_server_name_validation=None, ssl_connection_certificate=None, ssl_connection_mode=None, local_vars_configuration=None):  # noqa: E501
         """DbTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -112,6 +114,7 @@ class DbTargetDetails(object):
         self._db_tenant_id = None
         self._db_user_name = None
         self._enable_mtls = None
+        self._oracle_standby_details = None
         self._oracle_wallet_details = None
         self._sf_account = None
         self._skip_server_name_validation = None
@@ -157,6 +160,8 @@ class DbTargetDetails(object):
             self.db_user_name = db_user_name
         if enable_mtls is not None:
             self.enable_mtls = enable_mtls
+        if oracle_standby_details is not None:
+            self.oracle_standby_details = oracle_standby_details
         if oracle_wallet_details is not None:
             self.oracle_wallet_details = oracle_wallet_details
         if sf_account is not None:
@@ -580,6 +585,27 @@ class DbTargetDetails(object):
         """
 
         self._enable_mtls = enable_mtls
+
+    @property
+    def oracle_standby_details(self):
+        """Gets the oracle_standby_details of this DbTargetDetails.  # noqa: E501
+
+
+        :return: The oracle_standby_details of this DbTargetDetails.  # noqa: E501
+        :rtype: OracleStandbyDetails
+        """
+        return self._oracle_standby_details
+
+    @oracle_standby_details.setter
+    def oracle_standby_details(self, oracle_standby_details):
+        """Sets the oracle_standby_details of this DbTargetDetails.
+
+
+        :param oracle_standby_details: The oracle_standby_details of this DbTargetDetails.  # noqa: E501
+        :type: OracleStandbyDetails
+        """
+
+        self._oracle_standby_details = oracle_standby_details
 
     @property
     def oracle_wallet_details(self):

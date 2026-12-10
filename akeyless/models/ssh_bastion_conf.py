@@ -34,39 +34,166 @@ class SshBastionConf(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'allow_agent_forwarding': 'bool',
+        'allow_port_forwarding': 'bool',
+        'capture_keystrokes': 'bool',
+        'capture_output': 'bool',
         'hide_session_recording': 'bool',
         'kexalgs': 'str',
         'log_forwarding': 'LogForwardingConfigPart',
+        'mask_patterns': 'list[str]',
+        'mask_secrets': 'bool',
+        'recording_locked': 'list[str]',
         'session_termination': 'SshBastionSessionTermination'
     }
 
     attribute_map = {
+        'allow_agent_forwarding': 'allow_agent_forwarding',
+        'allow_port_forwarding': 'allow_port_forwarding',
+        'capture_keystrokes': 'capture_keystrokes',
+        'capture_output': 'capture_output',
         'hide_session_recording': 'hide_session_recording',
         'kexalgs': 'kexalgs',
         'log_forwarding': 'log_forwarding',
+        'mask_patterns': 'mask_patterns',
+        'mask_secrets': 'mask_secrets',
+        'recording_locked': 'recording_locked',
         'session_termination': 'session_termination'
     }
 
-    def __init__(self, hide_session_recording=None, kexalgs=None, log_forwarding=None, session_termination=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, allow_agent_forwarding=None, allow_port_forwarding=None, capture_keystrokes=None, capture_output=None, hide_session_recording=None, kexalgs=None, log_forwarding=None, mask_patterns=None, mask_secrets=None, recording_locked=None, session_termination=None, local_vars_configuration=None):  # noqa: E501
         """SshBastionConf - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._allow_agent_forwarding = None
+        self._allow_port_forwarding = None
+        self._capture_keystrokes = None
+        self._capture_output = None
         self._hide_session_recording = None
         self._kexalgs = None
         self._log_forwarding = None
+        self._mask_patterns = None
+        self._mask_secrets = None
+        self._recording_locked = None
         self._session_termination = None
         self.discriminator = None
 
+        if allow_agent_forwarding is not None:
+            self.allow_agent_forwarding = allow_agent_forwarding
+        if allow_port_forwarding is not None:
+            self.allow_port_forwarding = allow_port_forwarding
+        if capture_keystrokes is not None:
+            self.capture_keystrokes = capture_keystrokes
+        if capture_output is not None:
+            self.capture_output = capture_output
         if hide_session_recording is not None:
             self.hide_session_recording = hide_session_recording
         if kexalgs is not None:
             self.kexalgs = kexalgs
         if log_forwarding is not None:
             self.log_forwarding = log_forwarding
+        if mask_patterns is not None:
+            self.mask_patterns = mask_patterns
+        if mask_secrets is not None:
+            self.mask_secrets = mask_secrets
+        if recording_locked is not None:
+            self.recording_locked = recording_locked
         if session_termination is not None:
             self.session_termination = session_termination
+
+    @property
+    def allow_agent_forwarding(self):
+        """Gets the allow_agent_forwarding of this SshBastionConf.  # noqa: E501
+
+        Allow SSH agent forwarding through the bastion, so a session can hop on to further hosts (default false)  # noqa: E501
+
+        :return: The allow_agent_forwarding of this SshBastionConf.  # noqa: E501
+        :rtype: bool
+        """
+        return self._allow_agent_forwarding
+
+    @allow_agent_forwarding.setter
+    def allow_agent_forwarding(self, allow_agent_forwarding):
+        """Sets the allow_agent_forwarding of this SshBastionConf.
+
+        Allow SSH agent forwarding through the bastion, so a session can hop on to further hosts (default false)  # noqa: E501
+
+        :param allow_agent_forwarding: The allow_agent_forwarding of this SshBastionConf.  # noqa: E501
+        :type: bool
+        """
+
+        self._allow_agent_forwarding = allow_agent_forwarding
+
+    @property
+    def allow_port_forwarding(self):
+        """Gets the allow_port_forwarding of this SshBastionConf.  # noqa: E501
+
+        Allow SSH port forwarding through the bastion (default false)  # noqa: E501
+
+        :return: The allow_port_forwarding of this SshBastionConf.  # noqa: E501
+        :rtype: bool
+        """
+        return self._allow_port_forwarding
+
+    @allow_port_forwarding.setter
+    def allow_port_forwarding(self, allow_port_forwarding):
+        """Sets the allow_port_forwarding of this SshBastionConf.
+
+        Allow SSH port forwarding through the bastion (default false)  # noqa: E501
+
+        :param allow_port_forwarding: The allow_port_forwarding of this SshBastionConf.  # noqa: E501
+        :type: bool
+        """
+
+        self._allow_port_forwarding = allow_port_forwarding
+
+    @property
+    def capture_keystrokes(self):
+        """Gets the capture_keystrokes of this SshBastionConf.  # noqa: E501
+
+        Record every keystroke exactly as entered in SSH session logs, including input typed at hidden prompts such as password prompts (default false)  # noqa: E501
+
+        :return: The capture_keystrokes of this SshBastionConf.  # noqa: E501
+        :rtype: bool
+        """
+        return self._capture_keystrokes
+
+    @capture_keystrokes.setter
+    def capture_keystrokes(self, capture_keystrokes):
+        """Sets the capture_keystrokes of this SshBastionConf.
+
+        Record every keystroke exactly as entered in SSH session logs, including input typed at hidden prompts such as password prompts (default false)  # noqa: E501
+
+        :param capture_keystrokes: The capture_keystrokes of this SshBastionConf.  # noqa: E501
+        :type: bool
+        """
+
+        self._capture_keystrokes = capture_keystrokes
+
+    @property
+    def capture_output(self):
+        """Gets the capture_output of this SshBastionConf.  # noqa: E501
+
+        Include the target's terminal output in SSH session logs. When set to false, only executed commands are recorded (default true)  # noqa: E501
+
+        :return: The capture_output of this SshBastionConf.  # noqa: E501
+        :rtype: bool
+        """
+        return self._capture_output
+
+    @capture_output.setter
+    def capture_output(self, capture_output):
+        """Sets the capture_output of this SshBastionConf.
+
+        Include the target's terminal output in SSH session logs. When set to false, only executed commands are recorded (default true)  # noqa: E501
+
+        :param capture_output: The capture_output of this SshBastionConf.  # noqa: E501
+        :type: bool
+        """
+
+        self._capture_output = capture_output
 
     @property
     def hide_session_recording(self):
@@ -130,6 +257,75 @@ class SshBastionConf(object):
         """
 
         self._log_forwarding = log_forwarding
+
+    @property
+    def mask_patterns(self):
+        """Gets the mask_patterns of this SshBastionConf.  # noqa: E501
+
+        Additional RE2 regular expressions for redacting values from SSH session logs  # noqa: E501
+
+        :return: The mask_patterns of this SshBastionConf.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._mask_patterns
+
+    @mask_patterns.setter
+    def mask_patterns(self, mask_patterns):
+        """Sets the mask_patterns of this SshBastionConf.
+
+        Additional RE2 regular expressions for redacting values from SSH session logs  # noqa: E501
+
+        :param mask_patterns: The mask_patterns of this SshBastionConf.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._mask_patterns = mask_patterns
+
+    @property
+    def mask_secrets(self):
+        """Gets the mask_secrets of this SshBastionConf.  # noqa: E501
+
+        Redact values that match known secret formats in SSH session logs, replacing them with [masked] (default true)  # noqa: E501
+
+        :return: The mask_secrets of this SshBastionConf.  # noqa: E501
+        :rtype: bool
+        """
+        return self._mask_secrets
+
+    @mask_secrets.setter
+    def mask_secrets(self, mask_secrets):
+        """Sets the mask_secrets of this SshBastionConf.
+
+        Redact values that match known secret formats in SSH session logs, replacing them with [masked] (default true)  # noqa: E501
+
+        :param mask_secrets: The mask_secrets of this SshBastionConf.  # noqa: E501
+        :type: bool
+        """
+
+        self._mask_secrets = mask_secrets
+
+    @property
+    def recording_locked(self):
+        """Gets the recording_locked of this SshBastionConf.  # noqa: E501
+
+        Recording settings fixed by a bastion's deployment configuration, shown read only. Ignored on update  # noqa: E501
+
+        :return: The recording_locked of this SshBastionConf.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._recording_locked
+
+    @recording_locked.setter
+    def recording_locked(self, recording_locked):
+        """Sets the recording_locked of this SshBastionConf.
+
+        Recording settings fixed by a bastion's deployment configuration, shown read only. Ignored on update  # noqa: E501
+
+        :param recording_locked: The recording_locked of this SshBastionConf.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._recording_locked = recording_locked
 
     @property
     def session_termination(self):

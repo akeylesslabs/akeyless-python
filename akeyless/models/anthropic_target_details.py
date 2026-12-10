@@ -36,6 +36,7 @@ class AnthropicTargetDetails(object):
     openapi_types = {
         'anthropic_url': 'str',
         'api_key': 'str',
+        'compliance_key': 'str',
         'use_gw_cloud_identity': 'bool',
         'wif_azure_audience': 'str',
         'wif_federation_rule_id': 'str',
@@ -48,6 +49,7 @@ class AnthropicTargetDetails(object):
     attribute_map = {
         'anthropic_url': 'anthropic_url',
         'api_key': 'api_key',
+        'compliance_key': 'compliance_key',
         'use_gw_cloud_identity': 'use_gw_cloud_identity',
         'wif_azure_audience': 'wif_azure_audience',
         'wif_federation_rule_id': 'wif_federation_rule_id',
@@ -57,7 +59,7 @@ class AnthropicTargetDetails(object):
         'wif_workspace_id': 'wif_workspace_id'
     }
 
-    def __init__(self, anthropic_url=None, api_key=None, use_gw_cloud_identity=None, wif_azure_audience=None, wif_federation_rule_id=None, wif_identity_token_source=None, wif_organization_id=None, wif_service_account_id=None, wif_workspace_id=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, anthropic_url=None, api_key=None, compliance_key=None, use_gw_cloud_identity=None, wif_azure_audience=None, wif_federation_rule_id=None, wif_identity_token_source=None, wif_organization_id=None, wif_service_account_id=None, wif_workspace_id=None, local_vars_configuration=None):  # noqa: E501
         """AnthropicTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -65,6 +67,7 @@ class AnthropicTargetDetails(object):
 
         self._anthropic_url = None
         self._api_key = None
+        self._compliance_key = None
         self._use_gw_cloud_identity = None
         self._wif_azure_audience = None
         self._wif_federation_rule_id = None
@@ -78,6 +81,8 @@ class AnthropicTargetDetails(object):
             self.anthropic_url = anthropic_url
         if api_key is not None:
             self.api_key = api_key
+        if compliance_key is not None:
+            self.compliance_key = compliance_key
         if use_gw_cloud_identity is not None:
             self.use_gw_cloud_identity = use_gw_cloud_identity
         if wif_azure_audience is not None:
@@ -134,6 +139,29 @@ class AnthropicTargetDetails(object):
         """
 
         self._api_key = api_key
+
+    @property
+    def compliance_key(self):
+        """Gets the compliance_key of this AnthropicTargetDetails.  # noqa: E501
+
+        ComplianceKey is an optional Compliance key (sk-ant-api01-...) created in claude.ai > Organization settings > API. It is a second credential next to the API key or the Gateway Cloud Identity, never a replacement: the ISI scanner reads the Compliance API with it. Allowed in both credential modes.  # noqa: E501
+
+        :return: The compliance_key of this AnthropicTargetDetails.  # noqa: E501
+        :rtype: str
+        """
+        return self._compliance_key
+
+    @compliance_key.setter
+    def compliance_key(self, compliance_key):
+        """Sets the compliance_key of this AnthropicTargetDetails.
+
+        ComplianceKey is an optional Compliance key (sk-ant-api01-...) created in claude.ai > Organization settings > API. It is a second credential next to the API key or the Gateway Cloud Identity, never a replacement: the ISI scanner reads the Compliance API with it. Allowed in both credential modes.  # noqa: E501
+
+        :param compliance_key: The compliance_key of this AnthropicTargetDetails.  # noqa: E501
+        :type: str
+        """
+
+        self._compliance_key = compliance_key
 
     @property
     def use_gw_cloud_identity(self):
@@ -208,7 +236,7 @@ class AnthropicTargetDetails(object):
     def wif_identity_token_source(self):
         """Gets the wif_identity_token_source of this AnthropicTargetDetails.  # noqa: E501
 
-        WIFIdentityTokenSource selects where the Gateway takes its identity token: file (default, projected Kubernetes or SPIFFE token), gcp (Google Cloud metadata server), aws (STS web identity token) or azure (Microsoft Entra ID).  # noqa: E501
+        WIFIdentityTokenSource selects where the Gateway takes its identity token: file (default, projected Kubernetes or SPIFFE token), kubernetes (TokenRequest for the Gateway's own service account), gcp (Google Cloud metadata server), aws (STS web identity token) or azure (Microsoft Entra ID).  # noqa: E501
 
         :return: The wif_identity_token_source of this AnthropicTargetDetails.  # noqa: E501
         :rtype: str
@@ -219,7 +247,7 @@ class AnthropicTargetDetails(object):
     def wif_identity_token_source(self, wif_identity_token_source):
         """Sets the wif_identity_token_source of this AnthropicTargetDetails.
 
-        WIFIdentityTokenSource selects where the Gateway takes its identity token: file (default, projected Kubernetes or SPIFFE token), gcp (Google Cloud metadata server), aws (STS web identity token) or azure (Microsoft Entra ID).  # noqa: E501
+        WIFIdentityTokenSource selects where the Gateway takes its identity token: file (default, projected Kubernetes or SPIFFE token), kubernetes (TokenRequest for the Gateway's own service account), gcp (Google Cloud metadata server), aws (STS web identity token) or azure (Microsoft Entra ID).  # noqa: E501
 
         :param wif_identity_token_source: The wif_identity_token_source of this AnthropicTargetDetails.  # noqa: E501
         :type: str

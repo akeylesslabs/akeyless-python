@@ -34,14 +34,22 @@ class GatewayUpdateRemoteAccess(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'allow_agent_forwarding': 'str',
+        'allow_port_forwarding': 'str',
+        'allowed_access_ids': 'list[str]',
         'allowed_ssh_url': 'str',
         'allowed_urls': 'str',
+        'blocked_access_ids': 'list[str]',
+        'capture_keystrokes': 'str',
+        'capture_output': 'str',
         'default_session_ttl_minutes': 'str',
         'hide_session_recording': 'str',
         'json': 'bool',
         'kexalgs': 'str',
         'keyboard_layout': 'str',
         'legacy_ssh_algorithm': 'str',
+        'mask_patterns': 'list[str]',
+        'mask_secrets': 'str',
         'rdp_target_configuration': 'str',
         'ssh_target_configuration': 'str',
         'token': 'str',
@@ -49,44 +57,72 @@ class GatewayUpdateRemoteAccess(object):
     }
 
     attribute_map = {
+        'allow_agent_forwarding': 'allow-agent-forwarding',
+        'allow_port_forwarding': 'allow-port-forwarding',
+        'allowed_access_ids': 'allowed-access-ids',
         'allowed_ssh_url': 'allowed-ssh-url',
         'allowed_urls': 'allowed-urls',
+        'blocked_access_ids': 'blocked-access-ids',
+        'capture_keystrokes': 'capture-keystrokes',
+        'capture_output': 'capture-output',
         'default_session_ttl_minutes': 'default-session-ttl-minutes',
         'hide_session_recording': 'hide-session-recording',
         'json': 'json',
         'kexalgs': 'kexalgs',
         'keyboard_layout': 'keyboard-layout',
         'legacy_ssh_algorithm': 'legacy-ssh-algorithm',
+        'mask_patterns': 'mask-patterns',
+        'mask_secrets': 'mask-secrets',
         'rdp_target_configuration': 'rdp-target-configuration',
         'ssh_target_configuration': 'ssh-target-configuration',
         'token': 'token',
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, allowed_ssh_url='use-existing', allowed_urls='use-existing', default_session_ttl_minutes='use-existing', hide_session_recording=None, json=False, kexalgs='use-existing', keyboard_layout='use-existing', legacy_ssh_algorithm=None, rdp_target_configuration='use-existing', ssh_target_configuration='use-existing', token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, allow_agent_forwarding=None, allow_port_forwarding=None, allowed_access_ids=None, allowed_ssh_url='use-existing', allowed_urls='use-existing', blocked_access_ids=None, capture_keystrokes=None, capture_output=None, default_session_ttl_minutes='use-existing', hide_session_recording=None, json=False, kexalgs='use-existing', keyboard_layout='use-existing', legacy_ssh_algorithm=None, mask_patterns=None, mask_secrets=None, rdp_target_configuration='use-existing', ssh_target_configuration='use-existing', token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """GatewayUpdateRemoteAccess - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._allow_agent_forwarding = None
+        self._allow_port_forwarding = None
+        self._allowed_access_ids = None
         self._allowed_ssh_url = None
         self._allowed_urls = None
+        self._blocked_access_ids = None
+        self._capture_keystrokes = None
+        self._capture_output = None
         self._default_session_ttl_minutes = None
         self._hide_session_recording = None
         self._json = None
         self._kexalgs = None
         self._keyboard_layout = None
         self._legacy_ssh_algorithm = None
+        self._mask_patterns = None
+        self._mask_secrets = None
         self._rdp_target_configuration = None
         self._ssh_target_configuration = None
         self._token = None
         self._uid_token = None
         self.discriminator = None
 
+        if allow_agent_forwarding is not None:
+            self.allow_agent_forwarding = allow_agent_forwarding
+        if allow_port_forwarding is not None:
+            self.allow_port_forwarding = allow_port_forwarding
+        if allowed_access_ids is not None:
+            self.allowed_access_ids = allowed_access_ids
         if allowed_ssh_url is not None:
             self.allowed_ssh_url = allowed_ssh_url
         if allowed_urls is not None:
             self.allowed_urls = allowed_urls
+        if blocked_access_ids is not None:
+            self.blocked_access_ids = blocked_access_ids
+        if capture_keystrokes is not None:
+            self.capture_keystrokes = capture_keystrokes
+        if capture_output is not None:
+            self.capture_output = capture_output
         if default_session_ttl_minutes is not None:
             self.default_session_ttl_minutes = default_session_ttl_minutes
         if hide_session_recording is not None:
@@ -99,6 +135,10 @@ class GatewayUpdateRemoteAccess(object):
             self.keyboard_layout = keyboard_layout
         if legacy_ssh_algorithm is not None:
             self.legacy_ssh_algorithm = legacy_ssh_algorithm
+        if mask_patterns is not None:
+            self.mask_patterns = mask_patterns
+        if mask_secrets is not None:
+            self.mask_secrets = mask_secrets
         if rdp_target_configuration is not None:
             self.rdp_target_configuration = rdp_target_configuration
         if ssh_target_configuration is not None:
@@ -107,6 +147,75 @@ class GatewayUpdateRemoteAccess(object):
             self.token = token
         if uid_token is not None:
             self.uid_token = uid_token
+
+    @property
+    def allow_agent_forwarding(self):
+        """Gets the allow_agent_forwarding of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Allow SSH agent forwarding through the bastion, so a session can hop on to further hosts [true/false]  # noqa: E501
+
+        :return: The allow_agent_forwarding of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: str
+        """
+        return self._allow_agent_forwarding
+
+    @allow_agent_forwarding.setter
+    def allow_agent_forwarding(self, allow_agent_forwarding):
+        """Sets the allow_agent_forwarding of this GatewayUpdateRemoteAccess.
+
+        Allow SSH agent forwarding through the bastion, so a session can hop on to further hosts [true/false]  # noqa: E501
+
+        :param allow_agent_forwarding: The allow_agent_forwarding of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: str
+        """
+
+        self._allow_agent_forwarding = allow_agent_forwarding
+
+    @property
+    def allow_port_forwarding(self):
+        """Gets the allow_port_forwarding of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Allow SSH port forwarding through the bastion [true/false]  # noqa: E501
+
+        :return: The allow_port_forwarding of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: str
+        """
+        return self._allow_port_forwarding
+
+    @allow_port_forwarding.setter
+    def allow_port_forwarding(self, allow_port_forwarding):
+        """Sets the allow_port_forwarding of this GatewayUpdateRemoteAccess.
+
+        Allow SSH port forwarding through the bastion [true/false]  # noqa: E501
+
+        :param allow_port_forwarding: The allow_port_forwarding of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: str
+        """
+
+        self._allow_port_forwarding = allow_port_forwarding
+
+    @property
+    def allowed_access_ids(self):
+        """Gets the allowed_access_ids of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Access ID allowed to open Remote Access sessions. Repeat the flag to list several. When the list is not empty, only the listed access IDs can connect. Pass an empty value to clear the list  # noqa: E501
+
+        :return: The allowed_access_ids of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._allowed_access_ids
+
+    @allowed_access_ids.setter
+    def allowed_access_ids(self, allowed_access_ids):
+        """Sets the allowed_access_ids of this GatewayUpdateRemoteAccess.
+
+        Access ID allowed to open Remote Access sessions. Repeat the flag to list several. When the list is not empty, only the listed access IDs can connect. Pass an empty value to clear the list  # noqa: E501
+
+        :param allowed_access_ids: The allowed_access_ids of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._allowed_access_ids = allowed_access_ids
 
     @property
     def allowed_ssh_url(self):
@@ -153,6 +262,75 @@ class GatewayUpdateRemoteAccess(object):
         """
 
         self._allowed_urls = allowed_urls
+
+    @property
+    def blocked_access_ids(self):
+        """Gets the blocked_access_ids of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Access ID refused Remote Access sessions, even when allowed. Repeat the flag to list several. Pass an empty value to clear the list  # noqa: E501
+
+        :return: The blocked_access_ids of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._blocked_access_ids
+
+    @blocked_access_ids.setter
+    def blocked_access_ids(self, blocked_access_ids):
+        """Sets the blocked_access_ids of this GatewayUpdateRemoteAccess.
+
+        Access ID refused Remote Access sessions, even when allowed. Repeat the flag to list several. Pass an empty value to clear the list  # noqa: E501
+
+        :param blocked_access_ids: The blocked_access_ids of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._blocked_access_ids = blocked_access_ids
+
+    @property
+    def capture_keystrokes(self):
+        """Gets the capture_keystrokes of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Record every keystroke exactly as entered in SSH session logs, including input typed at hidden prompts such as password prompts [true/false]  # noqa: E501
+
+        :return: The capture_keystrokes of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: str
+        """
+        return self._capture_keystrokes
+
+    @capture_keystrokes.setter
+    def capture_keystrokes(self, capture_keystrokes):
+        """Sets the capture_keystrokes of this GatewayUpdateRemoteAccess.
+
+        Record every keystroke exactly as entered in SSH session logs, including input typed at hidden prompts such as password prompts [true/false]  # noqa: E501
+
+        :param capture_keystrokes: The capture_keystrokes of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: str
+        """
+
+        self._capture_keystrokes = capture_keystrokes
+
+    @property
+    def capture_output(self):
+        """Gets the capture_output of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Include the target's terminal output in SSH session logs. When set to false, only executed commands are recorded [true/false]  # noqa: E501
+
+        :return: The capture_output of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: str
+        """
+        return self._capture_output
+
+    @capture_output.setter
+    def capture_output(self, capture_output):
+        """Sets the capture_output of this GatewayUpdateRemoteAccess.
+
+        Include the target's terminal output in SSH session logs. When set to false, only executed commands are recorded [true/false]  # noqa: E501
+
+        :param capture_output: The capture_output of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: str
+        """
+
+        self._capture_output = capture_output
 
     @property
     def default_session_ttl_minutes(self):
@@ -291,6 +469,52 @@ class GatewayUpdateRemoteAccess(object):
         """
 
         self._legacy_ssh_algorithm = legacy_ssh_algorithm
+
+    @property
+    def mask_patterns(self):
+        """Gets the mask_patterns of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        An additional RE2 regular expression for redacting values from SSH session logs. Repeat the flag to add more patterns, or pass an empty value to remove all custom patterns  # noqa: E501
+
+        :return: The mask_patterns of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._mask_patterns
+
+    @mask_patterns.setter
+    def mask_patterns(self, mask_patterns):
+        """Sets the mask_patterns of this GatewayUpdateRemoteAccess.
+
+        An additional RE2 regular expression for redacting values from SSH session logs. Repeat the flag to add more patterns, or pass an empty value to remove all custom patterns  # noqa: E501
+
+        :param mask_patterns: The mask_patterns of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._mask_patterns = mask_patterns
+
+    @property
+    def mask_secrets(self):
+        """Gets the mask_secrets of this GatewayUpdateRemoteAccess.  # noqa: E501
+
+        Redact values that match known secret formats in SSH session logs, replacing them with [masked] [true/false]  # noqa: E501
+
+        :return: The mask_secrets of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :rtype: str
+        """
+        return self._mask_secrets
+
+    @mask_secrets.setter
+    def mask_secrets(self, mask_secrets):
+        """Sets the mask_secrets of this GatewayUpdateRemoteAccess.
+
+        Redact values that match known secret formats in SSH session logs, replacing them with [masked] [true/false]  # noqa: E501
+
+        :param mask_secrets: The mask_secrets of this GatewayUpdateRemoteAccess.  # noqa: E501
+        :type: str
+        """
+
+        self._mask_secrets = mask_secrets
 
     @property
     def rdp_target_configuration(self):

@@ -34,8 +34,10 @@ class BastionGlobalConf(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'allowed_access_ids': 'list[str]',
         'allowed_bastion_urls': 'list[str]',
         'allowed_ssh_url': 'str',
+        'blocked_access_ids': 'list[str]',
         'default_session_ttl_minutes': 'int',
         'legacy_signing_alg': 'bool',
         'rdp_username_sub_claim': 'str',
@@ -43,32 +45,40 @@ class BastionGlobalConf(object):
     }
 
     attribute_map = {
+        'allowed_access_ids': 'allowed_access_ids',
         'allowed_bastion_urls': 'allowed_bastion_urls',
         'allowed_ssh_url': 'allowed_ssh_url',
+        'blocked_access_ids': 'blocked_access_ids',
         'default_session_ttl_minutes': 'default_session_ttl_minutes',
         'legacy_signing_alg': 'legacy_signing_alg',
         'rdp_username_sub_claim': 'rdp_username_sub_claim',
         'ssh_username_sub_claim': 'ssh_username_sub_claim'
     }
 
-    def __init__(self, allowed_bastion_urls=None, allowed_ssh_url=None, default_session_ttl_minutes=None, legacy_signing_alg=None, rdp_username_sub_claim=None, ssh_username_sub_claim=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, allowed_access_ids=None, allowed_bastion_urls=None, allowed_ssh_url=None, blocked_access_ids=None, default_session_ttl_minutes=None, legacy_signing_alg=None, rdp_username_sub_claim=None, ssh_username_sub_claim=None, local_vars_configuration=None):  # noqa: E501
         """BastionGlobalConf - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._allowed_access_ids = None
         self._allowed_bastion_urls = None
         self._allowed_ssh_url = None
+        self._blocked_access_ids = None
         self._default_session_ttl_minutes = None
         self._legacy_signing_alg = None
         self._rdp_username_sub_claim = None
         self._ssh_username_sub_claim = None
         self.discriminator = None
 
+        if allowed_access_ids is not None:
+            self.allowed_access_ids = allowed_access_ids
         if allowed_bastion_urls is not None:
             self.allowed_bastion_urls = allowed_bastion_urls
         if allowed_ssh_url is not None:
             self.allowed_ssh_url = allowed_ssh_url
+        if blocked_access_ids is not None:
+            self.blocked_access_ids = blocked_access_ids
         if default_session_ttl_minutes is not None:
             self.default_session_ttl_minutes = default_session_ttl_minutes
         if legacy_signing_alg is not None:
@@ -77,6 +87,29 @@ class BastionGlobalConf(object):
             self.rdp_username_sub_claim = rdp_username_sub_claim
         if ssh_username_sub_claim is not None:
             self.ssh_username_sub_claim = ssh_username_sub_claim
+
+    @property
+    def allowed_access_ids(self):
+        """Gets the allowed_access_ids of this BastionGlobalConf.  # noqa: E501
+
+        Access IDs allowed to open a Remote Access session. An empty list allows every caller that passes RBAC  # noqa: E501
+
+        :return: The allowed_access_ids of this BastionGlobalConf.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._allowed_access_ids
+
+    @allowed_access_ids.setter
+    def allowed_access_ids(self, allowed_access_ids):
+        """Sets the allowed_access_ids of this BastionGlobalConf.
+
+        Access IDs allowed to open a Remote Access session. An empty list allows every caller that passes RBAC  # noqa: E501
+
+        :param allowed_access_ids: The allowed_access_ids of this BastionGlobalConf.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._allowed_access_ids = allowed_access_ids
 
     @property
     def allowed_bastion_urls(self):
@@ -119,6 +152,29 @@ class BastionGlobalConf(object):
         """
 
         self._allowed_ssh_url = allowed_ssh_url
+
+    @property
+    def blocked_access_ids(self):
+        """Gets the blocked_access_ids of this BastionGlobalConf.  # noqa: E501
+
+        Access IDs refused a Remote Access session, even when allowed  # noqa: E501
+
+        :return: The blocked_access_ids of this BastionGlobalConf.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._blocked_access_ids
+
+    @blocked_access_ids.setter
+    def blocked_access_ids(self, blocked_access_ids):
+        """Sets the blocked_access_ids of this BastionGlobalConf.
+
+        Access IDs refused a Remote Access session, even when allowed  # noqa: E501
+
+        :param blocked_access_ids: The blocked_access_ids of this BastionGlobalConf.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._blocked_access_ids = blocked_access_ids
 
     @property
     def default_session_ttl_minutes(self):

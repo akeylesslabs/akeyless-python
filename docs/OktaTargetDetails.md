@@ -4,6 +4,7 @@ OktaTargetDetails defines details for an Okta target
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **okta_api_token** | **str** |  | [optional] 
 **okta_url** | **str** |  | [optional] 
 

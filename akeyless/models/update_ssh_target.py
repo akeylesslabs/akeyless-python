@@ -34,6 +34,7 @@ class UpdateSSHTarget(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_field': 'dict(str, str)',
         'description': 'str',
         'host': 'str',
         'json': 'bool',
@@ -56,6 +57,7 @@ class UpdateSSHTarget(object):
     }
 
     attribute_map = {
+        'custom_field': 'custom-field',
         'description': 'description',
         'host': 'host',
         'json': 'json',
@@ -77,12 +79,13 @@ class UpdateSSHTarget(object):
         'update_version': 'update-version'
     }
 
-    def __init__(self, description=None, host=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, port='22', private_key=None, private_key_password=None, rotate_on_unlock=None, ssh_password=None, ssh_username=None, token=None, uid_token=None, update_version=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_field=None, description=None, host=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, port='22', private_key=None, private_key_password=None, rotate_on_unlock=None, ssh_password=None, ssh_username=None, token=None, uid_token=None, update_version=None, local_vars_configuration=None):  # noqa: E501
         """UpdateSSHTarget - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_field = None
         self._description = None
         self._host = None
         self._json = None
@@ -104,6 +107,8 @@ class UpdateSSHTarget(object):
         self._update_version = None
         self.discriminator = None
 
+        if custom_field is not None:
+            self.custom_field = custom_field
         if description is not None:
             self.description = description
         if host is not None:
@@ -141,6 +146,29 @@ class UpdateSSHTarget(object):
             self.uid_token = uid_token
         if update_version is not None:
             self.update_version = update_version
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this UpdateSSHTarget.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this UpdateSSHTarget.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this UpdateSSHTarget.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this UpdateSSHTarget.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def description(self):

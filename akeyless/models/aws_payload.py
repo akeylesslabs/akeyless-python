@@ -34,34 +34,65 @@ class AWSPayload(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'aws_target_id': 'int',
         'key': 'str',
         'region': 'str',
-        'secret': 'str'
+        'secret': 'str',
+        'session_token': 'str'
     }
 
     attribute_map = {
+        'aws_target_id': 'aws_target_id',
         'key': 'key',
         'region': 'region',
-        'secret': 'secret'
+        'secret': 'secret',
+        'session_token': 'session_token'
     }
 
-    def __init__(self, key=None, region=None, secret=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, aws_target_id=None, key=None, region=None, secret=None, session_token=None, local_vars_configuration=None):  # noqa: E501
         """AWSPayload - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._aws_target_id = None
         self._key = None
         self._region = None
         self._secret = None
+        self._session_token = None
         self.discriminator = None
 
+        if aws_target_id is not None:
+            self.aws_target_id = aws_target_id
         if key is not None:
             self.key = key
         if region is not None:
             self.region = region
         if secret is not None:
             self.secret = secret
+        if session_token is not None:
+            self.session_token = session_token
+
+    @property
+    def aws_target_id(self):
+        """Gets the aws_target_id of this AWSPayload.  # noqa: E501
+
+
+        :return: The aws_target_id of this AWSPayload.  # noqa: E501
+        :rtype: int
+        """
+        return self._aws_target_id
+
+    @aws_target_id.setter
+    def aws_target_id(self, aws_target_id):
+        """Sets the aws_target_id of this AWSPayload.
+
+
+        :param aws_target_id: The aws_target_id of this AWSPayload.  # noqa: E501
+        :type: int
+        """
+
+        self._aws_target_id = aws_target_id
 
     @property
     def key(self):
@@ -125,6 +156,29 @@ class AWSPayload(object):
         """
 
         self._secret = secret
+
+    @property
+    def session_token(self):
+        """Gets the session_token of this AWSPayload.  # noqa: E501
+
+        SessionToken is filled only at run time, from the target; a request that sets it is refused  # noqa: E501
+
+        :return: The session_token of this AWSPayload.  # noqa: E501
+        :rtype: str
+        """
+        return self._session_token
+
+    @session_token.setter
+    def session_token(self, session_token):
+        """Sets the session_token of this AWSPayload.
+
+        SessionToken is filled only at run time, from the target; a request that sets it is refused  # noqa: E501
+
+        :param session_token: The session_token of this AWSPayload.  # noqa: E501
+        :type: str
+        """
+
+        self._session_token = session_token
 
     def to_dict(self):
         """Returns the model properties as a dict"""

@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **audience** | **str** | Token audience | [optional] 
 **auth_mode** | **str** | Authentication mode: \&quot;username\&quot; or \&quot;token\&quot; | [optional] 
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **password** | **str** |  | [optional] 
 **splunk_payload** | [**SplunkPayload**](SplunkPayload.md) |  | [optional] 
 **splunk_url** | **str** | Splunk server URL | [optional] 

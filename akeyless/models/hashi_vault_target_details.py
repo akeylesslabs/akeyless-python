@@ -34,34 +34,60 @@ class HashiVaultTargetDetails(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_fields': 'dict(str, str)',
         'vault_namespaces': 'str',
         'vault_token': 'str',
         'vault_url': 'str'
     }
 
     attribute_map = {
+        'custom_fields': 'custom_fields',
         'vault_namespaces': 'vault_namespaces',
         'vault_token': 'vault_token',
         'vault_url': 'vault_url'
     }
 
-    def __init__(self, vault_namespaces=None, vault_token=None, vault_url=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_fields=None, vault_namespaces=None, vault_token=None, vault_url=None, local_vars_configuration=None):  # noqa: E501
         """HashiVaultTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_fields = None
         self._vault_namespaces = None
         self._vault_token = None
         self._vault_url = None
         self.discriminator = None
 
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if vault_namespaces is not None:
             self.vault_namespaces = vault_namespaces
         if vault_token is not None:
             self.vault_token = vault_token
         if vault_url is not None:
             self.vault_url = vault_url
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this HashiVaultTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this HashiVaultTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this HashiVaultTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this HashiVaultTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def vault_namespaces(self):

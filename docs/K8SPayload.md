@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 **ca** | **list[int]** |  | [optional] 
 **client_cert** | **list[int]** |  | [optional] 
 **client_key** | **list[int]** |  | [optional] 
+**k8s_target_id** | **int** |  | [optional] 
 **namespace** | **str** |  | [optional] 
 **password** | **str** |  | [optional] 
 **server** | **str** |  | [optional] 

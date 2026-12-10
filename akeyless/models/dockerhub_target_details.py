@@ -34,29 +34,55 @@ class DockerhubTargetDetails(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_fields': 'dict(str, str)',
         'password': 'str',
         'user_name': 'str'
     }
 
     attribute_map = {
+        'custom_fields': 'custom_fields',
         'password': 'password',
         'user_name': 'user_name'
     }
 
-    def __init__(self, password=None, user_name=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_fields=None, password=None, user_name=None, local_vars_configuration=None):  # noqa: E501
         """DockerhubTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_fields = None
         self._password = None
         self._user_name = None
         self.discriminator = None
 
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if password is not None:
             self.password = password
         if user_name is not None:
             self.user_name = user_name
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this DockerhubTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this DockerhubTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this DockerhubTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this DockerhubTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def password(self):

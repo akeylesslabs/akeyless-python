@@ -9,6 +9,9 @@ Method | HTTP request | Description
 [**account_custom_field_get**](V2Api.md#account_custom_field_get) | **POST** /account-custom-field-get | Get an account custom field by ID.
 [**account_custom_field_list**](V2Api.md#account_custom_field_list) | **POST** /account-custom-field-list | List all account custom fields.
 [**account_custom_field_update**](V2Api.md#account_custom_field_update) | **POST** /account-custom-field-update | Update a custom field.
+[**ai_connector_add**](V2Api.md#ai_connector_add) | **POST** /ai-connector-add | 
+[**ai_connector_list**](V2Api.md#ai_connector_list) | **POST** /ai-connector-list | 
+[**ai_connector_remove**](V2Api.md#ai_connector_remove) | **POST** /ai-connector-remove | 
 [**alias_details**](V2Api.md#alias_details) | **POST** /alias-details | 
 [**assoc_role_auth_method**](V2Api.md#assoc_role_auth_method) | **POST** /assoc-role-am | 
 [**assoc_target_item**](V2Api.md#assoc_target_item) | **POST** /assoc-target-item | 
@@ -520,6 +523,7 @@ Method | HTTP request | Description
 [**target_create_f5_big_ip**](V2Api.md#target_create_f5_big_ip) | **POST** /target-create-f5-big-ip | 
 [**target_create_gcp**](V2Api.md#target_create_gcp) | **POST** /target-create-gcp | 
 [**target_create_gemini**](V2Api.md#target_create_gemini) | **POST** /target-create-gemini | 
+[**target_create_generic_acme**](V2Api.md#target_create_generic_acme) | **POST** /target-create-acme | 
 [**target_create_github**](V2Api.md#target_create_github) | **POST** /target-create-github | 
 [**target_create_gitlab**](V2Api.md#target_create_gitlab) | **POST** /target-create-gitlab | 
 [**target_create_gke**](V2Api.md#target_create_gke) | **POST** /target-create-gke | 
@@ -567,6 +571,7 @@ Method | HTTP request | Description
 [**target_update_f5_big_ip**](V2Api.md#target_update_f5_big_ip) | **POST** /target-update-f5-big-ip | 
 [**target_update_gcp**](V2Api.md#target_update_gcp) | **POST** /target-update-gcp | 
 [**target_update_gemini**](V2Api.md#target_update_gemini) | **POST** /target-update-gemini | 
+[**target_update_generic_acme**](V2Api.md#target_update_generic_acme) | **POST** /target-update-acme | 
 [**target_update_github**](V2Api.md#target_update_github) | **POST** /target-update-github | 
 [**target_update_gitlab**](V2Api.md#target_update_gitlab) | **POST** /target-update-gitlab | 
 [**target_update_gke**](V2Api.md#target_update_gke) | **POST** /target-update-gke | 
@@ -985,6 +990,186 @@ No authorization required
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** | accountCustomFieldUpdateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add**
+> AIConnectorOutput ai_connector_add(ai_connector_add)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add = akeyless.AiConnectorAdd() # AiConnectorAdd | 
+
+    try:
+        api_response = api_instance.ai_connector_add(ai_connector_add)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add** | [**AiConnectorAdd**](AiConnectorAdd.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_list**
+> ListItemsInPathOutput ai_connector_list(ai_connector_list)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_list = akeyless.AiConnectorList() # AiConnectorList | 
+
+    try:
+        api_response = api_instance.ai_connector_list(ai_connector_list)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_list: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_list** | [**AiConnectorList**](AiConnectorList.md)|  | 
+
+### Return type
+
+[**ListItemsInPathOutput**](ListItemsInPathOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_remove**
+> AIConnectorOutput ai_connector_remove(ai_connector_remove)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_remove = akeyless.AiConnectorRemove() # AiConnectorRemove | 
+
+    try:
+        api_response = api_instance.ai_connector_remove(ai_connector_remove)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_remove: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_remove** | [**AiConnectorRemove**](AiConnectorRemove.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
 **0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
@@ -31638,6 +31823,66 @@ No authorization required
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **target_create_generic_acme**
+> TargetCreateOutput target_create_generic_acme(target_create_generic_acme)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    target_create_generic_acme = akeyless.TargetCreateGenericACME() # TargetCreateGenericACME | 
+
+    try:
+        api_response = api_instance.target_create_generic_acme(target_create_generic_acme)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->target_create_generic_acme: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **target_create_generic_acme** | [**TargetCreateGenericACME**](TargetCreateGenericACME.md)|  | 
+
+### Return type
+
+[**TargetCreateOutput**](TargetCreateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**201** | targetCreateGenericACMEResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **target_create_github**
 > TargetCreateOutput target_create_github(target_create_github)
 
@@ -34454,6 +34699,66 @@ No authorization required
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **201** | targetUpdateGeminiResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **target_update_generic_acme**
+> TargetUpdateOutput target_update_generic_acme(target_update_generic_acme)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    target_update_generic_acme = akeyless.TargetUpdateGenericACME() # TargetUpdateGenericACME | 
+
+    try:
+        api_response = api_instance.target_update_generic_acme(target_update_generic_acme)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->target_update_generic_acme: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **target_update_generic_acme** | [**TargetUpdateGenericACME**](TargetUpdateGenericACME.md)|  | 
+
+### Return type
+
+[**TargetUpdateOutput**](TargetUpdateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**201** | targetUpdateGenericACMEResponse wraps response body. |  -  |
 **0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)

@@ -34,6 +34,7 @@ class TargetCreateWeb(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_field': 'dict(str, str)',
         'delete_protection': 'str',
         'description': 'str',
         'json': 'bool',
@@ -49,6 +50,7 @@ class TargetCreateWeb(object):
     }
 
     attribute_map = {
+        'custom_field': 'custom-field',
         'delete_protection': 'delete_protection',
         'description': 'description',
         'json': 'json',
@@ -63,12 +65,13 @@ class TargetCreateWeb(object):
         'url': 'url'
     }
 
-    def __init__(self, delete_protection=None, description=None, json=False, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, rotate_on_unlock=None, token=None, uid_token=None, url=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_field=None, delete_protection=None, description=None, json=False, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, rotate_on_unlock=None, token=None, uid_token=None, url=None, local_vars_configuration=None):  # noqa: E501
         """TargetCreateWeb - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_field = None
         self._delete_protection = None
         self._description = None
         self._json = None
@@ -83,6 +86,8 @@ class TargetCreateWeb(object):
         self._url = None
         self.discriminator = None
 
+        if custom_field is not None:
+            self.custom_field = custom_field
         if delete_protection is not None:
             self.delete_protection = delete_protection
         if description is not None:
@@ -106,6 +111,29 @@ class TargetCreateWeb(object):
             self.uid_token = uid_token
         if url is not None:
             self.url = url
+
+    @property
+    def custom_field(self):
+        """Gets the custom_field of this TargetCreateWeb.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this TargetCreateWeb.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this TargetCreateWeb.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this TargetCreateWeb.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
 
     @property
     def delete_protection(self):

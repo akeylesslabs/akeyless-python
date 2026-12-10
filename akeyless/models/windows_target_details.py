@@ -36,6 +36,7 @@ class WindowsTargetDetails(object):
     openapi_types = {
         'certificate': 'str',
         'connection_type': 'str',
+        'custom_fields': 'dict(str, str)',
         'domain_name': 'str',
         'hostname': 'str',
         'password': 'str',
@@ -47,6 +48,7 @@ class WindowsTargetDetails(object):
     attribute_map = {
         'certificate': 'certificate',
         'connection_type': 'connection_type',
+        'custom_fields': 'custom_fields',
         'domain_name': 'domain_name',
         'hostname': 'hostname',
         'password': 'password',
@@ -55,7 +57,7 @@ class WindowsTargetDetails(object):
         'username': 'username'
     }
 
-    def __init__(self, certificate=None, connection_type=None, domain_name=None, hostname=None, password=None, port=None, use_tls=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, certificate=None, connection_type=None, custom_fields=None, domain_name=None, hostname=None, password=None, port=None, use_tls=None, username=None, local_vars_configuration=None):  # noqa: E501
         """WindowsTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -63,6 +65,7 @@ class WindowsTargetDetails(object):
 
         self._certificate = None
         self._connection_type = None
+        self._custom_fields = None
         self._domain_name = None
         self._hostname = None
         self._password = None
@@ -75,6 +78,8 @@ class WindowsTargetDetails(object):
             self.certificate = certificate
         if connection_type is not None:
             self.connection_type = connection_type
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if domain_name is not None:
             self.domain_name = domain_name
         if hostname is not None:
@@ -129,6 +134,27 @@ class WindowsTargetDetails(object):
         """
 
         self._connection_type = connection_type
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this WindowsTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this WindowsTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this WindowsTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this WindowsTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def domain_name(self):

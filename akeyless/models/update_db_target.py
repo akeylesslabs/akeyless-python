@@ -65,7 +65,12 @@ class UpdateDBTarget(object):
         'mongodb_uri_options': 'str',
         'name': 'str',
         'new_name': 'str',
+        'oracle_failover_timeout': 'int',
         'oracle_service_name': 'str',
+        'oracle_standby_host': 'str',
+        'oracle_standby_port': 'str',
+        'oracle_standby_remove': 'bool',
+        'oracle_standby_service': 'str',
         'oracle_wallet_login_type': 'str',
         'oracle_wallet_p12_file_data': 'str',
         'oracle_wallet_sso_file_data': 'str',
@@ -117,7 +122,12 @@ class UpdateDBTarget(object):
         'mongodb_uri_options': 'mongodb-uri-options',
         'name': 'name',
         'new_name': 'new-name',
+        'oracle_failover_timeout': 'oracle-failover-timeout',
         'oracle_service_name': 'oracle-service-name',
+        'oracle_standby_host': 'oracle-standby-host',
+        'oracle_standby_port': 'oracle-standby-port',
+        'oracle_standby_remove': 'oracle-standby-remove',
+        'oracle_standby_service': 'oracle-standby-service',
         'oracle_wallet_login_type': 'oracle-wallet-login-type',
         'oracle_wallet_p12_file_data': 'oracle-wallet-p12-file-data',
         'oracle_wallet_sso_file_data': 'oracle-wallet-sso-file-data',
@@ -137,7 +147,7 @@ class UpdateDBTarget(object):
         'user_name': 'user-name'
     }
 
-    def __init__(self, azure_client_id=None, azure_client_secret=None, azure_tenant_id=None, client_certificate=None, client_key_passphrase=None, client_private_key=None, cloud_service_provider=None, cluster_mode=None, comment=None, connection_type='credentials', db_name=None, db_server_certificates=None, db_server_name=None, db_type=None, description=None, enable_mtls=None, host=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, mongodb_atlas=None, mongodb_atlas_api_private_key=None, mongodb_atlas_api_public_key=None, mongodb_atlas_project_id=None, mongodb_default_auth_db=None, mongodb_uri_options=None, name=None, new_name=None, oracle_service_name=None, oracle_wallet_login_type=None, oracle_wallet_p12_file_data=None, oracle_wallet_sso_file_data=None, parent_target_name=None, port=None, pwd=None, rotate_on_unlock=None, skip_server_name_validation=None, snowflake_account=None, snowflake_api_private_key=None, snowflake_api_private_key_password=None, ssl=False, ssl_certificate=None, token=None, uid_token=None, update_version=None, user_name=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, azure_client_id=None, azure_client_secret=None, azure_tenant_id=None, client_certificate=None, client_key_passphrase=None, client_private_key=None, cloud_service_provider=None, cluster_mode=None, comment=None, connection_type='credentials', db_name=None, db_server_certificates=None, db_server_name=None, db_type=None, description=None, enable_mtls=None, host=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, mongodb_atlas=None, mongodb_atlas_api_private_key=None, mongodb_atlas_api_public_key=None, mongodb_atlas_project_id=None, mongodb_default_auth_db=None, mongodb_uri_options=None, name=None, new_name=None, oracle_failover_timeout=None, oracle_service_name=None, oracle_standby_host=None, oracle_standby_port='the primary port). Requires --oracle-standby-host.', oracle_standby_remove=None, oracle_standby_service='--oracle-service-name). Requires --oracle-standby-host.', oracle_wallet_login_type=None, oracle_wallet_p12_file_data=None, oracle_wallet_sso_file_data=None, parent_target_name=None, port=None, pwd=None, rotate_on_unlock=None, skip_server_name_validation=None, snowflake_account=None, snowflake_api_private_key=None, snowflake_api_private_key_password=None, ssl=False, ssl_certificate=None, token=None, uid_token=None, update_version=None, user_name=None, local_vars_configuration=None):  # noqa: E501
         """UpdateDBTarget - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -174,7 +184,12 @@ class UpdateDBTarget(object):
         self._mongodb_uri_options = None
         self._name = None
         self._new_name = None
+        self._oracle_failover_timeout = None
         self._oracle_service_name = None
+        self._oracle_standby_host = None
+        self._oracle_standby_port = None
+        self._oracle_standby_remove = None
+        self._oracle_standby_service = None
         self._oracle_wallet_login_type = None
         self._oracle_wallet_p12_file_data = None
         self._oracle_wallet_sso_file_data = None
@@ -253,8 +268,18 @@ class UpdateDBTarget(object):
         self.name = name
         if new_name is not None:
             self.new_name = new_name
+        if oracle_failover_timeout is not None:
+            self.oracle_failover_timeout = oracle_failover_timeout
         if oracle_service_name is not None:
             self.oracle_service_name = oracle_service_name
+        if oracle_standby_host is not None:
+            self.oracle_standby_host = oracle_standby_host
+        if oracle_standby_port is not None:
+            self.oracle_standby_port = oracle_standby_port
+        if oracle_standby_remove is not None:
+            self.oracle_standby_remove = oracle_standby_remove
+        if oracle_standby_service is not None:
+            self.oracle_standby_service = oracle_standby_service
         if oracle_wallet_login_type is not None:
             self.oracle_wallet_login_type = oracle_wallet_login_type
         if oracle_wallet_p12_file_data is not None:
@@ -1002,6 +1027,29 @@ class UpdateDBTarget(object):
         self._new_name = new_name
 
     @property
+    def oracle_failover_timeout(self):
+        """Gets the oracle_failover_timeout of this UpdateDBTarget.  # noqa: E501
+
+        Connection timeout per host in seconds, 1-60 (default 3). Requires --oracle-standby-host.  # noqa: E501
+
+        :return: The oracle_failover_timeout of this UpdateDBTarget.  # noqa: E501
+        :rtype: int
+        """
+        return self._oracle_failover_timeout
+
+    @oracle_failover_timeout.setter
+    def oracle_failover_timeout(self, oracle_failover_timeout):
+        """Sets the oracle_failover_timeout of this UpdateDBTarget.
+
+        Connection timeout per host in seconds, 1-60 (default 3). Requires --oracle-standby-host.  # noqa: E501
+
+        :param oracle_failover_timeout: The oracle_failover_timeout of this UpdateDBTarget.  # noqa: E501
+        :type: int
+        """
+
+        self._oracle_failover_timeout = oracle_failover_timeout
+
+    @property
     def oracle_service_name(self):
         """Gets the oracle_service_name of this UpdateDBTarget.  # noqa: E501
 
@@ -1023,6 +1071,94 @@ class UpdateDBTarget(object):
         """
 
         self._oracle_service_name = oracle_service_name
+
+    @property
+    def oracle_standby_host(self):
+        """Gets the oracle_standby_host of this UpdateDBTarget.  # noqa: E501
+
+        Standby DB host. Setting it turns on Primary + Standby mode. On update, the standby flags replace the stored standby.  # noqa: E501
+
+        :return: The oracle_standby_host of this UpdateDBTarget.  # noqa: E501
+        :rtype: str
+        """
+        return self._oracle_standby_host
+
+    @oracle_standby_host.setter
+    def oracle_standby_host(self, oracle_standby_host):
+        """Sets the oracle_standby_host of this UpdateDBTarget.
+
+        Standby DB host. Setting it turns on Primary + Standby mode. On update, the standby flags replace the stored standby.  # noqa: E501
+
+        :param oracle_standby_host: The oracle_standby_host of this UpdateDBTarget.  # noqa: E501
+        :type: str
+        """
+
+        self._oracle_standby_host = oracle_standby_host
+
+    @property
+    def oracle_standby_port(self):
+        """Gets the oracle_standby_port of this UpdateDBTarget.  # noqa: E501
+
+
+        :return: The oracle_standby_port of this UpdateDBTarget.  # noqa: E501
+        :rtype: str
+        """
+        return self._oracle_standby_port
+
+    @oracle_standby_port.setter
+    def oracle_standby_port(self, oracle_standby_port):
+        """Sets the oracle_standby_port of this UpdateDBTarget.
+
+
+        :param oracle_standby_port: The oracle_standby_port of this UpdateDBTarget.  # noqa: E501
+        :type: str
+        """
+
+        self._oracle_standby_port = oracle_standby_port
+
+    @property
+    def oracle_standby_remove(self):
+        """Gets the oracle_standby_remove of this UpdateDBTarget.  # noqa: E501
+
+        Remove the standby and return the target to Single Host mode (update only).  # noqa: E501
+
+        :return: The oracle_standby_remove of this UpdateDBTarget.  # noqa: E501
+        :rtype: bool
+        """
+        return self._oracle_standby_remove
+
+    @oracle_standby_remove.setter
+    def oracle_standby_remove(self, oracle_standby_remove):
+        """Sets the oracle_standby_remove of this UpdateDBTarget.
+
+        Remove the standby and return the target to Single Host mode (update only).  # noqa: E501
+
+        :param oracle_standby_remove: The oracle_standby_remove of this UpdateDBTarget.  # noqa: E501
+        :type: bool
+        """
+
+        self._oracle_standby_remove = oracle_standby_remove
+
+    @property
+    def oracle_standby_service(self):
+        """Gets the oracle_standby_service of this UpdateDBTarget.  # noqa: E501
+
+
+        :return: The oracle_standby_service of this UpdateDBTarget.  # noqa: E501
+        :rtype: str
+        """
+        return self._oracle_standby_service
+
+    @oracle_standby_service.setter
+    def oracle_standby_service(self, oracle_standby_service):
+        """Sets the oracle_standby_service of this UpdateDBTarget.
+
+
+        :param oracle_standby_service: The oracle_standby_service of this UpdateDBTarget.  # noqa: E501
+        :type: str
+        """
+
+        self._oracle_standby_service = oracle_standby_service
 
     @property
     def oracle_wallet_login_type(self):

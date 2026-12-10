@@ -878,7 +878,7 @@ class CreateRotatedSecret(object):
     def rotate_after_disconnect(self):
         """Gets the rotate_after_disconnect of this CreateRotatedSecret.  # noqa: E501
 
-        StringOrBool accepts JSON strings, booleans, and numbers for backward compatibility with older SDK versions that send boolean values for rotate-after-disconnect.  # noqa: E501
+        Rotate after SRA session ends [false/true/0 (immediate) or minutes to delay]  # noqa: E501
 
         :return: The rotate_after_disconnect of this CreateRotatedSecret.  # noqa: E501
         :rtype: str
@@ -889,7 +889,7 @@ class CreateRotatedSecret(object):
     def rotate_after_disconnect(self, rotate_after_disconnect):
         """Sets the rotate_after_disconnect of this CreateRotatedSecret.
 
-        StringOrBool accepts JSON strings, booleans, and numbers for backward compatibility with older SDK versions that send boolean values for rotate-after-disconnect.  # noqa: E501
+        Rotate after SRA session ends [false/true/0 (immediate) or minutes to delay]  # noqa: E501
 
         :param rotate_after_disconnect: The rotate_after_disconnect of this CreateRotatedSecret.  # noqa: E501
         :type: str

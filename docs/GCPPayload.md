@@ -4,6 +4,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **gcp_credentials_json** | **str** |  | [optional] 
+**gcp_target_id** | **int** |  | [optional] 
 **project_id** | **str** |  | [optional] 
 **use_gw_cloud_identity** | **bool** |  | [optional] 
 

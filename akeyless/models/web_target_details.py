@@ -34,24 +34,50 @@ class WebTargetDetails(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_fields': 'dict(str, str)',
         'url': 'str'
     }
 
     attribute_map = {
+        'custom_fields': 'custom_fields',
         'url': 'url'
     }
 
-    def __init__(self, url=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_fields=None, url=None, local_vars_configuration=None):  # noqa: E501
         """WebTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_fields = None
         self._url = None
         self.discriminator = None
 
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if url is not None:
             self.url = url
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this WebTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this WebTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this WebTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this WebTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def url(self):

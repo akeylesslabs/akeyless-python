@@ -34,29 +34,55 @@ class OktaTargetDetails(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_fields': 'dict(str, str)',
         'okta_api_token': 'str',
         'okta_url': 'str'
     }
 
     attribute_map = {
+        'custom_fields': 'custom_fields',
         'okta_api_token': 'okta_api_token',
         'okta_url': 'okta_url'
     }
 
-    def __init__(self, okta_api_token=None, okta_url=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_fields=None, okta_api_token=None, okta_url=None, local_vars_configuration=None):  # noqa: E501
         """OktaTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_fields = None
         self._okta_api_token = None
         self._okta_url = None
         self.discriminator = None
 
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if okta_api_token is not None:
             self.okta_api_token = okta_api_token
         if okta_url is not None:
             self.okta_url = okta_url
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this OktaTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this OktaTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this OktaTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this OktaTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def okta_api_token(self):

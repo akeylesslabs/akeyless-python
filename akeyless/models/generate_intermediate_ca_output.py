@@ -34,65 +34,39 @@ class GenerateIntermediateCAOutput(object):
                             and the value is json key in definition.
     """
     openapi_types = {
-        'certificate_name': 'str',
         'issuer_display_id': 'str',
         'issuer_name': 'str',
         'key_name': 'str',
-        'scep_url': 'str'
+        'ra_key_name': 'str'
     }
 
     attribute_map = {
-        'certificate_name': 'certificate_name',
         'issuer_display_id': 'issuer_display_id',
         'issuer_name': 'issuer_name',
         'key_name': 'key_name',
-        'scep_url': 'scep_url'
+        'ra_key_name': 'ra_key_name'
     }
 
-    def __init__(self, certificate_name=None, issuer_display_id=None, issuer_name=None, key_name=None, scep_url=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, issuer_display_id=None, issuer_name=None, key_name=None, ra_key_name=None, local_vars_configuration=None):  # noqa: E501
         """GenerateIntermediateCAOutput - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
-        self._certificate_name = None
         self._issuer_display_id = None
         self._issuer_name = None
         self._key_name = None
-        self._scep_url = None
+        self._ra_key_name = None
         self.discriminator = None
 
-        if certificate_name is not None:
-            self.certificate_name = certificate_name
         if issuer_display_id is not None:
             self.issuer_display_id = issuer_display_id
         if issuer_name is not None:
             self.issuer_name = issuer_name
         if key_name is not None:
             self.key_name = key_name
-        if scep_url is not None:
-            self.scep_url = scep_url
-
-    @property
-    def certificate_name(self):
-        """Gets the certificate_name of this GenerateIntermediateCAOutput.  # noqa: E501
-
-
-        :return: The certificate_name of this GenerateIntermediateCAOutput.  # noqa: E501
-        :rtype: str
-        """
-        return self._certificate_name
-
-    @certificate_name.setter
-    def certificate_name(self, certificate_name):
-        """Sets the certificate_name of this GenerateIntermediateCAOutput.
-
-
-        :param certificate_name: The certificate_name of this GenerateIntermediateCAOutput.  # noqa: E501
-        :type: str
-        """
-
-        self._certificate_name = certificate_name
+        if ra_key_name is not None:
+            self.ra_key_name = ra_key_name
 
     @property
     def issuer_display_id(self):
@@ -158,25 +132,25 @@ class GenerateIntermediateCAOutput(object):
         self._key_name = key_name
 
     @property
-    def scep_url(self):
-        """Gets the scep_url of this GenerateIntermediateCAOutput.  # noqa: E501
+    def ra_key_name(self):
+        """Gets the ra_key_name of this GenerateIntermediateCAOutput.  # noqa: E501
 
 
-        :return: The scep_url of this GenerateIntermediateCAOutput.  # noqa: E501
+        :return: The ra_key_name of this GenerateIntermediateCAOutput.  # noqa: E501
         :rtype: str
         """
-        return self._scep_url
+        return self._ra_key_name
 
-    @scep_url.setter
-    def scep_url(self, scep_url):
-        """Sets the scep_url of this GenerateIntermediateCAOutput.
+    @ra_key_name.setter
+    def ra_key_name(self, ra_key_name):
+        """Sets the ra_key_name of this GenerateIntermediateCAOutput.
 
 
-        :param scep_url: The scep_url of this GenerateIntermediateCAOutput.  # noqa: E501
+        :param ra_key_name: The ra_key_name of this GenerateIntermediateCAOutput.  # noqa: E501
         :type: str
         """
 
-        self._scep_url = scep_url
+        self._ra_key_name = ra_key_name
 
     def to_dict(self):
         """Returns the model properties as a dict"""

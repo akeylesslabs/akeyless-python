@@ -39,6 +39,7 @@ class Item(object):
         'access_request_status': 'str',
         'auto_rotate': 'bool',
         'bastion_details': 'BastionsList',
+        'cert_issuer_scep_ra_key_name': 'str',
         'cert_issuer_signer_key_name': 'str',
         'certificate_issue_details': 'CertificateIssueInfo',
         'certificates': 'str',
@@ -76,6 +77,7 @@ class Item(object):
         'protection_key_type': 'str',
         'public_value': 'str',
         'rotation_interval': 'int',
+        'rotator_target_with_customer_fragment': 'bool',
         'shared_by': 'RuleAssigner',
         'target_versions': 'list[TargetItemVersion]',
         'usc_sync_associated_items': 'list[ItemUSCSyncAssociation]',
@@ -88,6 +90,7 @@ class Item(object):
         'access_request_status': 'access_request_status',
         'auto_rotate': 'auto_rotate',
         'bastion_details': 'bastion_details',
+        'cert_issuer_scep_ra_key_name': 'cert_issuer_scep_ra_key_name',
         'cert_issuer_signer_key_name': 'cert_issuer_signer_key_name',
         'certificate_issue_details': 'certificate_issue_details',
         'certificates': 'certificates',
@@ -125,13 +128,14 @@ class Item(object):
         'protection_key_type': 'protection_key_type',
         'public_value': 'public_value',
         'rotation_interval': 'rotation_interval',
+        'rotator_target_with_customer_fragment': 'rotator_target_with_customer_fragment',
         'shared_by': 'shared_by',
         'target_versions': 'target_versions',
         'usc_sync_associated_items': 'usc_sync_associated_items',
         'with_customer_fragment': 'with_customer_fragment'
     }
 
-    def __init__(self, access_date=None, access_date_display=None, access_request_status=None, auto_rotate=None, bastion_details=None, cert_issuer_signer_key_name=None, certificate_issue_details=None, certificates=None, client_permissions=None, creation_date=None, customer_fragment_id=None, delete_protection=None, deletion_date=None, display_id=None, file_download=None, gateway_details=None, is_access_request_enabled=None, is_enabled=None, item_accessibility=None, item_custom_fields_details=None, item_general_info=None, item_id=None, item_metadata=None, item_name=None, item_size=None, item_state=None, item_sub_type=None, item_tags=None, item_targets_assoc=None, item_type=None, item_versions=None, last_access_request_status=None, last_rotation_date=None, last_version=None, linked_details=None, locking_info=None, modification_date=None, next_rotation_date=None, protection_key_name=None, protection_key_type=None, public_value=None, rotation_interval=None, shared_by=None, target_versions=None, usc_sync_associated_items=None, with_customer_fragment=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_date=None, access_date_display=None, access_request_status=None, auto_rotate=None, bastion_details=None, cert_issuer_scep_ra_key_name=None, cert_issuer_signer_key_name=None, certificate_issue_details=None, certificates=None, client_permissions=None, creation_date=None, customer_fragment_id=None, delete_protection=None, deletion_date=None, display_id=None, file_download=None, gateway_details=None, is_access_request_enabled=None, is_enabled=None, item_accessibility=None, item_custom_fields_details=None, item_general_info=None, item_id=None, item_metadata=None, item_name=None, item_size=None, item_state=None, item_sub_type=None, item_tags=None, item_targets_assoc=None, item_type=None, item_versions=None, last_access_request_status=None, last_rotation_date=None, last_version=None, linked_details=None, locking_info=None, modification_date=None, next_rotation_date=None, protection_key_name=None, protection_key_type=None, public_value=None, rotation_interval=None, rotator_target_with_customer_fragment=None, shared_by=None, target_versions=None, usc_sync_associated_items=None, with_customer_fragment=None, local_vars_configuration=None):  # noqa: E501
         """Item - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -142,6 +146,7 @@ class Item(object):
         self._access_request_status = None
         self._auto_rotate = None
         self._bastion_details = None
+        self._cert_issuer_scep_ra_key_name = None
         self._cert_issuer_signer_key_name = None
         self._certificate_issue_details = None
         self._certificates = None
@@ -179,6 +184,7 @@ class Item(object):
         self._protection_key_type = None
         self._public_value = None
         self._rotation_interval = None
+        self._rotator_target_with_customer_fragment = None
         self._shared_by = None
         self._target_versions = None
         self._usc_sync_associated_items = None
@@ -195,6 +201,8 @@ class Item(object):
             self.auto_rotate = auto_rotate
         if bastion_details is not None:
             self.bastion_details = bastion_details
+        if cert_issuer_scep_ra_key_name is not None:
+            self.cert_issuer_scep_ra_key_name = cert_issuer_scep_ra_key_name
         if cert_issuer_signer_key_name is not None:
             self.cert_issuer_signer_key_name = cert_issuer_signer_key_name
         if certificate_issue_details is not None:
@@ -269,6 +277,8 @@ class Item(object):
             self.public_value = public_value
         if rotation_interval is not None:
             self.rotation_interval = rotation_interval
+        if rotator_target_with_customer_fragment is not None:
+            self.rotator_target_with_customer_fragment = rotator_target_with_customer_fragment
         if shared_by is not None:
             self.shared_by = shared_by
         if target_versions is not None:
@@ -382,6 +392,27 @@ class Item(object):
         """
 
         self._bastion_details = bastion_details
+
+    @property
+    def cert_issuer_scep_ra_key_name(self):
+        """Gets the cert_issuer_scep_ra_key_name of this Item.  # noqa: E501
+
+
+        :return: The cert_issuer_scep_ra_key_name of this Item.  # noqa: E501
+        :rtype: str
+        """
+        return self._cert_issuer_scep_ra_key_name
+
+    @cert_issuer_scep_ra_key_name.setter
+    def cert_issuer_scep_ra_key_name(self, cert_issuer_scep_ra_key_name):
+        """Sets the cert_issuer_scep_ra_key_name of this Item.
+
+
+        :param cert_issuer_scep_ra_key_name: The cert_issuer_scep_ra_key_name of this Item.  # noqa: E501
+        :type: str
+        """
+
+        self._cert_issuer_scep_ra_key_name = cert_issuer_scep_ra_key_name
 
     @property
     def cert_issuer_signer_key_name(self):
@@ -1161,6 +1192,29 @@ class Item(object):
         """
 
         self._rotation_interval = rotation_interval
+
+    @property
+    def rotator_target_with_customer_fragment(self):
+        """Gets the rotator_target_with_customer_fragment of this Item.  # noqa: E501
+
+        For rotated secrets with rotator type target: whether the protection key of the associated target's current version, which protects the rotated credentials, is backed by a customer fragment. Older target versions keep the key they were saved with. The key name is not returned on purpose: a caller of describe-item may not be allowed to describe the target or its key  # noqa: E501
+
+        :return: The rotator_target_with_customer_fragment of this Item.  # noqa: E501
+        :rtype: bool
+        """
+        return self._rotator_target_with_customer_fragment
+
+    @rotator_target_with_customer_fragment.setter
+    def rotator_target_with_customer_fragment(self, rotator_target_with_customer_fragment):
+        """Sets the rotator_target_with_customer_fragment of this Item.
+
+        For rotated secrets with rotator type target: whether the protection key of the associated target's current version, which protects the rotated credentials, is backed by a customer fragment. Older target versions keep the key they were saved with. The key name is not returned on purpose: a caller of describe-item may not be allowed to describe the target or its key  # noqa: E501
+
+        :param rotator_target_with_customer_fragment: The rotator_target_with_customer_fragment of this Item.  # noqa: E501
+        :type: bool
+        """
+
+        self._rotator_target_with_customer_fragment = rotator_target_with_customer_fragment
 
     @property
     def shared_by(self):

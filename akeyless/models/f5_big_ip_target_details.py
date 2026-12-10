@@ -34,34 +34,60 @@ class F5BigIpTargetDetails(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_fields': 'dict(str, str)',
         'password': 'str',
         'url': 'str',
         'username': 'str'
     }
 
     attribute_map = {
+        'custom_fields': 'custom_fields',
         'password': 'password',
         'url': 'url',
         'username': 'username'
     }
 
-    def __init__(self, password=None, url=None, username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_fields=None, password=None, url=None, username=None, local_vars_configuration=None):  # noqa: E501
         """F5BigIpTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_fields = None
         self._password = None
         self._url = None
         self._username = None
         self.discriminator = None
 
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if password is not None:
             self.password = password
         if url is not None:
             self.url = url
         if username is not None:
             self.username = username
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this F5BigIpTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this F5BigIpTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this F5BigIpTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this F5BigIpTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def password(self):

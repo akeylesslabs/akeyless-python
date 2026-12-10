@@ -34,6 +34,7 @@ class AzurePayload(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'azure_target_id': 'int',
         'client': 'str',
         'name': 'str',
         'secret': 'str',
@@ -41,24 +42,28 @@ class AzurePayload(object):
     }
 
     attribute_map = {
+        'azure_target_id': 'azure_target_id',
         'client': 'client',
         'name': 'name',
         'secret': 'secret',
         'tenant': 'tenant'
     }
 
-    def __init__(self, client=None, name=None, secret=None, tenant=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, azure_target_id=None, client=None, name=None, secret=None, tenant=None, local_vars_configuration=None):  # noqa: E501
         """AzurePayload - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._azure_target_id = None
         self._client = None
         self._name = None
         self._secret = None
         self._tenant = None
         self.discriminator = None
 
+        if azure_target_id is not None:
+            self.azure_target_id = azure_target_id
         if client is not None:
             self.client = client
         if name is not None:
@@ -67,6 +72,27 @@ class AzurePayload(object):
             self.secret = secret
         if tenant is not None:
             self.tenant = tenant
+
+    @property
+    def azure_target_id(self):
+        """Gets the azure_target_id of this AzurePayload.  # noqa: E501
+
+
+        :return: The azure_target_id of this AzurePayload.  # noqa: E501
+        :rtype: int
+        """
+        return self._azure_target_id
+
+    @azure_target_id.setter
+    def azure_target_id(self, azure_target_id):
+        """Sets the azure_target_id of this AzurePayload.
+
+
+        :param azure_target_id: The azure_target_id of this AzurePayload.  # noqa: E501
+        :type: int
+        """
+
+        self._azure_target_id = azure_target_id
 
     @property
     def client(self):

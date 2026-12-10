@@ -2234,7 +2234,7 @@ class GatewayUpdateMigration(object):
     def target_name(self):
         """Gets the target_name of this GatewayUpdateMigration.  # noqa: E501
 
-        Name of existing target to use to create the migration  # noqa: E501
+        Name of an existing target whose credentials the migration uses instead of typed-in credentials (relevant only for AWS, Azure Key Vault, GCP, HashiCorp Vault and K8s migrations)  # noqa: E501
 
         :return: The target_name of this GatewayUpdateMigration.  # noqa: E501
         :rtype: str
@@ -2245,7 +2245,7 @@ class GatewayUpdateMigration(object):
     def target_name(self, target_name):
         """Sets the target_name of this GatewayUpdateMigration.
 
-        Name of existing target to use to create the migration  # noqa: E501
+        Name of an existing target whose credentials the migration uses instead of typed-in credentials (relevant only for AWS, Azure Key Vault, GCP, HashiCorp Vault and K8s migrations)  # noqa: E501
 
         :param target_name: The target_name of this GatewayUpdateMigration.  # noqa: E501
         :type: str

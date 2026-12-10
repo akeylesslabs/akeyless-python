@@ -36,16 +36,22 @@ class ListItemsOutput(object):
     openapi_types = {
         'has_next': 'bool',
         'items': 'list[Item]',
-        'next_page': 'str'
+        'key_details_included': 'bool',
+        'key_details_partial': 'bool',
+        'next_page': 'str',
+        'protection_key_names_partial': 'bool'
     }
 
     attribute_map = {
         'has_next': 'has_next',
         'items': 'items',
-        'next_page': 'next_page'
+        'key_details_included': 'key_details_included',
+        'key_details_partial': 'key_details_partial',
+        'next_page': 'next_page',
+        'protection_key_names_partial': 'protection_key_names_partial'
     }
 
-    def __init__(self, has_next=None, items=None, next_page=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, has_next=None, items=None, key_details_included=None, key_details_partial=None, next_page=None, protection_key_names_partial=None, local_vars_configuration=None):  # noqa: E501
         """ListItemsOutput - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -53,15 +59,24 @@ class ListItemsOutput(object):
 
         self._has_next = None
         self._items = None
+        self._key_details_included = None
+        self._key_details_partial = None
         self._next_page = None
+        self._protection_key_names_partial = None
         self.discriminator = None
 
         if has_next is not None:
             self.has_next = has_next
         if items is not None:
             self.items = items
+        if key_details_included is not None:
+            self.key_details_included = key_details_included
+        if key_details_partial is not None:
+            self.key_details_partial = key_details_partial
         if next_page is not None:
             self.next_page = next_page
+        if protection_key_names_partial is not None:
+            self.protection_key_names_partial = protection_key_names_partial
 
     @property
     def has_next(self):
@@ -106,6 +121,52 @@ class ListItemsOutput(object):
         self._items = items
 
     @property
+    def key_details_included(self):
+        """Gets the key_details_included of this ListItemsOutput.  # noqa: E501
+
+        KeyDetailsIncluded is set when WithKeyDetails was asked for and served; a server without the option leaves it false.  # noqa: E501
+
+        :return: The key_details_included of this ListItemsOutput.  # noqa: E501
+        :rtype: bool
+        """
+        return self._key_details_included
+
+    @key_details_included.setter
+    def key_details_included(self, key_details_included):
+        """Sets the key_details_included of this ListItemsOutput.
+
+        KeyDetailsIncluded is set when WithKeyDetails was asked for and served; a server without the option leaves it false.  # noqa: E501
+
+        :param key_details_included: The key_details_included of this ListItemsOutput.  # noqa: E501
+        :type: bool
+        """
+
+        self._key_details_included = key_details_included
+
+    @property
+    def key_details_partial(self):
+        """Gets the key_details_partial of this ListItemsOutput.  # noqa: E501
+
+        KeyDetailsPartial is set when the key details of some keys of this page could not be read: those keys are listed without them.  # noqa: E501
+
+        :return: The key_details_partial of this ListItemsOutput.  # noqa: E501
+        :rtype: bool
+        """
+        return self._key_details_partial
+
+    @key_details_partial.setter
+    def key_details_partial(self, key_details_partial):
+        """Sets the key_details_partial of this ListItemsOutput.
+
+        KeyDetailsPartial is set when the key details of some keys of this page could not be read: those keys are listed without them.  # noqa: E501
+
+        :param key_details_partial: The key_details_partial of this ListItemsOutput.  # noqa: E501
+        :type: bool
+        """
+
+        self._key_details_partial = key_details_partial
+
+    @property
     def next_page(self):
         """Gets the next_page of this ListItemsOutput.  # noqa: E501
 
@@ -125,6 +186,29 @@ class ListItemsOutput(object):
         """
 
         self._next_page = next_page
+
+    @property
+    def protection_key_names_partial(self):
+        """Gets the protection_key_names_partial of this ListItemsOutput.  # noqa: E501
+
+        ProtectionKeyNamesPartial is set when WithProtectionKeyName was asked for and the protection keys of some secrets of this page could not be read: those secrets are listed without the name.  # noqa: E501
+
+        :return: The protection_key_names_partial of this ListItemsOutput.  # noqa: E501
+        :rtype: bool
+        """
+        return self._protection_key_names_partial
+
+    @protection_key_names_partial.setter
+    def protection_key_names_partial(self, protection_key_names_partial):
+        """Sets the protection_key_names_partial of this ListItemsOutput.
+
+        ProtectionKeyNamesPartial is set when WithProtectionKeyName was asked for and the protection keys of some secrets of this page could not be read: those secrets are listed without the name.  # noqa: E501
+
+        :param protection_key_names_partial: The protection_key_names_partial of this ListItemsOutput.  # noqa: E501
+        :type: bool
+        """
+
+        self._protection_key_names_partial = protection_key_names_partial
 
     def to_dict(self):
         """Returns the model properties as a dict"""

@@ -38,6 +38,7 @@ class RotatedSecretUpdateCassandra(object):
         'ara_enabled': 'bool',
         'authentication_credentials': 'str',
         'auto_rotate': 'str',
+        'custom_field': 'dict(str, str)',
         'delete_protection': 'str',
         'description': 'str',
         'enable_agentic_runtime_authority': 'bool',
@@ -75,6 +76,7 @@ class RotatedSecretUpdateCassandra(object):
         'ara_enabled': 'ara-enabled',
         'authentication_credentials': 'authentication-credentials',
         'auto_rotate': 'auto-rotate',
+        'custom_field': 'custom-field',
         'delete_protection': 'delete_protection',
         'description': 'description',
         'enable_agentic_runtime_authority': 'enable-agentic-runtime-authority',
@@ -107,7 +109,7 @@ class RotatedSecretUpdateCassandra(object):
         'use_special_characters': 'use-special-characters'
     }
 
-    def __init__(self, add_tag=None, ara_enabled=None, authentication_credentials='use-user-creds', auto_rotate=None, delete_protection=None, description='default_metadata', enable_agentic_runtime_authority=None, enable_ai_quorum=None, input_rule=None, item_custom_fields=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, output_rule=None, password_length=None, rm_tag=None, rotate_on_unlock=None, rotated_password=None, rotated_username=None, rotation_event_in=None, rotation_hour=None, rotation_interval=None, skip_dry_run=None, token=None, uid_token=None, use_capital_letters=None, use_lower_letters=None, use_numbers=None, use_special_characters=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, add_tag=None, ara_enabled=None, authentication_credentials='use-user-creds', auto_rotate=None, custom_field=None, delete_protection=None, description='default_metadata', enable_agentic_runtime_authority=None, enable_ai_quorum=None, input_rule=None, item_custom_fields=None, json=False, keep_prev_version=None, key=None, lock_on_read=None, lock_ttl=None, max_versions=None, name=None, new_name=None, output_rule=None, password_length=None, rm_tag=None, rotate_on_unlock=None, rotated_password=None, rotated_username=None, rotation_event_in=None, rotation_hour=None, rotation_interval=None, skip_dry_run=None, token=None, uid_token=None, use_capital_letters=None, use_lower_letters=None, use_numbers=None, use_special_characters=None, local_vars_configuration=None):  # noqa: E501
         """RotatedSecretUpdateCassandra - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -117,6 +119,7 @@ class RotatedSecretUpdateCassandra(object):
         self._ara_enabled = None
         self._authentication_credentials = None
         self._auto_rotate = None
+        self._custom_field = None
         self._delete_protection = None
         self._description = None
         self._enable_agentic_runtime_authority = None
@@ -157,6 +160,8 @@ class RotatedSecretUpdateCassandra(object):
             self.authentication_credentials = authentication_credentials
         if auto_rotate is not None:
             self.auto_rotate = auto_rotate
+        if custom_field is not None:
+            self.custom_field = custom_field
         if delete_protection is not None:
             self.delete_protection = delete_protection
         if description is not None:
@@ -244,7 +249,7 @@ class RotatedSecretUpdateCassandra(object):
     def ara_enabled(self):
         """Gets the ara_enabled of this RotatedSecretUpdateCassandra.  # noqa: E501
 
-        Enable or disable Agentic Runtime Authority rule enforcement for this item. When false, user-defined input/output rules are stored but not enforced; the base security validation still runs.  AraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes its wire value (see akl.OptionalBool) so an explicit false survives the curl-proxy relay instead of being dropped like a default-false bool flag.  # noqa: E501
+        Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.  # noqa: E501
 
         :return: The ara_enabled of this RotatedSecretUpdateCassandra.  # noqa: E501
         :rtype: bool
@@ -255,7 +260,7 @@ class RotatedSecretUpdateCassandra(object):
     def ara_enabled(self, ara_enabled):
         """Sets the ara_enabled of this RotatedSecretUpdateCassandra.
 
-        Enable or disable Agentic Runtime Authority rule enforcement for this item. When false, user-defined input/output rules are stored but not enforced; the base security validation still runs.  AraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes its wire value (see akl.OptionalBool) so an explicit false survives the curl-proxy relay instead of being dropped like a default-false bool flag.  # noqa: E501
+        Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.  # noqa: E501
 
         :param ara_enabled: The ara_enabled of this RotatedSecretUpdateCassandra.  # noqa: E501
         :type: bool
@@ -308,6 +313,29 @@ class RotatedSecretUpdateCassandra(object):
         self._auto_rotate = auto_rotate
 
     @property
+    def custom_field(self):
+        """Gets the custom_field of this RotatedSecretUpdateCassandra.  # noqa: E501
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :return: The custom_field of this RotatedSecretUpdateCassandra.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_field
+
+    @custom_field.setter
+    def custom_field(self, custom_field):
+        """Sets the custom_field of this RotatedSecretUpdateCassandra.
+
+        Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2  # noqa: E501
+
+        :param custom_field: The custom_field of this RotatedSecretUpdateCassandra.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_field = custom_field
+
+    @property
     def delete_protection(self):
         """Gets the delete_protection of this RotatedSecretUpdateCassandra.  # noqa: E501
 
@@ -357,7 +385,7 @@ class RotatedSecretUpdateCassandra(object):
     def enable_agentic_runtime_authority(self):
         """Gets the enable_agentic_runtime_authority of this RotatedSecretUpdateCassandra.  # noqa: E501
 
-        EnableAra is the documented spelling of AraEnabled. Both set the same field; --ara-enabled shipped first and stays as an undocumented alias so existing scripts and the Terraform provider keep working.  # noqa: E501
+        Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.  # noqa: E501
 
         :return: The enable_agentic_runtime_authority of this RotatedSecretUpdateCassandra.  # noqa: E501
         :rtype: bool
@@ -368,7 +396,7 @@ class RotatedSecretUpdateCassandra(object):
     def enable_agentic_runtime_authority(self, enable_agentic_runtime_authority):
         """Sets the enable_agentic_runtime_authority of this RotatedSecretUpdateCassandra.
 
-        EnableAra is the documented spelling of AraEnabled. Both set the same field; --ara-enabled shipped first and stays as an undocumented alias so existing scripts and the Terraform provider keep working.  # noqa: E501
+        Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.  # noqa: E501
 
         :param enable_agentic_runtime_authority: The enable_agentic_runtime_authority of this RotatedSecretUpdateCassandra.  # noqa: E501
         :type: bool
@@ -380,7 +408,7 @@ class RotatedSecretUpdateCassandra(object):
     def enable_ai_quorum(self):
         """Gets the enable_ai_quorum of this RotatedSecretUpdateCassandra.  # noqa: E501
 
-        Turns on AI Quorum checks for this item.  # noqa: E501
+        Deprecated, use update-item. Turns on AI Quorum checks for this item.  # noqa: E501
 
         :return: The enable_ai_quorum of this RotatedSecretUpdateCassandra.  # noqa: E501
         :rtype: bool
@@ -391,7 +419,7 @@ class RotatedSecretUpdateCassandra(object):
     def enable_ai_quorum(self, enable_ai_quorum):
         """Sets the enable_ai_quorum of this RotatedSecretUpdateCassandra.
 
-        Turns on AI Quorum checks for this item.  # noqa: E501
+        Deprecated, use update-item. Turns on AI Quorum checks for this item.  # noqa: E501
 
         :param enable_ai_quorum: The enable_ai_quorum of this RotatedSecretUpdateCassandra.  # noqa: E501
         :type: bool
@@ -403,7 +431,7 @@ class RotatedSecretUpdateCassandra(object):
     def input_rule(self):
         """Gets the input_rule of this RotatedSecretUpdateCassandra.  # noqa: E501
 
-        Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)  # noqa: E501
+        Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)  # noqa: E501
 
         :return: The input_rule of this RotatedSecretUpdateCassandra.  # noqa: E501
         :rtype: list[str]
@@ -414,7 +442,7 @@ class RotatedSecretUpdateCassandra(object):
     def input_rule(self, input_rule):
         """Sets the input_rule of this RotatedSecretUpdateCassandra.
 
-        Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)  # noqa: E501
+        Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)  # noqa: E501
 
         :param input_rule: The input_rule of this RotatedSecretUpdateCassandra.  # noqa: E501
         :type: list[str]
@@ -633,7 +661,7 @@ class RotatedSecretUpdateCassandra(object):
     def output_rule(self):
         """Gets the output_rule of this RotatedSecretUpdateCassandra.  # noqa: E501
 
-        Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
+        Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
 
         :return: The output_rule of this RotatedSecretUpdateCassandra.  # noqa: E501
         :rtype: list[str]
@@ -644,7 +672,7 @@ class RotatedSecretUpdateCassandra(object):
     def output_rule(self, output_rule):
         """Sets the output_rule of this RotatedSecretUpdateCassandra.
 
-        Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
+        Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)  # noqa: E501
 
         :param output_rule: The output_rule of this RotatedSecretUpdateCassandra.  # noqa: E501
         :type: list[str]

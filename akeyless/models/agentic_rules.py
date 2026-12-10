@@ -34,6 +34,7 @@ class AgenticRules(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'allowed_hosts': 'ARAAllowedHosts',
         'enabled': 'bool',
         'input_rules': 'list[AgenticRule]',
         'output_rules': 'list[AgenticRule]',
@@ -41,24 +42,28 @@ class AgenticRules(object):
     }
 
     attribute_map = {
+        'allowed_hosts': 'allowed_hosts',
         'enabled': 'enabled',
         'input_rules': 'input_rules',
         'output_rules': 'output_rules',
         'quorum_enabled': 'quorum_enabled'
     }
 
-    def __init__(self, enabled=None, input_rules=None, output_rules=None, quorum_enabled=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, allowed_hosts=None, enabled=None, input_rules=None, output_rules=None, quorum_enabled=None, local_vars_configuration=None):  # noqa: E501
         """AgenticRules - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._allowed_hosts = None
         self._enabled = None
         self._input_rules = None
         self._output_rules = None
         self._quorum_enabled = None
         self.discriminator = None
 
+        if allowed_hosts is not None:
+            self.allowed_hosts = allowed_hosts
         if enabled is not None:
             self.enabled = enabled
         if input_rules is not None:
@@ -67,6 +72,27 @@ class AgenticRules(object):
             self.output_rules = output_rules
         if quorum_enabled is not None:
             self.quorum_enabled = quorum_enabled
+
+    @property
+    def allowed_hosts(self):
+        """Gets the allowed_hosts of this AgenticRules.  # noqa: E501
+
+
+        :return: The allowed_hosts of this AgenticRules.  # noqa: E501
+        :rtype: ARAAllowedHosts
+        """
+        return self._allowed_hosts
+
+    @allowed_hosts.setter
+    def allowed_hosts(self, allowed_hosts):
+        """Sets the allowed_hosts of this AgenticRules.
+
+
+        :param allowed_hosts: The allowed_hosts of this AgenticRules.  # noqa: E501
+        :type: ARAAllowedHosts
+        """
+
+        self._allowed_hosts = allowed_hosts
 
     @property
     def enabled(self):

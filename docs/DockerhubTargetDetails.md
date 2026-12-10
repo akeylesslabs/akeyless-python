@@ -4,6 +4,7 @@ DockerhubTargetDetails
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**custom_fields** | **dict(str, str)** |  | [optional] 
 **password** | **str** |  | [optional] 
 **user_name** | **str** |  | [optional] 
 

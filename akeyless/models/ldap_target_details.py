@@ -34,6 +34,7 @@ class LdapTargetDetails(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'custom_fields': 'dict(str, str)',
         'implementation_type': 'str',
         'ldap_audience': 'str',
         'ldap_bind_dn': 'str',
@@ -45,6 +46,7 @@ class LdapTargetDetails(object):
     }
 
     attribute_map = {
+        'custom_fields': 'custom_fields',
         'implementation_type': 'implementation_type',
         'ldap_audience': 'ldap_audience',
         'ldap_bind_dn': 'ldap_bind_dn',
@@ -55,12 +57,13 @@ class LdapTargetDetails(object):
         'ldap_username': 'ldap_username'
     }
 
-    def __init__(self, implementation_type=None, ldap_audience=None, ldap_bind_dn=None, ldap_bind_password=None, ldap_certificate=None, ldap_token_expiration=None, ldap_url=None, ldap_username=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, custom_fields=None, implementation_type=None, ldap_audience=None, ldap_bind_dn=None, ldap_bind_password=None, ldap_certificate=None, ldap_token_expiration=None, ldap_url=None, ldap_username=None, local_vars_configuration=None):  # noqa: E501
         """LdapTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._custom_fields = None
         self._implementation_type = None
         self._ldap_audience = None
         self._ldap_bind_dn = None
@@ -71,6 +74,8 @@ class LdapTargetDetails(object):
         self._ldap_username = None
         self.discriminator = None
 
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if implementation_type is not None:
             self.implementation_type = implementation_type
         if ldap_audience is not None:
@@ -87,6 +92,27 @@ class LdapTargetDetails(object):
             self.ldap_url = ldap_url
         if ldap_username is not None:
             self.ldap_username = ldap_username
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this LdapTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this LdapTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this LdapTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this LdapTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def implementation_type(self):

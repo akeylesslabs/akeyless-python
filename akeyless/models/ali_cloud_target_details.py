@@ -36,6 +36,7 @@ class AliCloudTargetDetails(object):
     openapi_types = {
         'access_key': 'str',
         'access_key_id': 'str',
+        'custom_fields': 'dict(str, str)',
         'gw_cloud_identity_external_id_opt': 'AWSGatewayCloudIdentityExternalIdOpt',
         'region': 'str',
         'session_token': 'str',
@@ -45,13 +46,14 @@ class AliCloudTargetDetails(object):
     attribute_map = {
         'access_key': 'access_key',
         'access_key_id': 'access_key_id',
+        'custom_fields': 'custom_fields',
         'gw_cloud_identity_external_id_opt': 'gw_cloud_identity_external_id_opt',
         'region': 'region',
         'session_token': 'session_token',
         'use_gw_cloud_identity': 'use_gw_cloud_identity'
     }
 
-    def __init__(self, access_key=None, access_key_id=None, gw_cloud_identity_external_id_opt=None, region=None, session_token=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_key=None, access_key_id=None, custom_fields=None, gw_cloud_identity_external_id_opt=None, region=None, session_token=None, use_gw_cloud_identity=None, local_vars_configuration=None):  # noqa: E501
         """AliCloudTargetDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -59,6 +61,7 @@ class AliCloudTargetDetails(object):
 
         self._access_key = None
         self._access_key_id = None
+        self._custom_fields = None
         self._gw_cloud_identity_external_id_opt = None
         self._region = None
         self._session_token = None
@@ -69,6 +72,8 @@ class AliCloudTargetDetails(object):
             self.access_key = access_key
         if access_key_id is not None:
             self.access_key_id = access_key_id
+        if custom_fields is not None:
+            self.custom_fields = custom_fields
         if gw_cloud_identity_external_id_opt is not None:
             self.gw_cloud_identity_external_id_opt = gw_cloud_identity_external_id_opt
         if region is not None:
@@ -119,6 +124,27 @@ class AliCloudTargetDetails(object):
         """
 
         self._access_key_id = access_key_id
+
+    @property
+    def custom_fields(self):
+        """Gets the custom_fields of this AliCloudTargetDetails.  # noqa: E501
+
+
+        :return: The custom_fields of this AliCloudTargetDetails.  # noqa: E501
+        :rtype: dict(str, str)
+        """
+        return self._custom_fields
+
+    @custom_fields.setter
+    def custom_fields(self, custom_fields):
+        """Sets the custom_fields of this AliCloudTargetDetails.
+
+
+        :param custom_fields: The custom_fields of this AliCloudTargetDetails.  # noqa: E501
+        :type: dict(str, str)
+        """
+
+        self._custom_fields = custom_fields
 
     @property
     def gw_cloud_identity_external_id_opt(self):
