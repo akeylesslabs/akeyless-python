@@ -15,7 +15,7 @@
 
 from __future__ import absolute_import
 
-__version__ = "5.0.46"
+__version__ = "5.0.47"
 
 # import apis into sdk package
 from akeyless.api.v2_api import V2Api
