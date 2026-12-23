@@ -1,5 +1,6 @@
 # RenewCertificate
 
+RenewCertificate is a command that renews a PKI certificate. [Deprecated: Use clm renew certificate command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

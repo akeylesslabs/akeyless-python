@@ -38,7 +38,8 @@ class AgenticRules(object):
         'enabled': 'bool',
         'input_rules': 'list[AgenticRule]',
         'output_rules': 'list[AgenticRule]',
-        'quorum_enabled': 'bool'
+        'quorum_enabled': 'bool',
+        'tool_permissions': 'ToolPermissions'
     }
 
     attribute_map = {
@@ -46,10 +47,11 @@ class AgenticRules(object):
         'enabled': 'enabled',
         'input_rules': 'input_rules',
         'output_rules': 'output_rules',
-        'quorum_enabled': 'quorum_enabled'
+        'quorum_enabled': 'quorum_enabled',
+        'tool_permissions': 'tool_permissions'
     }
 
-    def __init__(self, allowed_hosts=None, enabled=None, input_rules=None, output_rules=None, quorum_enabled=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, allowed_hosts=None, enabled=None, input_rules=None, output_rules=None, quorum_enabled=None, tool_permissions=None, local_vars_configuration=None):  # noqa: E501
         """AgenticRules - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -60,6 +62,7 @@ class AgenticRules(object):
         self._input_rules = None
         self._output_rules = None
         self._quorum_enabled = None
+        self._tool_permissions = None
         self.discriminator = None
 
         if allowed_hosts is not None:
@@ -72,6 +75,8 @@ class AgenticRules(object):
             self.output_rules = output_rules
         if quorum_enabled is not None:
             self.quorum_enabled = quorum_enabled
+        if tool_permissions is not None:
+            self.tool_permissions = tool_permissions
 
     @property
     def allowed_hosts(self):
@@ -181,6 +186,27 @@ class AgenticRules(object):
         """
 
         self._quorum_enabled = quorum_enabled
+
+    @property
+    def tool_permissions(self):
+        """Gets the tool_permissions of this AgenticRules.  # noqa: E501
+
+
+        :return: The tool_permissions of this AgenticRules.  # noqa: E501
+        :rtype: ToolPermissions
+        """
+        return self._tool_permissions
+
+    @tool_permissions.setter
+    def tool_permissions(self, tool_permissions):
+        """Sets the tool_permissions of this AgenticRules.
+
+
+        :param tool_permissions: The tool_permissions of this AgenticRules.  # noqa: E501
+        :type: ToolPermissions
+        """
+
+        self._tool_permissions = tool_permissions
 
     def to_dict(self):
         """Returns the model properties as a dict"""

@@ -22,6 +22,7 @@ Name | Type | Description | Notes
 **is_approved** | **bool** |  | [optional] 
 **modification_date** | **datetime** |  | [optional] 
 **owner** | **str** |  | [optional] 
+**tags** | **list[str]** |  | [optional] 
 **uid_expiration_events** | [**list[UidExpirationEvent]**](UidExpirationEvent.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

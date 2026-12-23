@@ -56,6 +56,7 @@ class AuthMethodCreateAwsIam(object):
         'owner': 'str',
         'product_type': 'list[str]',
         'sts_url': 'str',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
         'unique_identifier': 'str'
@@ -84,12 +85,13 @@ class AuthMethodCreateAwsIam(object):
         'owner': 'owner',
         'product_type': 'product-type',
         'sts_url': 'sts-url',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token',
         'unique_identifier': 'unique-identifier'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bound_arn=None, bound_aws_account_id=None, bound_ips=None, bound_resource_id=None, bound_role_id=None, bound_role_name=None, bound_user_id=None, bound_user_name=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, sts_url='https://sts.amazonaws.com', token=None, uid_token=None, unique_identifier=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bound_arn=None, bound_aws_account_id=None, bound_ips=None, bound_resource_id=None, bound_role_id=None, bound_role_name=None, bound_user_id=None, bound_user_name=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, sts_url='https://sts.amazonaws.com', tags=None, token=None, uid_token=None, unique_identifier=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateAwsIam - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -117,6 +119,7 @@ class AuthMethodCreateAwsIam(object):
         self._owner = None
         self._product_type = None
         self._sts_url = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self._unique_identifier = None
@@ -164,6 +167,8 @@ class AuthMethodCreateAwsIam(object):
             self.product_type = product_type
         if sts_url is not None:
             self.sts_url = sts_url
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -680,6 +685,29 @@ class AuthMethodCreateAwsIam(object):
         """
 
         self._sts_url = sts_url
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateAwsIam.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateAwsIam.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateAwsIam.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateAwsIam.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

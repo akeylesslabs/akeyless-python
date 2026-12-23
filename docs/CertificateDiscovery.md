@@ -1,6 +1,6 @@
 # CertificateDiscovery
 
-CertificateDiscovery is a command that discovery certificates
+CertificateDiscovery is a command that discovery certificates [Deprecated: Use clm discover run command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

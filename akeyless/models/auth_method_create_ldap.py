@@ -50,6 +50,7 @@ class AuthMethodCreateLdap(object):
         'owner': 'str',
         'product_type': 'list[str]',
         'public_key_data': 'str',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
         'unique_identifier': 'str'
@@ -72,12 +73,13 @@ class AuthMethodCreateLdap(object):
         'owner': 'owner',
         'product_type': 'product-type',
         'public_key_data': 'public-key-data',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token',
         'unique_identifier': 'unique-identifier'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gen_key='true', gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, public_key_data=None, token=None, uid_token=None, unique_identifier='users', local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gen_key='true', gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, public_key_data=None, tags=None, token=None, uid_token=None, unique_identifier='users', local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateLdap - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -99,6 +101,7 @@ class AuthMethodCreateLdap(object):
         self._owner = None
         self._product_type = None
         self._public_key_data = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self._unique_identifier = None
@@ -135,6 +138,8 @@ class AuthMethodCreateLdap(object):
             self.product_type = product_type
         if public_key_data is not None:
             self.public_key_data = public_key_data
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -511,6 +516,29 @@ class AuthMethodCreateLdap(object):
         """
 
         self._public_key_data = public_key_data
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateLdap.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateLdap.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateLdap.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateLdap.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

@@ -34,34 +34,65 @@ class IssuerOverviewInfo(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'ca_level': 'str',
         'certificate_authority_mode': 'str',
         'expiration_date': 'datetime',
-        'key_type': 'str'
+        'key_type': 'str',
+        'parent_issuer_item_id': 'int'
     }
 
     attribute_map = {
+        'ca_level': 'ca_level',
         'certificate_authority_mode': 'certificate_authority_mode',
         'expiration_date': 'expiration_date',
-        'key_type': 'key_type'
+        'key_type': 'key_type',
+        'parent_issuer_item_id': 'parent_issuer_item_id'
     }
 
-    def __init__(self, certificate_authority_mode=None, expiration_date=None, key_type=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, ca_level=None, certificate_authority_mode=None, expiration_date=None, key_type=None, parent_issuer_item_id=None, local_vars_configuration=None):  # noqa: E501
         """IssuerOverviewInfo - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._ca_level = None
         self._certificate_authority_mode = None
         self._expiration_date = None
         self._key_type = None
+        self._parent_issuer_item_id = None
         self.discriminator = None
 
+        if ca_level is not None:
+            self.ca_level = ca_level
         if certificate_authority_mode is not None:
             self.certificate_authority_mode = certificate_authority_mode
         if expiration_date is not None:
             self.expiration_date = expiration_date
         if key_type is not None:
             self.key_type = key_type
+        if parent_issuer_item_id is not None:
+            self.parent_issuer_item_id = parent_issuer_item_id
+
+    @property
+    def ca_level(self):
+        """Gets the ca_level of this IssuerOverviewInfo.  # noqa: E501
+
+
+        :return: The ca_level of this IssuerOverviewInfo.  # noqa: E501
+        :rtype: str
+        """
+        return self._ca_level
+
+    @ca_level.setter
+    def ca_level(self, ca_level):
+        """Sets the ca_level of this IssuerOverviewInfo.
+
+
+        :param ca_level: The ca_level of this IssuerOverviewInfo.  # noqa: E501
+        :type: str
+        """
+
+        self._ca_level = ca_level
 
     @property
     def certificate_authority_mode(self):
@@ -125,6 +156,29 @@ class IssuerOverviewInfo(object):
         """
 
         self._key_type = key_type
+
+    @property
+    def parent_issuer_item_id(self):
+        """Gets the parent_issuer_item_id of this IssuerOverviewInfo.  # noqa: E501
+
+        ParentIssuerItemID is the item id of the parent issuer (set by the link operation)  # noqa: E501
+
+        :return: The parent_issuer_item_id of this IssuerOverviewInfo.  # noqa: E501
+        :rtype: int
+        """
+        return self._parent_issuer_item_id
+
+    @parent_issuer_item_id.setter
+    def parent_issuer_item_id(self, parent_issuer_item_id):
+        """Sets the parent_issuer_item_id of this IssuerOverviewInfo.
+
+        ParentIssuerItemID is the item id of the parent issuer (set by the link operation)  # noqa: E501
+
+        :param parent_issuer_item_id: The parent_issuer_item_id of this IssuerOverviewInfo.  # noqa: E501
+        :type: int
+        """
+
+        self._parent_issuer_item_id = parent_issuer_item_id
 
     def to_dict(self):
         """Returns the model properties as a dict"""

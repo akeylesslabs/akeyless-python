@@ -1,5 +1,6 @@
 # GenerateIntermediateCA
 
+GenerateIntermediateCA provisions an intermediate CA under an eligible parent. [Deprecated: Use clm create intermediate-ca-issuer command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

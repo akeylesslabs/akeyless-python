@@ -36,6 +36,7 @@ class GetCertificateValue(object):
     openapi_types = {
         'cert_issuer_name': 'str',
         'display_id': 'str',
+        'extract_pem': 'bool',
         'format': 'str',
         'ignore_cache': 'str',
         'include_private_key': 'bool',
@@ -52,6 +53,7 @@ class GetCertificateValue(object):
     attribute_map = {
         'cert_issuer_name': 'cert-issuer-name',
         'display_id': 'display-id',
+        'extract_pem': 'extract-pem',
         'format': 'format',
         'ignore_cache': 'ignore-cache',
         'include_private_key': 'include-private-key',
@@ -65,7 +67,7 @@ class GetCertificateValue(object):
         'version': 'version'
     }
 
-    def __init__(self, cert_issuer_name=None, display_id=None, format='pem', ignore_cache='false', include_private_key=None, issuance_token=None, json=False, leaf_only=None, name=None, password=None, token=None, uid_token=None, version=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, cert_issuer_name=None, display_id=None, extract_pem=None, format='pem', ignore_cache='false', include_private_key=None, issuance_token=None, json=False, leaf_only=None, name=None, password=None, token=None, uid_token=None, version=None, local_vars_configuration=None):  # noqa: E501
         """GetCertificateValue - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -73,6 +75,7 @@ class GetCertificateValue(object):
 
         self._cert_issuer_name = None
         self._display_id = None
+        self._extract_pem = None
         self._format = None
         self._ignore_cache = None
         self._include_private_key = None
@@ -90,6 +93,8 @@ class GetCertificateValue(object):
             self.cert_issuer_name = cert_issuer_name
         if display_id is not None:
             self.display_id = display_id
+        if extract_pem is not None:
+            self.extract_pem = extract_pem
         if format is not None:
             self.format = format
         if ignore_cache is not None:
@@ -160,10 +165,33 @@ class GetCertificateValue(object):
         self._display_id = display_id
 
     @property
+    def extract_pem(self):
+        """Gets the extract_pem of this GetCertificateValue.  # noqa: E501
+
+        If set, a certificate stored as pfx/p12 is returned as a PEM chain and a PEM private key instead of the stored file  # noqa: E501
+
+        :return: The extract_pem of this GetCertificateValue.  # noqa: E501
+        :rtype: bool
+        """
+        return self._extract_pem
+
+    @extract_pem.setter
+    def extract_pem(self, extract_pem):
+        """Sets the extract_pem of this GetCertificateValue.
+
+        If set, a certificate stored as pfx/p12 is returned as a PEM chain and a PEM private key instead of the stored file  # noqa: E501
+
+        :param extract_pem: The extract_pem of this GetCertificateValue.  # noqa: E501
+        :type: bool
+        """
+
+        self._extract_pem = extract_pem
+
+    @property
     def format(self):
         """Gets the format of this GetCertificateValue.  # noqa: E501
 
-        Format to download the certificate in [pem/pfx/jks], pfx/jks require a password  # noqa: E501
+        Format to download the certificate in [pem/pfx/jks], jks requires a password, and so does pfx unless the certificate was imported as pfx and --include-private-key is set (then it is downloaded as it is, with its private key)  # noqa: E501
 
         :return: The format of this GetCertificateValue.  # noqa: E501
         :rtype: str
@@ -174,7 +202,7 @@ class GetCertificateValue(object):
     def format(self, format):
         """Sets the format of this GetCertificateValue.
 
-        Format to download the certificate in [pem/pfx/jks], pfx/jks require a password  # noqa: E501
+        Format to download the certificate in [pem/pfx/jks], jks requires a password, and so does pfx unless the certificate was imported as pfx and --include-private-key is set (then it is downloaded as it is, with its private key)  # noqa: E501
 
         :param format: The format of this GetCertificateValue.  # noqa: E501
         :type: str
@@ -209,7 +237,7 @@ class GetCertificateValue(object):
     def include_private_key(self):
         """Gets the include_private_key of this GetCertificateValue.  # noqa: E501
 
-        If set, includes the private key in the pfx/jks file, only relevant when format is pfx or jks  # noqa: E501
+        If set, includes the private key in the pfx/jks file, only relevant when format is pfx or jks. For a certificate imported as pfx, it also lets format pfx without a password return the stored file as it is  # noqa: E501
 
         :return: The include_private_key of this GetCertificateValue.  # noqa: E501
         :rtype: bool
@@ -220,7 +248,7 @@ class GetCertificateValue(object):
     def include_private_key(self, include_private_key):
         """Sets the include_private_key of this GetCertificateValue.
 
-        If set, includes the private key in the pfx/jks file, only relevant when format is pfx or jks  # noqa: E501
+        If set, includes the private key in the pfx/jks file, only relevant when format is pfx or jks. For a certificate imported as pfx, it also lets format pfx without a password return the stored file as it is  # noqa: E501
 
         :param include_private_key: The include_private_key of this GetCertificateValue.  # noqa: E501
         :type: bool
@@ -324,7 +352,7 @@ class GetCertificateValue(object):
     def password(self):
         """Gets the password of this GetCertificateValue.  # noqa: E501
 
-        Password to protect the pfx/jks file, required when format is pfx or jks  # noqa: E501
+        Password to protect the pfx/jks file, required when format is jks, and when format is pfx unless the certificate was imported as pfx and --include-private-key is set (then it is downloaded as it is, with its private key)  # noqa: E501
 
         :return: The password of this GetCertificateValue.  # noqa: E501
         :rtype: str
@@ -335,7 +363,7 @@ class GetCertificateValue(object):
     def password(self, password):
         """Sets the password of this GetCertificateValue.
 
-        Password to protect the pfx/jks file, required when format is pfx or jks  # noqa: E501
+        Password to protect the pfx/jks file, required when format is jks, and when format is pfx unless the certificate was imported as pfx and --include-private-key is set (then it is downloaded as it is, with its private key)  # noqa: E501
 
         :param password: The password of this GetCertificateValue.  # noqa: E501
         :type: str

@@ -34,6 +34,7 @@ class UpdateRole(object):
                             and the value is json key in definition.
     """
     openapi_types = {
+        'add_tag': 'list[str]',
         'analytics_access': 'str',
         'approve_access_request': 'str',
         'ara_reports_access': 'str',
@@ -49,6 +50,7 @@ class UpdateRole(object):
         'new_comment': 'str',
         'new_name': 'str',
         'reverse_rbac_access': 'str',
+        'rm_tag': 'list[str]',
         'sra_reports_access': 'str',
         'token': 'str',
         'uid_token': 'str',
@@ -57,6 +59,7 @@ class UpdateRole(object):
     }
 
     attribute_map = {
+        'add_tag': 'add-tag',
         'analytics_access': 'analytics-access',
         'approve_access_request': 'approve-access-request',
         'ara_reports_access': 'ara-reports-access',
@@ -72,6 +75,7 @@ class UpdateRole(object):
         'new_comment': 'new-comment',
         'new_name': 'new-name',
         'reverse_rbac_access': 'reverse-rbac-access',
+        'rm_tag': 'rm-tag',
         'sra_reports_access': 'sra-reports-access',
         'token': 'token',
         'uid_token': 'uid-token',
@@ -79,12 +83,13 @@ class UpdateRole(object):
         'usage_reports_access': 'usage-reports-access'
     }
 
-    def __init__(self, analytics_access=None, approve_access_request=None, ara_reports_access=None, audit_access=None, delete_protection=None, description='default_comment', event_center_access=None, event_forwarder_access=None, gw_analytics_access=None, isi_access=None, json=False, name=None, new_comment='default_comment', new_name=None, reverse_rbac_access=None, sra_reports_access=None, token=None, uid_token=None, unlock_secrets=None, usage_reports_access=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, add_tag=None, analytics_access=None, approve_access_request=None, ara_reports_access=None, audit_access=None, delete_protection=None, description='default_comment', event_center_access=None, event_forwarder_access=None, gw_analytics_access=None, isi_access=None, json=False, name=None, new_comment='default_comment', new_name=None, reverse_rbac_access=None, rm_tag=None, sra_reports_access=None, token=None, uid_token=None, unlock_secrets=None, usage_reports_access=None, local_vars_configuration=None):  # noqa: E501
         """UpdateRole - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
+        self._add_tag = None
         self._analytics_access = None
         self._approve_access_request = None
         self._ara_reports_access = None
@@ -100,6 +105,7 @@ class UpdateRole(object):
         self._new_comment = None
         self._new_name = None
         self._reverse_rbac_access = None
+        self._rm_tag = None
         self._sra_reports_access = None
         self._token = None
         self._uid_token = None
@@ -107,6 +113,8 @@ class UpdateRole(object):
         self._usage_reports_access = None
         self.discriminator = None
 
+        if add_tag is not None:
+            self.add_tag = add_tag
         if analytics_access is not None:
             self.analytics_access = analytics_access
         if approve_access_request is not None:
@@ -136,6 +144,8 @@ class UpdateRole(object):
             self.new_name = new_name
         if reverse_rbac_access is not None:
             self.reverse_rbac_access = reverse_rbac_access
+        if rm_tag is not None:
+            self.rm_tag = rm_tag
         if sra_reports_access is not None:
             self.sra_reports_access = sra_reports_access
         if token is not None:
@@ -146,6 +156,29 @@ class UpdateRole(object):
             self.unlock_secrets = unlock_secrets
         if usage_reports_access is not None:
             self.usage_reports_access = usage_reports_access
+
+    @property
+    def add_tag(self):
+        """Gets the add_tag of this UpdateRole.  # noqa: E501
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :return: The add_tag of this UpdateRole.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._add_tag
+
+    @add_tag.setter
+    def add_tag(self, add_tag):
+        """Sets the add_tag of this UpdateRole.
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :param add_tag: The add_tag of this UpdateRole.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._add_tag = add_tag
 
     @property
     def analytics_access(self):
@@ -493,6 +526,29 @@ class UpdateRole(object):
         """
 
         self._reverse_rbac_access = reverse_rbac_access
+
+    @property
+    def rm_tag(self):
+        """Gets the rm_tag of this UpdateRole.  # noqa: E501
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :return: The rm_tag of this UpdateRole.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._rm_tag
+
+    @rm_tag.setter
+    def rm_tag(self, rm_tag):
+        """Sets the rm_tag of this UpdateRole.
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :param rm_tag: The rm_tag of this UpdateRole.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._rm_tag = rm_tag
 
     @property
     def sra_reports_access(self):

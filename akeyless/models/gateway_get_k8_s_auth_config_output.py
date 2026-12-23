@@ -47,6 +47,7 @@ class GatewayGetK8SAuthConfigOutput(object):
         'k8s_host': 'str',
         'k8s_issuer': 'str',
         'k8s_pub_keys_pem': 'list[str]',
+        'k8s_tls_server_name': 'str',
         'k8s_token_reviewer_jwt': 'str',
         'name': 'str',
         'protection_key': 'str',
@@ -69,6 +70,7 @@ class GatewayGetK8SAuthConfigOutput(object):
         'k8s_host': 'k8s_host',
         'k8s_issuer': 'k8s_issuer',
         'k8s_pub_keys_pem': 'k8s_pub_keys_pem',
+        'k8s_tls_server_name': 'k8s_tls_server_name',
         'k8s_token_reviewer_jwt': 'k8s_token_reviewer_jwt',
         'name': 'name',
         'protection_key': 'protection_key',
@@ -77,7 +79,7 @@ class GatewayGetK8SAuthConfigOutput(object):
         'use_local_ca_jwt': 'use_local_ca_jwt'
     }
 
-    def __init__(self, am_token_expiration=None, auth_method_access_id=None, auth_method_prv_key_pem=None, cluster_api_type=None, disable_iss_validation=None, id=None, k8s_auth_type=None, k8s_ca_cert=None, k8s_client_cert_data=None, k8s_client_key_data=None, k8s_host=None, k8s_issuer=None, k8s_pub_keys_pem=None, k8s_token_reviewer_jwt=None, name=None, protection_key=None, rancher_api_key=None, rancher_cluster_id=None, use_local_ca_jwt=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, am_token_expiration=None, auth_method_access_id=None, auth_method_prv_key_pem=None, cluster_api_type=None, disable_iss_validation=None, id=None, k8s_auth_type=None, k8s_ca_cert=None, k8s_client_cert_data=None, k8s_client_key_data=None, k8s_host=None, k8s_issuer=None, k8s_pub_keys_pem=None, k8s_tls_server_name=None, k8s_token_reviewer_jwt=None, name=None, protection_key=None, rancher_api_key=None, rancher_cluster_id=None, use_local_ca_jwt=None, local_vars_configuration=None):  # noqa: E501
         """GatewayGetK8SAuthConfigOutput - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -96,6 +98,7 @@ class GatewayGetK8SAuthConfigOutput(object):
         self._k8s_host = None
         self._k8s_issuer = None
         self._k8s_pub_keys_pem = None
+        self._k8s_tls_server_name = None
         self._k8s_token_reviewer_jwt = None
         self._name = None
         self._protection_key = None
@@ -130,6 +133,8 @@ class GatewayGetK8SAuthConfigOutput(object):
             self.k8s_issuer = k8s_issuer
         if k8s_pub_keys_pem is not None:
             self.k8s_pub_keys_pem = k8s_pub_keys_pem
+        if k8s_tls_server_name is not None:
+            self.k8s_tls_server_name = k8s_tls_server_name
         if k8s_token_reviewer_jwt is not None:
             self.k8s_token_reviewer_jwt = k8s_token_reviewer_jwt
         if name is not None:
@@ -437,6 +442,29 @@ class GatewayGetK8SAuthConfigOutput(object):
         """
 
         self._k8s_pub_keys_pem = k8s_pub_keys_pem
+
+    @property
+    def k8s_tls_server_name(self):
+        """Gets the k8s_tls_server_name of this GatewayGetK8SAuthConfigOutput.  # noqa: E501
+
+        K8STLSServerName is the hostname used to verify the API server certificate and sent as TLS SNI  # noqa: E501
+
+        :return: The k8s_tls_server_name of this GatewayGetK8SAuthConfigOutput.  # noqa: E501
+        :rtype: str
+        """
+        return self._k8s_tls_server_name
+
+    @k8s_tls_server_name.setter
+    def k8s_tls_server_name(self, k8s_tls_server_name):
+        """Sets the k8s_tls_server_name of this GatewayGetK8SAuthConfigOutput.
+
+        K8STLSServerName is the hostname used to verify the API server certificate and sent as TLS SNI  # noqa: E501
+
+        :param k8s_tls_server_name: The k8s_tls_server_name of this GatewayGetK8SAuthConfigOutput.  # noqa: E501
+        :type: str
+        """
+
+        self._k8s_tls_server_name = k8s_tls_server_name
 
     @property
     def k8s_token_reviewer_jwt(self):

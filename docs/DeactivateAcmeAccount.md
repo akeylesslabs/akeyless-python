@@ -1,6 +1,6 @@
 # DeactivateAcmeAccount
 
-deactivateAcmeAccount is a command that Deactivates \\ Deletes an acme external account
+deactivateAcmeAccount is a command that Deactivates \\ Deletes an acme external account [Deprecated: Use clm acme account deactivate command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

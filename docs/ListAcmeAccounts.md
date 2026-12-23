@@ -1,6 +1,6 @@
 # ListAcmeAccounts
 
-listAcmeAccounts is a command lists acme external accounts for a cert issuer
+listAcmeAccounts is a command lists acme external accounts for a cert issuer [Deprecated: Use clm acme account list command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

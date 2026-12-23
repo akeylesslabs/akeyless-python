@@ -5,6 +5,7 @@ authMethodUpdateCert is a command that updates a new auth method that will be ab
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **access_expires** | **int** | Access expiration date in Unix timestamp (select 0 for access without expiry date) | [optional] [default to 0]
+**add_tag** | **list[str]** | List of the new tags that will be attached to this object | [optional] 
 **allowed_client_type** | **list[str]** | limit the auth method usage for specific client types [cli,ui,gateway-admin,sdk,mobile,extension] | [optional] 
 **allowed_cors** | **str** | Comma separated list of allowed CORS domains to be validated as part of the authentication flow. | [optional] 
 **audit_logs_claims** | **list[str]** | Subclaims to include in audit logs, e.g \&quot;--audit-logs-claims email --audit-logs-claims username\&quot; | [optional] 
@@ -29,6 +30,7 @@ Name | Type | Description | Notes
 **product_type** | **list[str]** | Choose the relevant product type for the auth method [sm, sra, pm, dp, ca, ara] | [optional] 
 **require_crl_dp** | **bool** | Require certificate CRL distribution points (CDP) and enforce CRL validation during authentication. | [optional] 
 **revoked_cert_ids** | **list[str]** | A list of revoked cert ids | [optional] 
+**rm_tag** | **list[str]** | List of the existing tags that will be removed from this object | [optional] 
 **token** | **str** | Authentication token (see &#x60;/auth&#x60; and &#x60;/configure&#x60;) | [optional] 
 **uid_token** | **str** | The universal identity token, Required only for universal_identity authentication | [optional] 
 **unique_identifier** | **str** | A unique identifier (ID) value should be configured, such as common_name or organizational_unit Whenever a user logs in with a token, these authentication types issue a \&quot;sub claim\&quot; that contains details uniquely identifying that user. This sub claim includes a key containing the ID value that you configured, and is used to distinguish between different users from within the same organization. | 

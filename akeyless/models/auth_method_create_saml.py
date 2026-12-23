@@ -57,6 +57,7 @@ class AuthMethodCreateSAML(object):
         'scim_endpoint': 'str',
         'scim_gateway_url': 'str',
         'subclaims_delimiters': 'list[str]',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
         'unique_identifier': 'str',
@@ -87,13 +88,14 @@ class AuthMethodCreateSAML(object):
         'scim_endpoint': 'scim-endpoint',
         'scim_gateway_url': 'scim-gateway-url',
         'subclaims_delimiters': 'subclaims-delimiters',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token',
         'unique_identifier': 'unique-identifier',
         'use_dedicated_saml_urls': 'use-dedicated-saml-urls'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, allowed_redirect_uri=None, audit_logs_claims=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gateway_url=None, gw_bound_ips=None, idp_metadata_url=None, idp_metadata_xml_data=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, scim_bearer_access_id=None, scim_enabled=None, scim_endpoint=None, scim_gateway_url=None, subclaims_delimiters=None, token=None, uid_token=None, unique_identifier=None, use_dedicated_saml_urls=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, allowed_redirect_uri=None, audit_logs_claims=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gateway_url=None, gw_bound_ips=None, idp_metadata_url=None, idp_metadata_xml_data=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, scim_bearer_access_id=None, scim_enabled=None, scim_endpoint=None, scim_gateway_url=None, subclaims_delimiters=None, tags=None, token=None, uid_token=None, unique_identifier=None, use_dedicated_saml_urls=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateSAML - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -122,6 +124,7 @@ class AuthMethodCreateSAML(object):
         self._scim_endpoint = None
         self._scim_gateway_url = None
         self._subclaims_delimiters = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self._unique_identifier = None
@@ -173,6 +176,8 @@ class AuthMethodCreateSAML(object):
             self.scim_gateway_url = scim_gateway_url
         if subclaims_delimiters is not None:
             self.subclaims_delimiters = subclaims_delimiters
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -711,6 +716,29 @@ class AuthMethodCreateSAML(object):
         """
 
         self._subclaims_delimiters = subclaims_delimiters
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateSAML.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateSAML.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateSAML.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateSAML.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

@@ -5,6 +5,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ext_key_usage** | **list[int]** |  | [optional] 
 **key_usage** | **int** | KeyUsage represents the set of actions that are valid for a given key. It&#39;s a bitmap of the KeyUsage* constants. | [optional] 
+**certificate_pem** | **str** | CertificatePem is the certificate itself as PEM. It is kept only for certificates imported from a pfx/p12 file, whose stored value is the password-protected file: the PEM is what lets such an item be re-encoded to pfx/jks or provisioned later, without the file&#39;s password. Empty otherwise. | [optional] 
 **crl_distribution_points** | **list[str]** |  | [optional] 
 **dns_names** | **list[str]** |  | [optional] 
 **email_addresses** | **list[str]** |  | [optional] 

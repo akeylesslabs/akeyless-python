@@ -35,6 +35,7 @@ class PKICertificateIssueDetails(object):
     """
     openapi_types = {
         'acme_enabled': 'bool',
+        'additional_ext_key_usages': 'list[str]',
         'allow_any_name': 'bool',
         'allow_copy_ext_from_csr': 'bool',
         'allow_subdomains': 'bool',
@@ -54,6 +55,7 @@ class PKICertificateIssueDetails(object):
         'create_private_ocsp': 'bool',
         'create_public_crl': 'bool',
         'create_public_ocsp': 'bool',
+        'critical_ext_key_usage': 'bool',
         'destination_path': 'str',
         'disable_wildcards': 'bool',
         'enforce_hostnames': 'bool',
@@ -71,6 +73,7 @@ class PKICertificateIssueDetails(object):
         'ocsp_next_update': 'int',
         'organization_list': 'list[str]',
         'organization_unit_list': 'list[str]',
+        'parent_issuer_item_id': 'int',
         'pki_issuer_type': 'str',
         'postal_code': 'list[str]',
         'protect_generated_certificates': 'bool',
@@ -86,6 +89,7 @@ class PKICertificateIssueDetails(object):
 
     attribute_map = {
         'acme_enabled': 'acme_enabled',
+        'additional_ext_key_usages': 'additional_ext_key_usages',
         'allow_any_name': 'allow_any_name',
         'allow_copy_ext_from_csr': 'allow_copy_ext_from_csr',
         'allow_subdomains': 'allow_subdomains',
@@ -105,6 +109,7 @@ class PKICertificateIssueDetails(object):
         'create_private_ocsp': 'create_private_ocsp',
         'create_public_crl': 'create_public_crl',
         'create_public_ocsp': 'create_public_ocsp',
+        'critical_ext_key_usage': 'critical_ext_key_usage',
         'destination_path': 'destination_path',
         'disable_wildcards': 'disable_wildcards',
         'enforce_hostnames': 'enforce_hostnames',
@@ -122,6 +127,7 @@ class PKICertificateIssueDetails(object):
         'ocsp_next_update': 'ocsp_next_update',
         'organization_list': 'organization_list',
         'organization_unit_list': 'organization_unit_list',
+        'parent_issuer_item_id': 'parent_issuer_item_id',
         'pki_issuer_type': 'pki_issuer_type',
         'postal_code': 'postal_code',
         'protect_generated_certificates': 'protect_generated_certificates',
@@ -135,13 +141,14 @@ class PKICertificateIssueDetails(object):
         'street_address': 'street_address'
     }
 
-    def __init__(self, acme_enabled=None, allow_any_name=None, allow_copy_ext_from_csr=None, allow_subdomains=None, allowed_domains_list=None, allowed_extra_extensions=None, allowed_ip_sans=None, allowed_uri_sans=None, auto_renew_certificate=None, basic_constraints=None, basic_constraints_critical=None, basic_constraints_valid_for_non_ca=None, certificate_authority_mode=None, client_flag=None, code_signing_flag=None, country=None, create_private_crl=None, create_private_ocsp=None, create_public_crl=None, create_public_ocsp=None, destination_path=None, disable_wildcards=None, enforce_hostnames=None, expiration_events=None, gw_cluster_id=None, gw_cluster_url=None, is_ca=None, key_bits=None, key_type=None, key_usage_list=None, locality=None, max_path_len=None, non_critical_key_usage=None, not_before_duration=None, ocsp_next_update=None, organization_list=None, organization_unit_list=None, pki_issuer_type=None, postal_code=None, protect_generated_certificates=None, province=None, renew_before_expiration_in_days=None, require_cn=None, scep_challenge_mode=None, scep_enabled=None, server_flag=None, split_certificate_chain=None, street_address=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, acme_enabled=None, additional_ext_key_usages=None, allow_any_name=None, allow_copy_ext_from_csr=None, allow_subdomains=None, allowed_domains_list=None, allowed_extra_extensions=None, allowed_ip_sans=None, allowed_uri_sans=None, auto_renew_certificate=None, basic_constraints=None, basic_constraints_critical=None, basic_constraints_valid_for_non_ca=None, certificate_authority_mode=None, client_flag=None, code_signing_flag=None, country=None, create_private_crl=None, create_private_ocsp=None, create_public_crl=None, create_public_ocsp=None, critical_ext_key_usage=None, destination_path=None, disable_wildcards=None, enforce_hostnames=None, expiration_events=None, gw_cluster_id=None, gw_cluster_url=None, is_ca=None, key_bits=None, key_type=None, key_usage_list=None, locality=None, max_path_len=None, non_critical_key_usage=None, not_before_duration=None, ocsp_next_update=None, organization_list=None, organization_unit_list=None, parent_issuer_item_id=None, pki_issuer_type=None, postal_code=None, protect_generated_certificates=None, province=None, renew_before_expiration_in_days=None, require_cn=None, scep_challenge_mode=None, scep_enabled=None, server_flag=None, split_certificate_chain=None, street_address=None, local_vars_configuration=None):  # noqa: E501
         """PKICertificateIssueDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._acme_enabled = None
+        self._additional_ext_key_usages = None
         self._allow_any_name = None
         self._allow_copy_ext_from_csr = None
         self._allow_subdomains = None
@@ -161,6 +168,7 @@ class PKICertificateIssueDetails(object):
         self._create_private_ocsp = None
         self._create_public_crl = None
         self._create_public_ocsp = None
+        self._critical_ext_key_usage = None
         self._destination_path = None
         self._disable_wildcards = None
         self._enforce_hostnames = None
@@ -178,6 +186,7 @@ class PKICertificateIssueDetails(object):
         self._ocsp_next_update = None
         self._organization_list = None
         self._organization_unit_list = None
+        self._parent_issuer_item_id = None
         self._pki_issuer_type = None
         self._postal_code = None
         self._protect_generated_certificates = None
@@ -193,6 +202,8 @@ class PKICertificateIssueDetails(object):
 
         if acme_enabled is not None:
             self.acme_enabled = acme_enabled
+        if additional_ext_key_usages is not None:
+            self.additional_ext_key_usages = additional_ext_key_usages
         if allow_any_name is not None:
             self.allow_any_name = allow_any_name
         if allow_copy_ext_from_csr is not None:
@@ -231,6 +242,8 @@ class PKICertificateIssueDetails(object):
             self.create_public_crl = create_public_crl
         if create_public_ocsp is not None:
             self.create_public_ocsp = create_public_ocsp
+        if critical_ext_key_usage is not None:
+            self.critical_ext_key_usage = critical_ext_key_usage
         if destination_path is not None:
             self.destination_path = destination_path
         if disable_wildcards is not None:
@@ -265,6 +278,8 @@ class PKICertificateIssueDetails(object):
             self.organization_list = organization_list
         if organization_unit_list is not None:
             self.organization_unit_list = organization_unit_list
+        if parent_issuer_item_id is not None:
+            self.parent_issuer_item_id = parent_issuer_item_id
         if pki_issuer_type is not None:
             self.pki_issuer_type = pki_issuer_type
         if postal_code is not None:
@@ -308,6 +323,29 @@ class PKICertificateIssueDetails(object):
         """
 
         self._acme_enabled = acme_enabled
+
+    @property
+    def additional_ext_key_usages(self):
+        """Gets the additional_ext_key_usages of this PKICertificateIssueDetails.  # noqa: E501
+
+        AdditionalExtKeyUsages are the permitted extended key usages that have no flag of their own (emailprotection, timestamping, ocspsigning, any). nil: not given (a legacy full-replace update keeps the stored list); a non-nil empty list clears it.  # noqa: E501
+
+        :return: The additional_ext_key_usages of this PKICertificateIssueDetails.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._additional_ext_key_usages
+
+    @additional_ext_key_usages.setter
+    def additional_ext_key_usages(self, additional_ext_key_usages):
+        """Sets the additional_ext_key_usages of this PKICertificateIssueDetails.
+
+        AdditionalExtKeyUsages are the permitted extended key usages that have no flag of their own (emailprotection, timestamping, ocspsigning, any). nil: not given (a legacy full-replace update keeps the stored list); a non-nil empty list clears it.  # noqa: E501
+
+        :param additional_ext_key_usages: The additional_ext_key_usages of this PKICertificateIssueDetails.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._additional_ext_key_usages = additional_ext_key_usages
 
     @property
     def allow_any_name(self):
@@ -713,6 +751,29 @@ class PKICertificateIssueDetails(object):
         self._create_public_ocsp = create_public_ocsp
 
     @property
+    def critical_ext_key_usage(self):
+        """Gets the critical_ext_key_usage of this PKICertificateIssueDetails.  # noqa: E501
+
+        CriticalExtKeyUsage marks the extended key usage of issued certificates critical when the request did not say so. nil: not set.  # noqa: E501
+
+        :return: The critical_ext_key_usage of this PKICertificateIssueDetails.  # noqa: E501
+        :rtype: bool
+        """
+        return self._critical_ext_key_usage
+
+    @critical_ext_key_usage.setter
+    def critical_ext_key_usage(self, critical_ext_key_usage):
+        """Sets the critical_ext_key_usage of this PKICertificateIssueDetails.
+
+        CriticalExtKeyUsage marks the extended key usage of issued certificates critical when the request did not say so. nil: not set.  # noqa: E501
+
+        :param critical_ext_key_usage: The critical_ext_key_usage of this PKICertificateIssueDetails.  # noqa: E501
+        :type: bool
+        """
+
+        self._critical_ext_key_usage = critical_ext_key_usage
+
+    @property
     def destination_path(self):
         """Gets the destination_path of this PKICertificateIssueDetails.  # noqa: E501
 
@@ -1078,6 +1139,29 @@ class PKICertificateIssueDetails(object):
         """
 
         self._organization_unit_list = organization_unit_list
+
+    @property
+    def parent_issuer_item_id(self):
+        """Gets the parent_issuer_item_id of this PKICertificateIssueDetails.  # noqa: E501
+
+        ParentIssuerItemID is the item id of the PKI issuer that signed this issuer's CA certificate; the link-pki-cert-issuer operation sets it.  # noqa: E501
+
+        :return: The parent_issuer_item_id of this PKICertificateIssueDetails.  # noqa: E501
+        :rtype: int
+        """
+        return self._parent_issuer_item_id
+
+    @parent_issuer_item_id.setter
+    def parent_issuer_item_id(self, parent_issuer_item_id):
+        """Sets the parent_issuer_item_id of this PKICertificateIssueDetails.
+
+        ParentIssuerItemID is the item id of the PKI issuer that signed this issuer's CA certificate; the link-pki-cert-issuer operation sets it.  # noqa: E501
+
+        :param parent_issuer_item_id: The parent_issuer_item_id of this PKICertificateIssueDetails.  # noqa: E501
+        :type: int
+        """
+
+        self._parent_issuer_item_id = parent_issuer_item_id
 
     @property
     def pki_issuer_type(self):

@@ -54,6 +54,7 @@ class AuthMethodCreateK8s(object):
         'owner': 'str',
         'product_type': 'list[str]',
         'public_key': 'str',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str'
     }
@@ -79,11 +80,12 @@ class AuthMethodCreateK8s(object):
         'owner': 'owner',
         'product_type': 'product-type',
         'public_key': 'public-key',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audience=None, audit_logs_claims=None, bound_ips=None, bound_namespaces=None, bound_pod_names=None, bound_sa_names=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gen_key='true', gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, public_key=None, token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, audience=None, audit_logs_claims=None, bound_ips=None, bound_namespaces=None, bound_pod_names=None, bound_sa_names=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gen_key='true', gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, public_key=None, tags=None, token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateK8s - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -109,6 +111,7 @@ class AuthMethodCreateK8s(object):
         self._owner = None
         self._product_type = None
         self._public_key = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self.discriminator = None
@@ -152,6 +155,8 @@ class AuthMethodCreateK8s(object):
             self.product_type = product_type
         if public_key is not None:
             self.public_key = public_key
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -618,6 +623,29 @@ class AuthMethodCreateK8s(object):
         """
 
         self._public_key = public_key
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateK8s.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateK8s.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateK8s.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateK8s.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

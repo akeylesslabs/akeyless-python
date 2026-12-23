@@ -44,6 +44,7 @@ class GatewayUpdateK8SAuthConfig(object):
         'k8s_client_key': 'str',
         'k8s_host': 'str',
         'k8s_issuer': 'str',
+        'k8s_tls_server_name': 'str',
         'name': 'str',
         'new_name': 'str',
         'rancher_api_key': 'str',
@@ -67,6 +68,7 @@ class GatewayUpdateK8SAuthConfig(object):
         'k8s_client_key': 'k8s-client-key',
         'k8s_host': 'k8s-host',
         'k8s_issuer': 'k8s-issuer',
+        'k8s_tls_server_name': 'k8s-tls-server-name',
         'name': 'name',
         'new_name': 'new-name',
         'rancher_api_key': 'rancher-api-key',
@@ -79,7 +81,7 @@ class GatewayUpdateK8SAuthConfig(object):
         'use_gw_service_account': 'use-gw-service-account'
     }
 
-    def __init__(self, access_id=None, cluster_api_type='native_k8s', disable_issuer_validation=None, json=False, k8s_auth_type='token', k8s_ca_cert=None, k8s_client_certificate=None, k8s_client_key=None, k8s_host=None, k8s_issuer='kubernetes/serviceaccount', name=None, new_name=None, rancher_api_key=None, rancher_cluster_id=None, signing_key=None, token=None, token_exp=300, token_reviewer_jwt=None, uid_token=None, use_gw_service_account=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_id=None, cluster_api_type='native_k8s', disable_issuer_validation=None, json=False, k8s_auth_type='token', k8s_ca_cert=None, k8s_client_certificate=None, k8s_client_key=None, k8s_host=None, k8s_issuer='kubernetes/serviceaccount', k8s_tls_server_name=None, name=None, new_name=None, rancher_api_key=None, rancher_cluster_id=None, signing_key=None, token=None, token_exp=300, token_reviewer_jwt=None, uid_token=None, use_gw_service_account=None, local_vars_configuration=None):  # noqa: E501
         """GatewayUpdateK8SAuthConfig - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -95,6 +97,7 @@ class GatewayUpdateK8SAuthConfig(object):
         self._k8s_client_key = None
         self._k8s_host = None
         self._k8s_issuer = None
+        self._k8s_tls_server_name = None
         self._name = None
         self._new_name = None
         self._rancher_api_key = None
@@ -125,6 +128,8 @@ class GatewayUpdateK8SAuthConfig(object):
         self.k8s_host = k8s_host
         if k8s_issuer is not None:
             self.k8s_issuer = k8s_issuer
+        if k8s_tls_server_name is not None:
+            self.k8s_tls_server_name = k8s_tls_server_name
         self.name = name
         self.new_name = new_name
         if rancher_api_key is not None:
@@ -376,6 +381,29 @@ class GatewayUpdateK8SAuthConfig(object):
         """
 
         self._k8s_issuer = k8s_issuer
+
+    @property
+    def k8s_tls_server_name(self):
+        """Gets the k8s_tls_server_name of this GatewayUpdateK8SAuthConfig.  # noqa: E501
+
+        The hostname used to verify the Kubernetes API server certificate and sent as TLS SNI, instead of the host in k8s-host  # noqa: E501
+
+        :return: The k8s_tls_server_name of this GatewayUpdateK8SAuthConfig.  # noqa: E501
+        :rtype: str
+        """
+        return self._k8s_tls_server_name
+
+    @k8s_tls_server_name.setter
+    def k8s_tls_server_name(self, k8s_tls_server_name):
+        """Sets the k8s_tls_server_name of this GatewayUpdateK8SAuthConfig.
+
+        The hostname used to verify the Kubernetes API server certificate and sent as TLS SNI, instead of the host in k8s-host  # noqa: E501
+
+        :param k8s_tls_server_name: The k8s_tls_server_name of this GatewayUpdateK8SAuthConfig.  # noqa: E501
+        :type: str
+        """
+
+        self._k8s_tls_server_name = k8s_tls_server_name
 
     @property
     def name(self):

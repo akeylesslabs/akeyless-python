@@ -61,6 +61,7 @@ class AuthMethodCreateKerberos(object):
         'owner': 'str',
         'product_type': 'list[str]',
         'subclaims_delimiters': 'list[str]',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
         'unique_identifier': 'str',
@@ -96,6 +97,7 @@ class AuthMethodCreateKerberos(object):
         'owner': 'owner',
         'product_type': 'product-type',
         'subclaims_delimiters': 'subclaims-delimiters',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token',
         'unique_identifier': 'unique-identifier',
@@ -103,7 +105,7 @@ class AuthMethodCreateKerberos(object):
         'user_dn': 'user-dn'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bind_dn=None, bind_dn_password=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, group_attr=None, group_dn=None, group_filter=None, gw_bound_ips=None, json=False, jwt_ttl=0, keytab_file_data=None, keytab_file_path=None, krb5_conf_data=None, krb5_conf_path=None, ldap_anonymous_search=None, ldap_ca_cert=None, ldap_url=None, name=None, owner=None, product_type=None, subclaims_delimiters=None, token=None, uid_token=None, unique_identifier=None, user_attribute=None, user_dn=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bind_dn=None, bind_dn_password=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, group_attr=None, group_dn=None, group_filter=None, gw_bound_ips=None, json=False, jwt_ttl=0, keytab_file_data=None, keytab_file_path=None, krb5_conf_data=None, krb5_conf_path=None, ldap_anonymous_search=None, ldap_ca_cert=None, ldap_url=None, name=None, owner=None, product_type=None, subclaims_delimiters=None, tags=None, token=None, uid_token=None, unique_identifier=None, user_attribute=None, user_dn=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateKerberos - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -136,6 +138,7 @@ class AuthMethodCreateKerberos(object):
         self._owner = None
         self._product_type = None
         self._subclaims_delimiters = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self._unique_identifier = None
@@ -196,6 +199,8 @@ class AuthMethodCreateKerberos(object):
             self.product_type = product_type
         if subclaims_delimiters is not None:
             self.subclaims_delimiters = subclaims_delimiters
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -805,6 +810,29 @@ class AuthMethodCreateKerberos(object):
         """
 
         self._subclaims_delimiters = subclaims_delimiters
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateKerberos.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateKerberos.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateKerberos.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateKerberos.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

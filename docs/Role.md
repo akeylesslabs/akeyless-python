@@ -14,6 +14,7 @@ Name | Type | Description | Notes
 **role_id** | **int** |  | [optional] 
 **role_name** | **str** |  | [optional] 
 **rules** | [**Rules**](Rules.md) |  | [optional] 
+**tags** | **list[str]** |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

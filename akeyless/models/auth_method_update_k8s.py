@@ -35,6 +35,7 @@ class AuthMethodUpdateK8s(object):
     """
     openapi_types = {
         'access_expires': 'int',
+        'add_tag': 'list[str]',
         'allowed_client_type': 'list[str]',
         'audience': 'str',
         'audit_logs_claims': 'list[str]',
@@ -55,12 +56,14 @@ class AuthMethodUpdateK8s(object):
         'owner': 'str',
         'product_type': 'list[str]',
         'public_key': 'str',
+        'rm_tag': 'list[str]',
         'token': 'str',
         'uid_token': 'str'
     }
 
     attribute_map = {
         'access_expires': 'access-expires',
+        'add_tag': 'add-tag',
         'allowed_client_type': 'allowed-client-type',
         'audience': 'audience',
         'audit_logs_claims': 'audit-logs-claims',
@@ -81,17 +84,19 @@ class AuthMethodUpdateK8s(object):
         'owner': 'owner',
         'product_type': 'product-type',
         'public_key': 'public-key',
+        'rm_tag': 'rm-tag',
         'token': 'token',
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audience=None, audit_logs_claims=None, bound_ips=None, bound_namespaces=None, bound_pod_names=None, bound_sa_names=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gen_key=None, gw_bound_ips=None, json=False, jwt_ttl=0, name=None, new_name=None, owner=None, product_type=None, public_key=None, token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, add_tag=None, allowed_client_type=None, audience=None, audit_logs_claims=None, bound_ips=None, bound_namespaces=None, bound_pod_names=None, bound_sa_names=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gen_key=None, gw_bound_ips=None, json=False, jwt_ttl=0, name=None, new_name=None, owner=None, product_type=None, public_key=None, rm_tag=None, token=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodUpdateK8s - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._access_expires = None
+        self._add_tag = None
         self._allowed_client_type = None
         self._audience = None
         self._audit_logs_claims = None
@@ -112,12 +117,15 @@ class AuthMethodUpdateK8s(object):
         self._owner = None
         self._product_type = None
         self._public_key = None
+        self._rm_tag = None
         self._token = None
         self._uid_token = None
         self.discriminator = None
 
         if access_expires is not None:
             self.access_expires = access_expires
+        if add_tag is not None:
+            self.add_tag = add_tag
         if allowed_client_type is not None:
             self.allowed_client_type = allowed_client_type
         if audience is not None:
@@ -157,6 +165,8 @@ class AuthMethodUpdateK8s(object):
             self.product_type = product_type
         if public_key is not None:
             self.public_key = public_key
+        if rm_tag is not None:
+            self.rm_tag = rm_tag
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -184,6 +194,29 @@ class AuthMethodUpdateK8s(object):
         """
 
         self._access_expires = access_expires
+
+    @property
+    def add_tag(self):
+        """Gets the add_tag of this AuthMethodUpdateK8s.  # noqa: E501
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :return: The add_tag of this AuthMethodUpdateK8s.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._add_tag
+
+    @add_tag.setter
+    def add_tag(self, add_tag):
+        """Sets the add_tag of this AuthMethodUpdateK8s.
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :param add_tag: The add_tag of this AuthMethodUpdateK8s.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._add_tag = add_tag
 
     @property
     def allowed_client_type(self):
@@ -646,6 +679,29 @@ class AuthMethodUpdateK8s(object):
         """
 
         self._public_key = public_key
+
+    @property
+    def rm_tag(self):
+        """Gets the rm_tag of this AuthMethodUpdateK8s.  # noqa: E501
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :return: The rm_tag of this AuthMethodUpdateK8s.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._rm_tag
+
+    @rm_tag.setter
+    def rm_tag(self, rm_tag):
+        """Sets the rm_tag of this AuthMethodUpdateK8s.
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :param rm_tag: The rm_tag of this AuthMethodUpdateK8s.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._rm_tag = rm_tag
 
     @property
     def token(self):

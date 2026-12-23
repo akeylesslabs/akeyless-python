@@ -1,6 +1,6 @@
 # UpdateClassicKeyCertificate
 
-UpdateClassicKeyCertificate is a command that updates the certificate for a classic key
+UpdateClassicKeyCertificate is a command that updates the certificate for a classic key [Deprecated: Use clm update certificate --signer-key-name command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

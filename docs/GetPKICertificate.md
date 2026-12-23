@@ -1,5 +1,6 @@
 # GetPKICertificate
 
+GetPKICertificate is a command that generates PKI certificate. [Deprecated: Use clm create certificate command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

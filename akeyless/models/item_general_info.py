@@ -46,6 +46,7 @@ class ItemGeneralInfo(object):
         'dynamic_secret_producer_details': 'DynamicSecretProducerInfo',
         'expiration_events': 'list[CertificateExpirationEvent]',
         'importer_info': 'ImporterInfo',
+        'issuer_endpoints': 'IssuerEndpoints',
         'issuer_overview_info': 'IssuerOverviewInfo',
         'lock_on_read': 'bool',
         'lock_ttl': 'int',
@@ -57,7 +58,11 @@ class ItemGeneralInfo(object):
         'rotated_secret_details': 'RotatedSecretDetailsInfo',
         'secure_remote_access_details': 'SecureRemoteAccess',
         'static_secret_info': 'StaticSecretDetailsInfo',
-        'tokenizer_info': 'TokenizerInfo'
+        'tokenizer_info': 'TokenizerInfo',
+        'tool_permissions_enforced': 'bool',
+        'tool_permissions_hash': 'str',
+        'tools_allowed': 'int',
+        'tools_total': 'int'
     }
 
     attribute_map = {
@@ -73,6 +78,7 @@ class ItemGeneralInfo(object):
         'dynamic_secret_producer_details': 'dynamic_secret_producer_details',
         'expiration_events': 'expiration_events',
         'importer_info': 'importer_info',
+        'issuer_endpoints': 'issuer_endpoints',
         'issuer_overview_info': 'issuer_overview_info',
         'lock_on_read': 'lock_on_read',
         'lock_ttl': 'lock_ttl',
@@ -84,10 +90,14 @@ class ItemGeneralInfo(object):
         'rotated_secret_details': 'rotated_secret_details',
         'secure_remote_access_details': 'secure_remote_access_details',
         'static_secret_info': 'static_secret_info',
-        'tokenizer_info': 'tokenizer_info'
+        'tokenizer_info': 'tokenizer_info',
+        'tool_permissions_enforced': 'tool_permissions_enforced',
+        'tool_permissions_hash': 'tool_permissions_hash',
+        'tools_allowed': 'tools_allowed',
+        'tools_total': 'tools_total'
     }
 
-    def __init__(self, agentic_rules=None, ai_connector=None, cert_issue_details=None, certificate_chain_info=None, certificate_format=None, certificates_template_info=None, classic_key_details=None, cluster_gw_url=None, display_metadata=None, dynamic_secret_producer_details=None, expiration_events=None, importer_info=None, issuer_overview_info=None, lock_on_read=None, lock_ttl=None, next_rotation_events=None, oidc_client_info=None, password_policy=None, pending_rotate_on_unlock=None, rotate_on_unlock=None, rotated_secret_details=None, secure_remote_access_details=None, static_secret_info=None, tokenizer_info=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, agentic_rules=None, ai_connector=None, cert_issue_details=None, certificate_chain_info=None, certificate_format=None, certificates_template_info=None, classic_key_details=None, cluster_gw_url=None, display_metadata=None, dynamic_secret_producer_details=None, expiration_events=None, importer_info=None, issuer_endpoints=None, issuer_overview_info=None, lock_on_read=None, lock_ttl=None, next_rotation_events=None, oidc_client_info=None, password_policy=None, pending_rotate_on_unlock=None, rotate_on_unlock=None, rotated_secret_details=None, secure_remote_access_details=None, static_secret_info=None, tokenizer_info=None, tool_permissions_enforced=None, tool_permissions_hash=None, tools_allowed=None, tools_total=None, local_vars_configuration=None):  # noqa: E501
         """ItemGeneralInfo - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -105,6 +115,7 @@ class ItemGeneralInfo(object):
         self._dynamic_secret_producer_details = None
         self._expiration_events = None
         self._importer_info = None
+        self._issuer_endpoints = None
         self._issuer_overview_info = None
         self._lock_on_read = None
         self._lock_ttl = None
@@ -117,6 +128,10 @@ class ItemGeneralInfo(object):
         self._secure_remote_access_details = None
         self._static_secret_info = None
         self._tokenizer_info = None
+        self._tool_permissions_enforced = None
+        self._tool_permissions_hash = None
+        self._tools_allowed = None
+        self._tools_total = None
         self.discriminator = None
 
         if agentic_rules is not None:
@@ -143,6 +158,8 @@ class ItemGeneralInfo(object):
             self.expiration_events = expiration_events
         if importer_info is not None:
             self.importer_info = importer_info
+        if issuer_endpoints is not None:
+            self.issuer_endpoints = issuer_endpoints
         if issuer_overview_info is not None:
             self.issuer_overview_info = issuer_overview_info
         if lock_on_read is not None:
@@ -167,6 +184,14 @@ class ItemGeneralInfo(object):
             self.static_secret_info = static_secret_info
         if tokenizer_info is not None:
             self.tokenizer_info = tokenizer_info
+        if tool_permissions_enforced is not None:
+            self.tool_permissions_enforced = tool_permissions_enforced
+        if tool_permissions_hash is not None:
+            self.tool_permissions_hash = tool_permissions_hash
+        if tools_allowed is not None:
+            self.tools_allowed = tools_allowed
+        if tools_total is not None:
+            self.tools_total = tools_total
 
     @property
     def agentic_rules(self):
@@ -421,6 +446,27 @@ class ItemGeneralInfo(object):
         self._importer_info = importer_info
 
     @property
+    def issuer_endpoints(self):
+        """Gets the issuer_endpoints of this ItemGeneralInfo.  # noqa: E501
+
+
+        :return: The issuer_endpoints of this ItemGeneralInfo.  # noqa: E501
+        :rtype: IssuerEndpoints
+        """
+        return self._issuer_endpoints
+
+    @issuer_endpoints.setter
+    def issuer_endpoints(self, issuer_endpoints):
+        """Sets the issuer_endpoints of this ItemGeneralInfo.
+
+
+        :param issuer_endpoints: The issuer_endpoints of this ItemGeneralInfo.  # noqa: E501
+        :type: IssuerEndpoints
+        """
+
+        self._issuer_endpoints = issuer_endpoints
+
+    @property
     def issuer_overview_info(self):
         """Gets the issuer_overview_info of this ItemGeneralInfo.  # noqa: E501
 
@@ -671,6 +717,96 @@ class ItemGeneralInfo(object):
         """
 
         self._tokenizer_info = tokenizer_info
+
+    @property
+    def tool_permissions_enforced(self):
+        """Gets the tool_permissions_enforced of this ItemGeneralInfo.  # noqa: E501
+
+        ToolPermissionsEnforced is reply only and never stored: true when a gateway that enforces tool permissions describes an AI connector. Absent means the process that answered does not enforce them.  # noqa: E501
+
+        :return: The tool_permissions_enforced of this ItemGeneralInfo.  # noqa: E501
+        :rtype: bool
+        """
+        return self._tool_permissions_enforced
+
+    @tool_permissions_enforced.setter
+    def tool_permissions_enforced(self, tool_permissions_enforced):
+        """Sets the tool_permissions_enforced of this ItemGeneralInfo.
+
+        ToolPermissionsEnforced is reply only and never stored: true when a gateway that enforces tool permissions describes an AI connector. Absent means the process that answered does not enforce them.  # noqa: E501
+
+        :param tool_permissions_enforced: The tool_permissions_enforced of this ItemGeneralInfo.  # noqa: E501
+        :type: bool
+        """
+
+        self._tool_permissions_enforced = tool_permissions_enforced
+
+    @property
+    def tool_permissions_hash(self):
+        """Gets the tool_permissions_hash of this ItemGeneralInfo.  # noqa: E501
+
+        ToolPermissionsHash is reply only: the hash of the stored tool permissions, also when none are stored. Send it back as expected_tool_permissions_hash to refuse a save over a newer tree.  # noqa: E501
+
+        :return: The tool_permissions_hash of this ItemGeneralInfo.  # noqa: E501
+        :rtype: str
+        """
+        return self._tool_permissions_hash
+
+    @tool_permissions_hash.setter
+    def tool_permissions_hash(self, tool_permissions_hash):
+        """Sets the tool_permissions_hash of this ItemGeneralInfo.
+
+        ToolPermissionsHash is reply only: the hash of the stored tool permissions, also when none are stored. Send it back as expected_tool_permissions_hash to refuse a save over a newer tree.  # noqa: E501
+
+        :param tool_permissions_hash: The tool_permissions_hash of this ItemGeneralInfo.  # noqa: E501
+        :type: str
+        """
+
+        self._tool_permissions_hash = tool_permissions_hash
+
+    @property
+    def tools_allowed(self):
+        """Gets the tools_allowed of this ItemGeneralInfo.  # noqa: E501
+
+        ToolsAllowed and ToolsTotal are reply only: the top-level tool counts of AgenticRules.ToolPermissions, set when a tree is stored.  # noqa: E501
+
+        :return: The tools_allowed of this ItemGeneralInfo.  # noqa: E501
+        :rtype: int
+        """
+        return self._tools_allowed
+
+    @tools_allowed.setter
+    def tools_allowed(self, tools_allowed):
+        """Sets the tools_allowed of this ItemGeneralInfo.
+
+        ToolsAllowed and ToolsTotal are reply only: the top-level tool counts of AgenticRules.ToolPermissions, set when a tree is stored.  # noqa: E501
+
+        :param tools_allowed: The tools_allowed of this ItemGeneralInfo.  # noqa: E501
+        :type: int
+        """
+
+        self._tools_allowed = tools_allowed
+
+    @property
+    def tools_total(self):
+        """Gets the tools_total of this ItemGeneralInfo.  # noqa: E501
+
+
+        :return: The tools_total of this ItemGeneralInfo.  # noqa: E501
+        :rtype: int
+        """
+        return self._tools_total
+
+    @tools_total.setter
+    def tools_total(self, tools_total):
+        """Sets the tools_total of this ItemGeneralInfo.
+
+
+        :param tools_total: The tools_total of this ItemGeneralInfo.  # noqa: E501
+        :type: int
+        """
+
+        self._tools_total = tools_total
 
     def to_dict(self):
         """Returns the model properties as a dict"""

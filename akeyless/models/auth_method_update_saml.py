@@ -35,6 +35,7 @@ class AuthMethodUpdateSAML(object):
     """
     openapi_types = {
         'access_expires': 'int',
+        'add_tag': 'list[str]',
         'allowed_client_type': 'list[str]',
         'allowed_redirect_uri': 'list[str]',
         'audit_logs_claims': 'list[str]',
@@ -53,6 +54,7 @@ class AuthMethodUpdateSAML(object):
         'new_name': 'str',
         'owner': 'str',
         'product_type': 'list[str]',
+        'rm_tag': 'list[str]',
         'scim_bearer_access_id': 'str',
         'scim_enabled': 'str',
         'scim_endpoint': 'str',
@@ -66,6 +68,7 @@ class AuthMethodUpdateSAML(object):
 
     attribute_map = {
         'access_expires': 'access-expires',
+        'add_tag': 'add-tag',
         'allowed_client_type': 'allowed-client-type',
         'allowed_redirect_uri': 'allowed-redirect-uri',
         'audit_logs_claims': 'audit-logs-claims',
@@ -84,6 +87,7 @@ class AuthMethodUpdateSAML(object):
         'new_name': 'new-name',
         'owner': 'owner',
         'product_type': 'product-type',
+        'rm_tag': 'rm-tag',
         'scim_bearer_access_id': 'scim-bearer-access-id',
         'scim_enabled': 'scim-enabled',
         'scim_endpoint': 'scim-endpoint',
@@ -95,13 +99,14 @@ class AuthMethodUpdateSAML(object):
         'use_dedicated_saml_urls': 'use-dedicated-saml-urls'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, allowed_redirect_uri=None, audit_logs_claims=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gateway_url=None, gw_bound_ips=None, idp_metadata_url=None, idp_metadata_xml_data=None, json=False, jwt_ttl=0, name=None, new_name=None, owner=None, product_type=None, scim_bearer_access_id=None, scim_enabled=None, scim_endpoint=None, scim_gateway_url=None, subclaims_delimiters=None, token=None, uid_token=None, unique_identifier=None, use_dedicated_saml_urls=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, add_tag=None, allowed_client_type=None, allowed_redirect_uri=None, audit_logs_claims=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gateway_url=None, gw_bound_ips=None, idp_metadata_url=None, idp_metadata_xml_data=None, json=False, jwt_ttl=0, name=None, new_name=None, owner=None, product_type=None, rm_tag=None, scim_bearer_access_id=None, scim_enabled=None, scim_endpoint=None, scim_gateway_url=None, subclaims_delimiters=None, token=None, uid_token=None, unique_identifier=None, use_dedicated_saml_urls=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodUpdateSAML - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._access_expires = None
+        self._add_tag = None
         self._allowed_client_type = None
         self._allowed_redirect_uri = None
         self._audit_logs_claims = None
@@ -120,6 +125,7 @@ class AuthMethodUpdateSAML(object):
         self._new_name = None
         self._owner = None
         self._product_type = None
+        self._rm_tag = None
         self._scim_bearer_access_id = None
         self._scim_enabled = None
         self._scim_endpoint = None
@@ -133,6 +139,8 @@ class AuthMethodUpdateSAML(object):
 
         if access_expires is not None:
             self.access_expires = access_expires
+        if add_tag is not None:
+            self.add_tag = add_tag
         if allowed_client_type is not None:
             self.allowed_client_type = allowed_client_type
         if allowed_redirect_uri is not None:
@@ -168,6 +176,8 @@ class AuthMethodUpdateSAML(object):
             self.owner = owner
         if product_type is not None:
             self.product_type = product_type
+        if rm_tag is not None:
+            self.rm_tag = rm_tag
         if scim_bearer_access_id is not None:
             self.scim_bearer_access_id = scim_bearer_access_id
         if scim_enabled is not None:
@@ -208,6 +218,29 @@ class AuthMethodUpdateSAML(object):
         """
 
         self._access_expires = access_expires
+
+    @property
+    def add_tag(self):
+        """Gets the add_tag of this AuthMethodUpdateSAML.  # noqa: E501
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :return: The add_tag of this AuthMethodUpdateSAML.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._add_tag
+
+    @add_tag.setter
+    def add_tag(self, add_tag):
+        """Sets the add_tag of this AuthMethodUpdateSAML.
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :param add_tag: The add_tag of this AuthMethodUpdateSAML.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._add_tag = add_tag
 
     @property
     def allowed_client_type(self):
@@ -624,6 +657,29 @@ class AuthMethodUpdateSAML(object):
         """
 
         self._product_type = product_type
+
+    @property
+    def rm_tag(self):
+        """Gets the rm_tag of this AuthMethodUpdateSAML.  # noqa: E501
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :return: The rm_tag of this AuthMethodUpdateSAML.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._rm_tag
+
+    @rm_tag.setter
+    def rm_tag(self, rm_tag):
+        """Sets the rm_tag of this AuthMethodUpdateSAML.
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :param rm_tag: The rm_tag of this AuthMethodUpdateSAML.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._rm_tag = rm_tag
 
     @property
     def scim_bearer_access_id(self):

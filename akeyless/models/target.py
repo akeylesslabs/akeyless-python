@@ -42,6 +42,7 @@ class Target(object):
         'comment': 'str',
         'creation_date': 'datetime',
         'delete_protection': 'bool',
+        'in_recycle_bin': 'bool',
         'is_access_request_enabled': 'bool',
         'last_access_request_status': 'str',
         'last_version': 'int',
@@ -68,6 +69,7 @@ class Target(object):
         'comment': 'comment',
         'creation_date': 'creation_date',
         'delete_protection': 'delete_protection',
+        'in_recycle_bin': 'in_recycle_bin',
         'is_access_request_enabled': 'is_access_request_enabled',
         'last_access_request_status': 'last_access_request_status',
         'last_version': 'last_version',
@@ -85,7 +87,7 @@ class Target(object):
         'with_customer_fragment': 'with_customer_fragment'
     }
 
-    def __init__(self, access_date=None, access_date_display=None, access_request_status=None, attributes=None, client_permissions=None, comment=None, creation_date=None, delete_protection=None, is_access_request_enabled=None, last_access_request_status=None, last_version=None, locking_info=None, modification_date=None, parent_target_name=None, protection_key_name=None, target_details=None, target_id=None, target_items_assoc=None, target_name=None, target_sub_type=None, target_type=None, target_versions=None, with_customer_fragment=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_date=None, access_date_display=None, access_request_status=None, attributes=None, client_permissions=None, comment=None, creation_date=None, delete_protection=None, in_recycle_bin=None, is_access_request_enabled=None, last_access_request_status=None, last_version=None, locking_info=None, modification_date=None, parent_target_name=None, protection_key_name=None, target_details=None, target_id=None, target_items_assoc=None, target_name=None, target_sub_type=None, target_type=None, target_versions=None, with_customer_fragment=None, local_vars_configuration=None):  # noqa: E501
         """Target - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -99,6 +101,7 @@ class Target(object):
         self._comment = None
         self._creation_date = None
         self._delete_protection = None
+        self._in_recycle_bin = None
         self._is_access_request_enabled = None
         self._last_access_request_status = None
         self._last_version = None
@@ -132,6 +135,8 @@ class Target(object):
             self.creation_date = creation_date
         if delete_protection is not None:
             self.delete_protection = delete_protection
+        if in_recycle_bin is not None:
+            self.in_recycle_bin = in_recycle_bin
         if is_access_request_enabled is not None:
             self.is_access_request_enabled = is_access_request_enabled
         if last_access_request_status is not None:
@@ -332,6 +337,29 @@ class Target(object):
         """
 
         self._delete_protection = delete_protection
+
+    @property
+    def in_recycle_bin(self):
+        """Gets the in_recycle_bin of this Target.  # noqa: E501
+
+        InRecycleBin is read-only: true when the target is in the Recycle Bin.  # noqa: E501
+
+        :return: The in_recycle_bin of this Target.  # noqa: E501
+        :rtype: bool
+        """
+        return self._in_recycle_bin
+
+    @in_recycle_bin.setter
+    def in_recycle_bin(self, in_recycle_bin):
+        """Sets the in_recycle_bin of this Target.
+
+        InRecycleBin is read-only: true when the target is in the Recycle Bin.  # noqa: E501
+
+        :param in_recycle_bin: The in_recycle_bin of this Target.  # noqa: E501
+        :type: bool
+        """
+
+        self._in_recycle_bin = in_recycle_bin
 
     @property
     def is_access_request_enabled(self):

@@ -4,6 +4,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **acme_enabled** | **bool** |  | [optional] 
+**additional_ext_key_usages** | **list[str]** | AdditionalExtKeyUsages are the permitted extended key usages that have no flag of their own (emailprotection, timestamping, ocspsigning, any). nil: not given (a legacy full-replace update keeps the stored list); a non-nil empty list clears it. | [optional] 
 **allow_any_name** | **bool** |  | [optional] 
 **allow_copy_ext_from_csr** | **bool** |  | [optional] 
 **allow_subdomains** | **bool** |  | [optional] 
@@ -23,6 +24,7 @@ Name | Type | Description | Notes
 **create_private_ocsp** | **bool** | CreatePrivateOcsp enables exposing an OCSP endpoint on the Gateway and embedding its URL in the AIA extension of issued certificates. | [optional] 
 **create_public_crl** | **bool** |  | [optional] 
 **create_public_ocsp** | **bool** | CreatePublicOcsp enables exposing a public OCSP endpoint on the Gateway and embedding its URL in the AIA extension of issued certificates. | [optional] 
+**critical_ext_key_usage** | **bool** | CriticalExtKeyUsage marks the extended key usage of issued certificates critical when the request did not say so. nil: not set. | [optional] 
 **destination_path** | **str** | DestinationPath is the destination to save generated certificates | [optional] 
 **disable_wildcards** | **bool** |  | [optional] 
 **enforce_hostnames** | **bool** |  | [optional] 
@@ -40,6 +42,7 @@ Name | Type | Description | Notes
 **ocsp_next_update** | **int** | OcspNextUpdate defines the desired NextUpdate window for OCSP responses. Value is in seconds; 0 means not set. Minimum enforced is 10 minutes. | [optional] 
 **organization_list** | **list[str]** |  | [optional] 
 **organization_unit_list** | **list[str]** |  | [optional] 
+**parent_issuer_item_id** | **int** | ParentIssuerItemID is the item id of the PKI issuer that signed this issuer&#39;s CA certificate; the link-pki-cert-issuer operation sets it. | [optional] 
 **pki_issuer_type** | **str** |  | [optional] 
 **postal_code** | **list[str]** |  | [optional] 
 **protect_generated_certificates** | **bool** | ProtectGeneratedCertificates dictates whether the created certificates should be protected from deletion | [optional] 

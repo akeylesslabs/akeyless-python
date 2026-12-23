@@ -35,6 +35,7 @@ class AuthMethodUpdateKerberos(object):
     """
     openapi_types = {
         'access_expires': 'int',
+        'add_tag': 'list[str]',
         'allowed_client_type': 'list[str]',
         'audit_logs_claims': 'list[str]',
         'bind_dn': 'str',
@@ -61,6 +62,7 @@ class AuthMethodUpdateKerberos(object):
         'new_name': 'str',
         'owner': 'str',
         'product_type': 'list[str]',
+        'rm_tag': 'list[str]',
         'subclaims_delimiters': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
@@ -71,6 +73,7 @@ class AuthMethodUpdateKerberos(object):
 
     attribute_map = {
         'access_expires': 'access-expires',
+        'add_tag': 'add-tag',
         'allowed_client_type': 'allowed-client-type',
         'audit_logs_claims': 'audit-logs-claims',
         'bind_dn': 'bind-dn',
@@ -97,6 +100,7 @@ class AuthMethodUpdateKerberos(object):
         'new_name': 'new-name',
         'owner': 'owner',
         'product_type': 'product-type',
+        'rm_tag': 'rm-tag',
         'subclaims_delimiters': 'subclaims-delimiters',
         'token': 'token',
         'uid_token': 'uid-token',
@@ -105,13 +109,14 @@ class AuthMethodUpdateKerberos(object):
         'user_dn': 'user-dn'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audit_logs_claims=None, bind_dn=None, bind_dn_password=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, group_attr=None, group_dn=None, group_filter=None, gw_bound_ips=None, json=False, jwt_ttl=0, keytab_file_data=None, keytab_file_path=None, krb5_conf_data=None, krb5_conf_path=None, ldap_anonymous_search=None, ldap_ca_cert=None, ldap_url=None, name=None, new_name=None, owner=None, product_type=None, subclaims_delimiters=None, token=None, uid_token=None, unique_identifier=None, user_attribute=None, user_dn=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, add_tag=None, allowed_client_type=None, audit_logs_claims=None, bind_dn=None, bind_dn_password=None, bound_ips=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, group_attr=None, group_dn=None, group_filter=None, gw_bound_ips=None, json=False, jwt_ttl=0, keytab_file_data=None, keytab_file_path=None, krb5_conf_data=None, krb5_conf_path=None, ldap_anonymous_search=None, ldap_ca_cert=None, ldap_url=None, name=None, new_name=None, owner=None, product_type=None, rm_tag=None, subclaims_delimiters=None, token=None, uid_token=None, unique_identifier=None, user_attribute=None, user_dn=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodUpdateKerberos - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
         self.local_vars_configuration = local_vars_configuration
 
         self._access_expires = None
+        self._add_tag = None
         self._allowed_client_type = None
         self._audit_logs_claims = None
         self._bind_dn = None
@@ -138,6 +143,7 @@ class AuthMethodUpdateKerberos(object):
         self._new_name = None
         self._owner = None
         self._product_type = None
+        self._rm_tag = None
         self._subclaims_delimiters = None
         self._token = None
         self._uid_token = None
@@ -148,6 +154,8 @@ class AuthMethodUpdateKerberos(object):
 
         if access_expires is not None:
             self.access_expires = access_expires
+        if add_tag is not None:
+            self.add_tag = add_tag
         if allowed_client_type is not None:
             self.allowed_client_type = allowed_client_type
         if audit_logs_claims is not None:
@@ -199,6 +207,8 @@ class AuthMethodUpdateKerberos(object):
             self.owner = owner
         if product_type is not None:
             self.product_type = product_type
+        if rm_tag is not None:
+            self.rm_tag = rm_tag
         if subclaims_delimiters is not None:
             self.subclaims_delimiters = subclaims_delimiters
         if token is not None:
@@ -234,6 +244,29 @@ class AuthMethodUpdateKerberos(object):
         """
 
         self._access_expires = access_expires
+
+    @property
+    def add_tag(self):
+        """Gets the add_tag of this AuthMethodUpdateKerberos.  # noqa: E501
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :return: The add_tag of this AuthMethodUpdateKerberos.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._add_tag
+
+    @add_tag.setter
+    def add_tag(self, add_tag):
+        """Sets the add_tag of this AuthMethodUpdateKerberos.
+
+        List of the new tags that will be attached to this object  # noqa: E501
+
+        :param add_tag: The add_tag of this AuthMethodUpdateKerberos.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._add_tag = add_tag
 
     @property
     def allowed_client_type(self):
@@ -808,6 +841,29 @@ class AuthMethodUpdateKerberos(object):
         """
 
         self._product_type = product_type
+
+    @property
+    def rm_tag(self):
+        """Gets the rm_tag of this AuthMethodUpdateKerberos.  # noqa: E501
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :return: The rm_tag of this AuthMethodUpdateKerberos.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._rm_tag
+
+    @rm_tag.setter
+    def rm_tag(self, rm_tag):
+        """Sets the rm_tag of this AuthMethodUpdateKerberos.
+
+        List of the existing tags that will be removed from this object  # noqa: E501
+
+        :param rm_tag: The rm_tag of this AuthMethodUpdateKerberos.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._rm_tag = rm_tag
 
     @property
     def subclaims_delimiters(self):

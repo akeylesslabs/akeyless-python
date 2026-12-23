@@ -38,6 +38,7 @@ class AuthMethodList(object):
         'json': 'bool',
         'owner': 'str',
         'pagination_token': 'str',
+        'tag': 'str',
         'token': 'str',
         'type': 'list[str]',
         'uid_token': 'str'
@@ -48,12 +49,13 @@ class AuthMethodList(object):
         'json': 'json',
         'owner': 'owner',
         'pagination_token': 'pagination-token',
+        'tag': 'tag',
         'token': 'token',
         'type': 'type',
         'uid_token': 'uid-token'
     }
 
-    def __init__(self, filter=None, json=False, owner=None, pagination_token=None, token=None, type=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, filter=None, json=False, owner=None, pagination_token=None, tag=None, token=None, type=None, uid_token=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodList - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -63,6 +65,7 @@ class AuthMethodList(object):
         self._json = None
         self._owner = None
         self._pagination_token = None
+        self._tag = None
         self._token = None
         self._type = None
         self._uid_token = None
@@ -76,6 +79,8 @@ class AuthMethodList(object):
             self.owner = owner
         if pagination_token is not None:
             self.pagination_token = pagination_token
+        if tag is not None:
+            self.tag = tag
         if token is not None:
             self.token = token
         if type is not None:
@@ -174,6 +179,29 @@ class AuthMethodList(object):
         """
 
         self._pagination_token = pagination_token
+
+    @property
+    def tag(self):
+        """Gets the tag of this AuthMethodList.  # noqa: E501
+
+        Filter by tag  # noqa: E501
+
+        :return: The tag of this AuthMethodList.  # noqa: E501
+        :rtype: str
+        """
+        return self._tag
+
+    @tag.setter
+    def tag(self, tag):
+        """Sets the tag of this AuthMethodList.
+
+        Filter by tag  # noqa: E501
+
+        :param tag: The tag of this AuthMethodList.  # noqa: E501
+        :type: str
+        """
+
+        self._tag = tag
 
     @property
     def token(self):

@@ -14,7 +14,7 @@
 from setuptools import setup, find_packages  # noqa: H301
 
 NAME = "akeyless"
-VERSION = "5.0.47"
+VERSION = "5.0.48"
 # To install the library, run the following
 #
 # python setup.py install

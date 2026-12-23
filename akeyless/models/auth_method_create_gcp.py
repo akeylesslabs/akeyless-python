@@ -55,6 +55,7 @@ class AuthMethodCreateGcp(object):
         'owner': 'str',
         'product_type': 'list[str]',
         'service_account_creds_data': 'str',
+        'tags': 'list[str]',
         'token': 'str',
         'type': 'str',
         'uid_token': 'str',
@@ -83,13 +84,14 @@ class AuthMethodCreateGcp(object):
         'owner': 'owner',
         'product_type': 'product-type',
         'service_account_creds_data': 'service-account-creds-data',
+        'tags': 'tags',
         'token': 'token',
         'type': 'type',
         'uid_token': 'uid-token',
         'unique_identifier': 'unique-identifier'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audience='akeyless.io', audit_logs_claims=None, bound_ips=None, bound_labels=None, bound_projects=None, bound_regions=None, bound_service_accounts=None, bound_zones=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, service_account_creds_data=None, token=None, type=None, uid_token=None, unique_identifier=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, audience='akeyless.io', audit_logs_claims=None, bound_ips=None, bound_labels=None, bound_projects=None, bound_regions=None, bound_service_accounts=None, bound_zones=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gw_bound_ips=None, json=False, jwt_ttl=0, name=None, owner=None, product_type=None, service_account_creds_data=None, tags=None, token=None, type=None, uid_token=None, unique_identifier=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateGcp - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -116,6 +118,7 @@ class AuthMethodCreateGcp(object):
         self._owner = None
         self._product_type = None
         self._service_account_creds_data = None
+        self._tags = None
         self._token = None
         self._type = None
         self._uid_token = None
@@ -162,6 +165,8 @@ class AuthMethodCreateGcp(object):
             self.product_type = product_type
         if service_account_creds_data is not None:
             self.service_account_creds_data = service_account_creds_data
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         self.type = type
@@ -656,6 +661,29 @@ class AuthMethodCreateGcp(object):
         """
 
         self._service_account_creds_data = service_account_creds_data
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateGcp.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateGcp.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateGcp.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateGcp.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

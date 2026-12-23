@@ -50,6 +50,7 @@ class CreateRole(object):
         'name': 'str',
         'reverse_rbac_access': 'str',
         'sra_reports_access': 'str',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
         'unlock_secrets': 'str',
@@ -73,13 +74,14 @@ class CreateRole(object):
         'name': 'name',
         'reverse_rbac_access': 'reverse-rbac-access',
         'sra_reports_access': 'sra-reports-access',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token',
         'unlock_secrets': 'unlock-secrets',
         'usage_reports_access': 'usage-reports-access'
     }
 
-    def __init__(self, analytics_access=None, approve_access_request=None, ara_reports_access=None, audit_access=None, comment=None, delete_protection=None, description=None, event_center_access=None, event_forwarders_access=None, event_forwarders_name=None, gw_analytics_access=None, isi_access=None, json=False, name=None, reverse_rbac_access=None, sra_reports_access=None, token=None, uid_token=None, unlock_secrets=None, usage_reports_access=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, analytics_access=None, approve_access_request=None, ara_reports_access=None, audit_access=None, comment=None, delete_protection=None, description=None, event_center_access=None, event_forwarders_access=None, event_forwarders_name=None, gw_analytics_access=None, isi_access=None, json=False, name=None, reverse_rbac_access=None, sra_reports_access=None, tags=None, token=None, uid_token=None, unlock_secrets=None, usage_reports_access=None, local_vars_configuration=None):  # noqa: E501
         """CreateRole - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -101,6 +103,7 @@ class CreateRole(object):
         self._name = None
         self._reverse_rbac_access = None
         self._sra_reports_access = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self._unlock_secrets = None
@@ -138,6 +141,8 @@ class CreateRole(object):
             self.reverse_rbac_access = reverse_rbac_access
         if sra_reports_access is not None:
             self.sra_reports_access = sra_reports_access
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -516,6 +521,29 @@ class CreateRole(object):
         """
 
         self._sra_reports_access = sra_reports_access
+
+    @property
+    def tags(self):
+        """Gets the tags of this CreateRole.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this CreateRole.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this CreateRole.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this CreateRole.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):

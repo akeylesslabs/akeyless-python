@@ -44,7 +44,8 @@ class Role(object):
         'role_auth_methods_assoc': 'list[RoleAuthMethodAssociation]',
         'role_id': 'int',
         'role_name': 'str',
-        'rules': 'Rules'
+        'rules': 'Rules',
+        'tags': 'list[str]'
     }
 
     attribute_map = {
@@ -58,10 +59,11 @@ class Role(object):
         'role_auth_methods_assoc': 'role_auth_methods_assoc',
         'role_id': 'role_id',
         'role_name': 'role_name',
-        'rules': 'rules'
+        'rules': 'rules',
+        'tags': 'tags'
     }
 
-    def __init__(self, access_date=None, access_date_display=None, client_permissions=None, comment=None, creation_date=None, delete_protection=None, modification_date=None, role_auth_methods_assoc=None, role_id=None, role_name=None, rules=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_date=None, access_date_display=None, client_permissions=None, comment=None, creation_date=None, delete_protection=None, modification_date=None, role_auth_methods_assoc=None, role_id=None, role_name=None, rules=None, tags=None, local_vars_configuration=None):  # noqa: E501
         """Role - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -78,6 +80,7 @@ class Role(object):
         self._role_id = None
         self._role_name = None
         self._rules = None
+        self._tags = None
         self.discriminator = None
 
         if access_date is not None:
@@ -102,6 +105,8 @@ class Role(object):
             self.role_name = role_name
         if rules is not None:
             self.rules = rules
+        if tags is not None:
+            self.tags = tags
 
     @property
     def access_date(self):
@@ -333,6 +338,27 @@ class Role(object):
         """
 
         self._rules = rules
+
+    @property
+    def tags(self):
+        """Gets the tags of this Role.  # noqa: E501
+
+
+        :return: The tags of this Role.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this Role.
+
+
+        :param tags: The tags of this Role.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     def to_dict(self):
         """Returns the model properties as a dict"""

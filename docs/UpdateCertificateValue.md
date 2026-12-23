@@ -1,5 +1,6 @@
 # UpdateCertificateValue
 
+updateCertificateValue is a command that updates a certificate. [Deprecated: Use clm update certificate command]
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------

@@ -393,7 +393,7 @@ class GoogleTrustTargetDetails(object):
     def eab_hmac_key(self):
         """Gets the eab_hmac_key of this GoogleTrustTargetDetails.  # noqa: E501
 
-        External Account Binding HMAC key (required for ACME account bootstrap on target creation) Not persisted after bootstrap  # noqa: E501
+        External Account Binding HMAC key Used once to register the ACME account when no account is stored. Cleared in the same write that stores the account (CLI create bootstrap, or the first issuance on a target created without it, e.g. from the Gateway Console).  # noqa: E501
 
         :return: The eab_hmac_key of this GoogleTrustTargetDetails.  # noqa: E501
         :rtype: str
@@ -404,7 +404,7 @@ class GoogleTrustTargetDetails(object):
     def eab_hmac_key(self, eab_hmac_key):
         """Sets the eab_hmac_key of this GoogleTrustTargetDetails.
 
-        External Account Binding HMAC key (required for ACME account bootstrap on target creation) Not persisted after bootstrap  # noqa: E501
+        External Account Binding HMAC key Used once to register the ACME account when no account is stored. Cleared in the same write that stores the account (CLI create bootstrap, or the first issuance on a target created without it, e.g. from the Gateway Console).  # noqa: E501
 
         :param eab_hmac_key: The eab_hmac_key of this GoogleTrustTargetDetails.  # noqa: E501
         :type: str
@@ -416,7 +416,7 @@ class GoogleTrustTargetDetails(object):
     def eab_key_id(self):
         """Gets the eab_key_id of this GoogleTrustTargetDetails.  # noqa: E501
 
-        External Account Binding key identifier (required for ACME account bootstrap on target creation) Not persisted after bootstrap  # noqa: E501
+        External Account Binding key identifier Used once to register the ACME account when no account is stored. Cleared in the same write that stores the account (CLI create bootstrap, or the first issuance on a target created without it, e.g. from the Gateway Console).  # noqa: E501
 
         :return: The eab_key_id of this GoogleTrustTargetDetails.  # noqa: E501
         :rtype: str
@@ -427,7 +427,7 @@ class GoogleTrustTargetDetails(object):
     def eab_key_id(self, eab_key_id):
         """Sets the eab_key_id of this GoogleTrustTargetDetails.
 
-        External Account Binding key identifier (required for ACME account bootstrap on target creation) Not persisted after bootstrap  # noqa: E501
+        External Account Binding key identifier Used once to register the ACME account when no account is stored. Cleared in the same write that stores the account (CLI create bootstrap, or the first issuance on a target created without it, e.g. from the Gateway Console).  # noqa: E501
 
         :param eab_key_id: The eab_key_id of this GoogleTrustTargetDetails.  # noqa: E501
         :type: str

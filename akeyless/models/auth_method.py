@@ -53,6 +53,7 @@ class AuthMethod(object):
         'is_approved': 'bool',
         'modification_date': 'datetime',
         'owner': 'str',
+        'tags': 'list[str]',
         'uid_expiration_events': 'list[UidExpirationEvent]'
     }
 
@@ -76,10 +77,11 @@ class AuthMethod(object):
         'is_approved': 'is_approved',
         'modification_date': 'modification_date',
         'owner': 'owner',
+        'tags': 'tags',
         'uid_expiration_events': 'uid_expiration_events'
     }
 
-    def __init__(self, access_date=None, access_date_display=None, access_info=None, account_id=None, associated_gw_ids=None, auth_method_access_id=None, auth_method_additional_data=None, auth_method_id=None, auth_method_name=None, auth_method_roles_assoc=None, bookmark_login_url_template=None, client_permissions=None, creation_date=None, delete_protection=None, description=None, expiration_events=None, is_approved=None, modification_date=None, owner=None, uid_expiration_events=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_date=None, access_date_display=None, access_info=None, account_id=None, associated_gw_ids=None, auth_method_access_id=None, auth_method_additional_data=None, auth_method_id=None, auth_method_name=None, auth_method_roles_assoc=None, bookmark_login_url_template=None, client_permissions=None, creation_date=None, delete_protection=None, description=None, expiration_events=None, is_approved=None, modification_date=None, owner=None, tags=None, uid_expiration_events=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethod - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -104,6 +106,7 @@ class AuthMethod(object):
         self._is_approved = None
         self._modification_date = None
         self._owner = None
+        self._tags = None
         self._uid_expiration_events = None
         self.discriminator = None
 
@@ -145,6 +148,8 @@ class AuthMethod(object):
             self.modification_date = modification_date
         if owner is not None:
             self.owner = owner
+        if tags is not None:
+            self.tags = tags
         if uid_expiration_events is not None:
             self.uid_expiration_events = uid_expiration_events
 
@@ -548,6 +553,27 @@ class AuthMethod(object):
         """
 
         self._owner = owner
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethod.  # noqa: E501
+
+
+        :return: The tags of this AuthMethod.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethod.
+
+
+        :param tags: The tags of this AuthMethod.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def uid_expiration_events(self):

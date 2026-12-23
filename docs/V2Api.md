@@ -10,8 +10,34 @@ Method | HTTP request | Description
 [**account_custom_field_list**](V2Api.md#account_custom_field_list) | **POST** /account-custom-field-list | List all account custom fields.
 [**account_custom_field_update**](V2Api.md#account_custom_field_update) | **POST** /account-custom-field-update | Update a custom field.
 [**ai_connector_add**](V2Api.md#ai_connector_add) | **POST** /ai-connector-add | 
+[**ai_connector_add_aws**](V2Api.md#ai_connector_add_aws) | **POST** /ai-connector-add-aws | 
+[**ai_connector_add_azure**](V2Api.md#ai_connector_add_azure) | **POST** /ai-connector-add-azure | 
+[**ai_connector_add_cassandra**](V2Api.md#ai_connector_add_cassandra) | **POST** /ai-connector-add-cassandra | 
+[**ai_connector_add_custom**](V2Api.md#ai_connector_add_custom) | **POST** /ai-connector-add-custom | 
+[**ai_connector_add_custom_bearer_token**](V2Api.md#ai_connector_add_custom_bearer_token) | **POST** /ai-connector-add-custom-bearer-token | 
+[**ai_connector_add_custom_o_auth_auth_code**](V2Api.md#ai_connector_add_custom_o_auth_auth_code) | **POST** /ai-connector-add-custom-oauth-authorization-code | 
+[**ai_connector_add_custom_o_auth_client_creds**](V2Api.md#ai_connector_add_custom_o_auth_client_creds) | **POST** /ai-connector-add-custom-oauth-client-credentials | 
+[**ai_connector_add_eks**](V2Api.md#ai_connector_add_eks) | **POST** /ai-connector-add-eks | 
+[**ai_connector_add_gcp**](V2Api.md#ai_connector_add_gcp) | **POST** /ai-connector-add-gcp | 
+[**ai_connector_add_github**](V2Api.md#ai_connector_add_github) | **POST** /ai-connector-add-github | 
+[**ai_connector_add_gke**](V2Api.md#ai_connector_add_gke) | **POST** /ai-connector-add-gke | 
+[**ai_connector_add_hana_db**](V2Api.md#ai_connector_add_hana_db) | **POST** /ai-connector-add-hanadb | 
+[**ai_connector_add_k8s**](V2Api.md#ai_connector_add_k8s) | **POST** /ai-connector-add-k8s | 
+[**ai_connector_add_ldap**](V2Api.md#ai_connector_add_ldap) | **POST** /ai-connector-add-ldap | 
+[**ai_connector_add_linked**](V2Api.md#ai_connector_add_linked) | **POST** /ai-connector-add-linked | 
+[**ai_connector_add_mongo_db**](V2Api.md#ai_connector_add_mongo_db) | **POST** /ai-connector-add-mongodb | 
+[**ai_connector_add_ms_sql**](V2Api.md#ai_connector_add_ms_sql) | **POST** /ai-connector-add-mssql | 
+[**ai_connector_add_my_sql**](V2Api.md#ai_connector_add_my_sql) | **POST** /ai-connector-add-mysql | 
+[**ai_connector_add_oracle**](V2Api.md#ai_connector_add_oracle) | **POST** /ai-connector-add-oracle | 
+[**ai_connector_add_postgre_sql**](V2Api.md#ai_connector_add_postgre_sql) | **POST** /ai-connector-add-postgresql | 
+[**ai_connector_add_redis**](V2Api.md#ai_connector_add_redis) | **POST** /ai-connector-add-redis | 
+[**ai_connector_add_redshift**](V2Api.md#ai_connector_add_redshift) | **POST** /ai-connector-add-redshift | 
+[**ai_connector_add_snowflake**](V2Api.md#ai_connector_add_snowflake) | **POST** /ai-connector-add-snowflake | 
+[**ai_connector_add_ssh**](V2Api.md#ai_connector_add_ssh) | **POST** /ai-connector-add-ssh | 
+[**ai_connector_add_windows**](V2Api.md#ai_connector_add_windows) | **POST** /ai-connector-add-windows | 
 [**ai_connector_list**](V2Api.md#ai_connector_list) | **POST** /ai-connector-list | 
 [**ai_connector_remove**](V2Api.md#ai_connector_remove) | **POST** /ai-connector-remove | 
+[**ai_connector_update_tools**](V2Api.md#ai_connector_update_tools) | **POST** /ai-connector-update-tools | 
 [**alias_details**](V2Api.md#alias_details) | **POST** /alias-details | 
 [**assoc_role_auth_method**](V2Api.md#assoc_role_auth_method) | **POST** /assoc-role-am | 
 [**assoc_target_item**](V2Api.md#assoc_target_item) | **POST** /assoc-target-item | 
@@ -53,6 +79,33 @@ Method | HTTP request | Description
 [**certificate_discovery**](V2Api.md#certificate_discovery) | **POST** /certificate-discovery | 
 [**change_admin_account_password**](V2Api.md#change_admin_account_password) | **POST** /change-admin-account-password | 
 [**client_event**](V2Api.md#client_event) | **POST** /client-event | 
+[**clm_acme_account_deactivate**](V2Api.md#clm_acme_account_deactivate) | **POST** /clm-acme-account-deactivate | 
+[**clm_acme_account_list**](V2Api.md#clm_acme_account_list) | **POST** /clm-acme-account-list | 
+[**clm_acme_eab_generate**](V2Api.md#clm_acme_eab_generate) | **POST** /clm-acme-eab-generate | 
+[**clm_create_certificate**](V2Api.md#clm_create_certificate) | **POST** /clm-create-certificate | 
+[**clm_create_chain_of_trust**](V2Api.md#clm_create_chain_of_trust) | **POST** /clm-create-chain-of-trust | 
+[**clm_create_csr**](V2Api.md#clm_create_csr) | **POST** /clm-create-csr | 
+[**clm_create_external_ca_issuer**](V2Api.md#clm_create_external_ca_issuer) | **POST** /clm-create-external-ca-issuer | 
+[**clm_create_intermediate_ca_issuer**](V2Api.md#clm_create_intermediate_ca_issuer) | **POST** /clm-create-intermediate-ca-issuer | 
+[**clm_create_root_ca_issuer**](V2Api.md#clm_create_root_ca_issuer) | **POST** /clm-create-root-ca-issuer | 
+[**clm_create_signer_key**](V2Api.md#clm_create_signer_key) | **POST** /clm-create-signer-key | 
+[**clm_delete_certificate**](V2Api.md#clm_delete_certificate) | **POST** /clm-delete-certificate | 
+[**clm_delete_issuer**](V2Api.md#clm_delete_issuer) | **POST** /clm-delete-issuer | 
+[**clm_discover_run**](V2Api.md#clm_discover_run) | **POST** /clm-discover-run | 
+[**clm_discover_schedule**](V2Api.md#clm_discover_schedule) | **POST** /clm-discover-schedule | 
+[**clm_get_certificate**](V2Api.md#clm_get_certificate) | **POST** /clm-get-certificate | 
+[**clm_get_issuer**](V2Api.md#clm_get_issuer) | **POST** /clm-get-issuer | 
+[**clm_import_certificate**](V2Api.md#clm_import_certificate) | **POST** /clm-import-certificate | 
+[**clm_link_issuer**](V2Api.md#clm_link_issuer) | **POST** /clm-link-issuer | 
+[**clm_list_certificate**](V2Api.md#clm_list_certificate) | **POST** /clm-list-certificate | 
+[**clm_list_issuer**](V2Api.md#clm_list_issuer) | **POST** /clm-list-issuer | 
+[**clm_provision_target**](V2Api.md#clm_provision_target) | **POST** /clm-provision-target | 
+[**clm_renew_certificate**](V2Api.md#clm_renew_certificate) | **POST** /clm-renew-certificate | 
+[**clm_revoke_certificate**](V2Api.md#clm_revoke_certificate) | **POST** /clm-revoke-certificate | 
+[**clm_update_certificate**](V2Api.md#clm_update_certificate) | **POST** /clm-update-certificate | 
+[**clm_update_external_ca_issuer**](V2Api.md#clm_update_external_ca_issuer) | **POST** /clm-update-external-ca-issuer | 
+[**clm_update_intermediate_ca_issuer**](V2Api.md#clm_update_intermediate_ca_issuer) | **POST** /clm-update-intermediate-ca-issuer | 
+[**clm_update_root_ca_issuer**](V2Api.md#clm_update_root_ca_issuer) | **POST** /clm-update-root-ca-issuer | 
 [**configure**](V2Api.md#configure) | **POST** /configure | 
 [**connect**](V2Api.md#connect) | **POST** /connect | 
 [**create_artifactory_target**](V2Api.md#create_artifactory_target) | **POST** /create-artifactory-target | 
@@ -999,6 +1052,8 @@ No authorization required
 
 
 
+[Deprecated: Use ai-connector-add-<type> command]
+
 ### Example
 
 ```python
@@ -1032,6 +1087,1506 @@ with akeyless.ApiClient() as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **ai_connector_add** | [**AiConnectorAdd**](AiConnectorAdd.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_aws**
+> AIConnectorOutput ai_connector_add_aws(ai_connector_add_aws)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_aws = akeyless.AiConnectorAddAws() # AiConnectorAddAws | 
+
+    try:
+        api_response = api_instance.ai_connector_add_aws(ai_connector_add_aws)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_aws: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_aws** | [**AiConnectorAddAws**](AiConnectorAddAws.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_azure**
+> AIConnectorOutput ai_connector_add_azure(ai_connector_add_azure)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_azure = akeyless.AiConnectorAddAzure() # AiConnectorAddAzure | 
+
+    try:
+        api_response = api_instance.ai_connector_add_azure(ai_connector_add_azure)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_azure: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_azure** | [**AiConnectorAddAzure**](AiConnectorAddAzure.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_cassandra**
+> AIConnectorOutput ai_connector_add_cassandra(ai_connector_add_cassandra)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_cassandra = akeyless.AiConnectorAddCassandra() # AiConnectorAddCassandra | 
+
+    try:
+        api_response = api_instance.ai_connector_add_cassandra(ai_connector_add_cassandra)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_cassandra: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_cassandra** | [**AiConnectorAddCassandra**](AiConnectorAddCassandra.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_custom**
+> AIConnectorOutput ai_connector_add_custom(ai_connector_add_custom)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_custom = akeyless.AiConnectorAddCustom() # AiConnectorAddCustom | 
+
+    try:
+        api_response = api_instance.ai_connector_add_custom(ai_connector_add_custom)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_custom: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_custom** | [**AiConnectorAddCustom**](AiConnectorAddCustom.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_custom_bearer_token**
+> CreateSecretOutput ai_connector_add_custom_bearer_token(ai_connector_add_custom_bearer_token)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_custom_bearer_token = akeyless.AiConnectorAddCustomBearerToken() # AiConnectorAddCustomBearerToken | 
+
+    try:
+        api_response = api_instance.ai_connector_add_custom_bearer_token(ai_connector_add_custom_bearer_token)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_custom_bearer_token: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_custom_bearer_token** | [**AiConnectorAddCustomBearerToken**](AiConnectorAddCustomBearerToken.md)|  | 
+
+### Return type
+
+[**CreateSecretOutput**](CreateSecretOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_custom_o_auth_auth_code**
+> CreateSecretOutput ai_connector_add_custom_o_auth_auth_code(ai_connector_add_custom_o_auth_auth_code)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_custom_o_auth_auth_code = akeyless.AiConnectorAddCustomOAuthAuthCode() # AiConnectorAddCustomOAuthAuthCode | 
+
+    try:
+        api_response = api_instance.ai_connector_add_custom_o_auth_auth_code(ai_connector_add_custom_o_auth_auth_code)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_custom_o_auth_auth_code: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_custom_o_auth_auth_code** | [**AiConnectorAddCustomOAuthAuthCode**](AiConnectorAddCustomOAuthAuthCode.md)|  | 
+
+### Return type
+
+[**CreateSecretOutput**](CreateSecretOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_custom_o_auth_client_creds**
+> CreateSecretOutput ai_connector_add_custom_o_auth_client_creds(ai_connector_add_custom_o_auth_client_creds)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_custom_o_auth_client_creds = akeyless.AiConnectorAddCustomOAuthClientCreds() # AiConnectorAddCustomOAuthClientCreds | 
+
+    try:
+        api_response = api_instance.ai_connector_add_custom_o_auth_client_creds(ai_connector_add_custom_o_auth_client_creds)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_custom_o_auth_client_creds: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_custom_o_auth_client_creds** | [**AiConnectorAddCustomOAuthClientCreds**](AiConnectorAddCustomOAuthClientCreds.md)|  | 
+
+### Return type
+
+[**CreateSecretOutput**](CreateSecretOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_eks**
+> AIConnectorOutput ai_connector_add_eks(ai_connector_add_eks)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_eks = akeyless.AiConnectorAddEks() # AiConnectorAddEks | 
+
+    try:
+        api_response = api_instance.ai_connector_add_eks(ai_connector_add_eks)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_eks: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_eks** | [**AiConnectorAddEks**](AiConnectorAddEks.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_gcp**
+> AIConnectorOutput ai_connector_add_gcp(ai_connector_add_gcp)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_gcp = akeyless.AiConnectorAddGcp() # AiConnectorAddGcp | 
+
+    try:
+        api_response = api_instance.ai_connector_add_gcp(ai_connector_add_gcp)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_gcp: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_gcp** | [**AiConnectorAddGcp**](AiConnectorAddGcp.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_github**
+> AIConnectorOutput ai_connector_add_github(ai_connector_add_github)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_github = akeyless.AiConnectorAddGithub() # AiConnectorAddGithub | 
+
+    try:
+        api_response = api_instance.ai_connector_add_github(ai_connector_add_github)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_github: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_github** | [**AiConnectorAddGithub**](AiConnectorAddGithub.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_gke**
+> AIConnectorOutput ai_connector_add_gke(ai_connector_add_gke)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_gke = akeyless.AiConnectorAddGke() # AiConnectorAddGke | 
+
+    try:
+        api_response = api_instance.ai_connector_add_gke(ai_connector_add_gke)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_gke: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_gke** | [**AiConnectorAddGke**](AiConnectorAddGke.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_hana_db**
+> AIConnectorOutput ai_connector_add_hana_db(ai_connector_add_hana_db)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_hana_db = akeyless.AiConnectorAddHanaDb() # AiConnectorAddHanaDb | 
+
+    try:
+        api_response = api_instance.ai_connector_add_hana_db(ai_connector_add_hana_db)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_hana_db: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_hana_db** | [**AiConnectorAddHanaDb**](AiConnectorAddHanaDb.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_k8s**
+> AIConnectorOutput ai_connector_add_k8s(ai_connector_add_k8s)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_k8s = akeyless.AiConnectorAddK8s() # AiConnectorAddK8s | 
+
+    try:
+        api_response = api_instance.ai_connector_add_k8s(ai_connector_add_k8s)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_k8s: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_k8s** | [**AiConnectorAddK8s**](AiConnectorAddK8s.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_ldap**
+> AIConnectorOutput ai_connector_add_ldap(ai_connector_add_ldap)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_ldap = akeyless.AiConnectorAddLdap() # AiConnectorAddLdap | 
+
+    try:
+        api_response = api_instance.ai_connector_add_ldap(ai_connector_add_ldap)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_ldap: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_ldap** | [**AiConnectorAddLdap**](AiConnectorAddLdap.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_linked**
+> AIConnectorOutput ai_connector_add_linked(ai_connector_add_linked)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_linked = akeyless.AiConnectorAddLinked() # AiConnectorAddLinked | 
+
+    try:
+        api_response = api_instance.ai_connector_add_linked(ai_connector_add_linked)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_linked: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_linked** | [**AiConnectorAddLinked**](AiConnectorAddLinked.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_mongo_db**
+> AIConnectorOutput ai_connector_add_mongo_db(ai_connector_add_mongo_db)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_mongo_db = akeyless.AiConnectorAddMongoDb() # AiConnectorAddMongoDb | 
+
+    try:
+        api_response = api_instance.ai_connector_add_mongo_db(ai_connector_add_mongo_db)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_mongo_db: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_mongo_db** | [**AiConnectorAddMongoDb**](AiConnectorAddMongoDb.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_ms_sql**
+> AIConnectorOutput ai_connector_add_ms_sql(ai_connector_add_ms_sql)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_ms_sql = akeyless.AiConnectorAddMsSql() # AiConnectorAddMsSql | 
+
+    try:
+        api_response = api_instance.ai_connector_add_ms_sql(ai_connector_add_ms_sql)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_ms_sql: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_ms_sql** | [**AiConnectorAddMsSql**](AiConnectorAddMsSql.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_my_sql**
+> AIConnectorOutput ai_connector_add_my_sql(ai_connector_add_my_sql)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_my_sql = akeyless.AiConnectorAddMySql() # AiConnectorAddMySql | 
+
+    try:
+        api_response = api_instance.ai_connector_add_my_sql(ai_connector_add_my_sql)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_my_sql: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_my_sql** | [**AiConnectorAddMySql**](AiConnectorAddMySql.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_oracle**
+> AIConnectorOutput ai_connector_add_oracle(ai_connector_add_oracle)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_oracle = akeyless.AiConnectorAddOracle() # AiConnectorAddOracle | 
+
+    try:
+        api_response = api_instance.ai_connector_add_oracle(ai_connector_add_oracle)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_oracle: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_oracle** | [**AiConnectorAddOracle**](AiConnectorAddOracle.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_postgre_sql**
+> AIConnectorOutput ai_connector_add_postgre_sql(ai_connector_add_postgre_sql)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_postgre_sql = akeyless.AiConnectorAddPostgreSql() # AiConnectorAddPostgreSql | 
+
+    try:
+        api_response = api_instance.ai_connector_add_postgre_sql(ai_connector_add_postgre_sql)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_postgre_sql: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_postgre_sql** | [**AiConnectorAddPostgreSql**](AiConnectorAddPostgreSql.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_redis**
+> AIConnectorOutput ai_connector_add_redis(ai_connector_add_redis)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_redis = akeyless.AiConnectorAddRedis() # AiConnectorAddRedis | 
+
+    try:
+        api_response = api_instance.ai_connector_add_redis(ai_connector_add_redis)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_redis: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_redis** | [**AiConnectorAddRedis**](AiConnectorAddRedis.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_redshift**
+> AIConnectorOutput ai_connector_add_redshift(ai_connector_add_redshift)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_redshift = akeyless.AiConnectorAddRedshift() # AiConnectorAddRedshift | 
+
+    try:
+        api_response = api_instance.ai_connector_add_redshift(ai_connector_add_redshift)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_redshift: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_redshift** | [**AiConnectorAddRedshift**](AiConnectorAddRedshift.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_snowflake**
+> AIConnectorOutput ai_connector_add_snowflake(ai_connector_add_snowflake)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_snowflake = akeyless.AiConnectorAddSnowflake() # AiConnectorAddSnowflake | 
+
+    try:
+        api_response = api_instance.ai_connector_add_snowflake(ai_connector_add_snowflake)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_snowflake: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_snowflake** | [**AiConnectorAddSnowflake**](AiConnectorAddSnowflake.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_ssh**
+> AIConnectorOutput ai_connector_add_ssh(ai_connector_add_ssh)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_ssh = akeyless.AiConnectorAddSsh() # AiConnectorAddSsh | 
+
+    try:
+        api_response = api_instance.ai_connector_add_ssh(ai_connector_add_ssh)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_ssh: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_ssh** | [**AiConnectorAddSsh**](AiConnectorAddSsh.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_add_windows**
+> AIConnectorOutput ai_connector_add_windows(ai_connector_add_windows)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_add_windows = akeyless.AiConnectorAddWindows() # AiConnectorAddWindows | 
+
+    try:
+        api_response = api_instance.ai_connector_add_windows(ai_connector_add_windows)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_add_windows: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_add_windows** | [**AiConnectorAddWindows**](AiConnectorAddWindows.md)|  | 
 
 ### Return type
 
@@ -1152,6 +2707,66 @@ with akeyless.ApiClient() as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **ai_connector_remove** | [**AiConnectorRemove**](AiConnectorRemove.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** |  |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ai_connector_update_tools**
+> AIConnectorOutput ai_connector_update_tools(ai_connector_update_tools)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    ai_connector_update_tools = akeyless.AiConnectorUpdateTools() # AiConnectorUpdateTools | 
+
+    try:
+        api_response = api_instance.ai_connector_update_tools(ai_connector_update_tools)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->ai_connector_update_tools: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **ai_connector_update_tools** | [**AiConnectorUpdateTools**](AiConnectorUpdateTools.md)|  | 
 
 ### Return type
 
@@ -3635,6 +5250,1626 @@ No authorization required
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **clm_acme_account_deactivate**
+> object clm_acme_account_deactivate(clm_acme_account_deactivate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_acme_account_deactivate = akeyless.ClmAcmeAccountDeactivate() # ClmAcmeAccountDeactivate | 
+
+    try:
+        api_response = api_instance.clm_acme_account_deactivate(clm_acme_account_deactivate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_acme_account_deactivate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_acme_account_deactivate** | [**ClmAcmeAccountDeactivate**](ClmAcmeAccountDeactivate.md)|  | 
+
+### Return type
+
+**object**
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmAcmeAccountDeactivateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_acme_account_list**
+> ClmAcmeAccountListOutput clm_acme_account_list(clm_acme_account_list)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_acme_account_list = akeyless.ClmAcmeAccountList() # ClmAcmeAccountList | 
+
+    try:
+        api_response = api_instance.clm_acme_account_list(clm_acme_account_list)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_acme_account_list: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_acme_account_list** | [**ClmAcmeAccountList**](ClmAcmeAccountList.md)|  | 
+
+### Return type
+
+[**ClmAcmeAccountListOutput**](ClmAcmeAccountListOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmAcmeAccountListResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_acme_eab_generate**
+> ClmAcmeEabGenerateOutput clm_acme_eab_generate(clm_acme_eab_generate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_acme_eab_generate = akeyless.ClmAcmeEabGenerate() # ClmAcmeEabGenerate | 
+
+    try:
+        api_response = api_instance.clm_acme_eab_generate(clm_acme_eab_generate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_acme_eab_generate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_acme_eab_generate** | [**ClmAcmeEabGenerate**](ClmAcmeEabGenerate.md)|  | 
+
+### Return type
+
+[**ClmAcmeEabGenerateOutput**](ClmAcmeEabGenerateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmAcmeEabGenerateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_certificate**
+> ClmCreateCertificateOutput clm_create_certificate(clm_create_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_certificate = akeyless.ClmCreateCertificate() # ClmCreateCertificate | 
+
+    try:
+        api_response = api_instance.clm_create_certificate(clm_create_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_certificate** | [**ClmCreateCertificate**](ClmCreateCertificate.md)|  | 
+
+### Return type
+
+[**ClmCreateCertificateOutput**](ClmCreateCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_chain_of_trust**
+> ClmCreateChainOfTrustOutput clm_create_chain_of_trust(clm_create_chain_of_trust)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_chain_of_trust = akeyless.ClmCreateChainOfTrust() # ClmCreateChainOfTrust | 
+
+    try:
+        api_response = api_instance.clm_create_chain_of_trust(clm_create_chain_of_trust)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_chain_of_trust: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_chain_of_trust** | [**ClmCreateChainOfTrust**](ClmCreateChainOfTrust.md)|  | 
+
+### Return type
+
+[**ClmCreateChainOfTrustOutput**](ClmCreateChainOfTrustOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateChainOfTrustResponse wraps the response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_csr**
+> ClmCreateCsrOutput clm_create_csr(clm_create_csr)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_csr = akeyless.ClmCreateCsr() # ClmCreateCsr | 
+
+    try:
+        api_response = api_instance.clm_create_csr(clm_create_csr)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_csr: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_csr** | [**ClmCreateCsr**](ClmCreateCsr.md)|  | 
+
+### Return type
+
+[**ClmCreateCsrOutput**](ClmCreateCsrOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateCsrResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_external_ca_issuer**
+> ClmCreateIssuerOutput clm_create_external_ca_issuer(clm_create_external_ca_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_external_ca_issuer = akeyless.ClmCreateExternalCAIssuer() # ClmCreateExternalCAIssuer | 
+
+    try:
+        api_response = api_instance.clm_create_external_ca_issuer(clm_create_external_ca_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_external_ca_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_external_ca_issuer** | [**ClmCreateExternalCAIssuer**](ClmCreateExternalCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmCreateIssuerOutput**](ClmCreateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_intermediate_ca_issuer**
+> ClmCreateIntermediateOutput clm_create_intermediate_ca_issuer(clm_create_intermediate_ca_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_intermediate_ca_issuer = akeyless.ClmCreateIntermediateCAIssuer() # ClmCreateIntermediateCAIssuer | 
+
+    try:
+        api_response = api_instance.clm_create_intermediate_ca_issuer(clm_create_intermediate_ca_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_intermediate_ca_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_intermediate_ca_issuer** | [**ClmCreateIntermediateCAIssuer**](ClmCreateIntermediateCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmCreateIntermediateOutput**](ClmCreateIntermediateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateIntermediateCAIssuerResponse wraps the response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_root_ca_issuer**
+> ClmCreateIssuerOutput clm_create_root_ca_issuer(clm_create_root_ca_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_root_ca_issuer = akeyless.ClmCreateRootCAIssuer() # ClmCreateRootCAIssuer | 
+
+    try:
+        api_response = api_instance.clm_create_root_ca_issuer(clm_create_root_ca_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_root_ca_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_root_ca_issuer** | [**ClmCreateRootCAIssuer**](ClmCreateRootCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmCreateIssuerOutput**](ClmCreateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_create_signer_key**
+> ClmCreateSignerKeyOutput clm_create_signer_key(clm_create_signer_key)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_create_signer_key = akeyless.ClmCreateSignerKey() # ClmCreateSignerKey | 
+
+    try:
+        api_response = api_instance.clm_create_signer_key(clm_create_signer_key)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_create_signer_key: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_create_signer_key** | [**ClmCreateSignerKey**](ClmCreateSignerKey.md)|  | 
+
+### Return type
+
+[**ClmCreateSignerKeyOutput**](ClmCreateSignerKeyOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmCreateSignerKeyResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_delete_certificate**
+> DeleteItemOutput clm_delete_certificate(clm_delete_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_delete_certificate = akeyless.ClmDeleteCertificate() # ClmDeleteCertificate | 
+
+    try:
+        api_response = api_instance.clm_delete_certificate(clm_delete_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_delete_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_delete_certificate** | [**ClmDeleteCertificate**](ClmDeleteCertificate.md)|  | 
+
+### Return type
+
+[**DeleteItemOutput**](DeleteItemOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmDeleteCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_delete_issuer**
+> DeleteItemOutput clm_delete_issuer(clm_delete_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_delete_issuer = akeyless.ClmDeleteIssuer() # ClmDeleteIssuer | 
+
+    try:
+        api_response = api_instance.clm_delete_issuer(clm_delete_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_delete_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_delete_issuer** | [**ClmDeleteIssuer**](ClmDeleteIssuer.md)|  | 
+
+### Return type
+
+[**DeleteItemOutput**](DeleteItemOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmDeleteIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_discover_run**
+> ClmDiscoverRunOutput clm_discover_run(clm_discover_run)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_discover_run = akeyless.ClmDiscoverRun() # ClmDiscoverRun | 
+
+    try:
+        api_response = api_instance.clm_discover_run(clm_discover_run)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_discover_run: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_discover_run** | [**ClmDiscoverRun**](ClmDiscoverRun.md)|  | 
+
+### Return type
+
+[**ClmDiscoverRunOutput**](ClmDiscoverRunOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmDiscoverRunResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_discover_schedule**
+> ClmDiscoverScheduleOutput clm_discover_schedule(clm_discover_schedule)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_discover_schedule = akeyless.ClmDiscoverSchedule() # ClmDiscoverSchedule | 
+
+    try:
+        api_response = api_instance.clm_discover_schedule(clm_discover_schedule)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_discover_schedule: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_discover_schedule** | [**ClmDiscoverSchedule**](ClmDiscoverSchedule.md)|  | 
+
+### Return type
+
+[**ClmDiscoverScheduleOutput**](ClmDiscoverScheduleOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmDiscoverScheduleResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_get_certificate**
+> ClmGetCertificateOutput clm_get_certificate(clm_get_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_get_certificate = akeyless.ClmGetCertificate() # ClmGetCertificate | 
+
+    try:
+        api_response = api_instance.clm_get_certificate(clm_get_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_get_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_get_certificate** | [**ClmGetCertificate**](ClmGetCertificate.md)|  | 
+
+### Return type
+
+[**ClmGetCertificateOutput**](ClmGetCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmGetCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_get_issuer**
+> Item clm_get_issuer(clm_get_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_get_issuer = akeyless.ClmGetIssuer() # ClmGetIssuer | 
+
+    try:
+        api_response = api_instance.clm_get_issuer(clm_get_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_get_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_get_issuer** | [**ClmGetIssuer**](ClmGetIssuer.md)|  | 
+
+### Return type
+
+[**Item**](Item.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmGetIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_import_certificate**
+> ClmImportCertificateOutput clm_import_certificate(clm_import_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_import_certificate = akeyless.ClmImportCertificate() # ClmImportCertificate | 
+
+    try:
+        api_response = api_instance.clm_import_certificate(clm_import_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_import_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_import_certificate** | [**ClmImportCertificate**](ClmImportCertificate.md)|  | 
+
+### Return type
+
+[**ClmImportCertificateOutput**](ClmImportCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmImportCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_link_issuer**
+> ClmLinkIssuerOutput clm_link_issuer(clm_link_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_link_issuer = akeyless.ClmLinkIssuer() # ClmLinkIssuer | 
+
+    try:
+        api_response = api_instance.clm_link_issuer(clm_link_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_link_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_link_issuer** | [**ClmLinkIssuer**](ClmLinkIssuer.md)|  | 
+
+### Return type
+
+[**ClmLinkIssuerOutput**](ClmLinkIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmLinkIssuerResponse wraps the response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_list_certificate**
+> ListItemsInPathOutput clm_list_certificate(clm_list_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_list_certificate = akeyless.ClmListCertificate() # ClmListCertificate | 
+
+    try:
+        api_response = api_instance.clm_list_certificate(clm_list_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_list_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_list_certificate** | [**ClmListCertificate**](ClmListCertificate.md)|  | 
+
+### Return type
+
+[**ListItemsInPathOutput**](ListItemsInPathOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmListCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_list_issuer**
+> ListItemsInPathOutput clm_list_issuer(clm_list_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_list_issuer = akeyless.ClmListIssuer() # ClmListIssuer | 
+
+    try:
+        api_response = api_instance.clm_list_issuer(clm_list_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_list_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_list_issuer** | [**ClmListIssuer**](ClmListIssuer.md)|  | 
+
+### Return type
+
+[**ListItemsInPathOutput**](ListItemsInPathOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmListIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_provision_target**
+> CreateTargetItemAssocOutput clm_provision_target(clm_provision_target)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_provision_target = akeyless.ClmProvisionTarget() # ClmProvisionTarget | 
+
+    try:
+        api_response = api_instance.clm_provision_target(clm_provision_target)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_provision_target: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_provision_target** | [**ClmProvisionTarget**](ClmProvisionTarget.md)|  | 
+
+### Return type
+
+[**CreateTargetItemAssocOutput**](CreateTargetItemAssocOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmProvisionTargetResponse wraps response body. Linking returns the association ID, reprovision returns the provisioning result and --unlink returns an empty object. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_renew_certificate**
+> ClmRenewCertificateOutput clm_renew_certificate(clm_renew_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_renew_certificate = akeyless.ClmRenewCertificate() # ClmRenewCertificate | 
+
+    try:
+        api_response = api_instance.clm_renew_certificate(clm_renew_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_renew_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_renew_certificate** | [**ClmRenewCertificate**](ClmRenewCertificate.md)|  | 
+
+### Return type
+
+[**ClmRenewCertificateOutput**](ClmRenewCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmRenewCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_revoke_certificate**
+> object clm_revoke_certificate(clm_revoke_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_revoke_certificate = akeyless.ClmRevokeCertificate() # ClmRevokeCertificate | 
+
+    try:
+        api_response = api_instance.clm_revoke_certificate(clm_revoke_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_revoke_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_revoke_certificate** | [**ClmRevokeCertificate**](ClmRevokeCertificate.md)|  | 
+
+### Return type
+
+**object**
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmRevokeCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_update_certificate**
+> ClmUpdateCertificateOutput clm_update_certificate(clm_update_certificate)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_update_certificate = akeyless.ClmUpdateCertificate() # ClmUpdateCertificate | 
+
+    try:
+        api_response = api_instance.clm_update_certificate(clm_update_certificate)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_update_certificate: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_update_certificate** | [**ClmUpdateCertificate**](ClmUpdateCertificate.md)|  | 
+
+### Return type
+
+[**ClmUpdateCertificateOutput**](ClmUpdateCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmUpdateCertificateResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_update_external_ca_issuer**
+> ClmUpdateIssuerOutput clm_update_external_ca_issuer(clm_update_external_ca_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_update_external_ca_issuer = akeyless.ClmUpdateExternalCAIssuer() # ClmUpdateExternalCAIssuer | 
+
+    try:
+        api_response = api_instance.clm_update_external_ca_issuer(clm_update_external_ca_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_update_external_ca_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_update_external_ca_issuer** | [**ClmUpdateExternalCAIssuer**](ClmUpdateExternalCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmUpdateIssuerOutput**](ClmUpdateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmUpdateIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_update_intermediate_ca_issuer**
+> ClmUpdateIssuerOutput clm_update_intermediate_ca_issuer(clm_update_intermediate_ca_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_update_intermediate_ca_issuer = akeyless.ClmUpdateIntermediateCAIssuer() # ClmUpdateIntermediateCAIssuer | 
+
+    try:
+        api_response = api_instance.clm_update_intermediate_ca_issuer(clm_update_intermediate_ca_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_update_intermediate_ca_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_update_intermediate_ca_issuer** | [**ClmUpdateIntermediateCAIssuer**](ClmUpdateIntermediateCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmUpdateIssuerOutput**](ClmUpdateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmUpdateIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **clm_update_root_ca_issuer**
+> ClmUpdateIssuerOutput clm_update_root_ca_issuer(clm_update_root_ca_issuer)
+
+
+
+### Example
+
+```python
+from __future__ import print_function
+import time
+import akeyless
+from akeyless.rest import ApiException
+from pprint import pprint
+# Defining the host is optional and defaults to https://api.akeyless.io
+# See configuration.py for a list of all supported configuration parameters.
+configuration = akeyless.Configuration(
+    host = "https://api.akeyless.io"
+)
+
+
+# Enter a context with an instance of the API client
+with akeyless.ApiClient() as api_client:
+    # Create an instance of the API class
+    api_instance = akeyless.V2Api(api_client)
+    clm_update_root_ca_issuer = akeyless.ClmUpdateRootCAIssuer() # ClmUpdateRootCAIssuer | 
+
+    try:
+        api_response = api_instance.clm_update_root_ca_issuer(clm_update_root_ca_issuer)
+        pprint(api_response)
+    except ApiException as e:
+        print("Exception when calling V2Api->clm_update_root_ca_issuer: %s\n" % e)
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clm_update_root_ca_issuer** | [**ClmUpdateRootCAIssuer**](ClmUpdateRootCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmUpdateIssuerOutput**](ClmUpdateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | clmUpdateIssuerResponse wraps response body. |  -  |
+**0** | errorResponse wraps any error to return it as a JSON object with one \&quot;error\&quot; field. |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **configure**
 > ConfigureOutput configure(configure)
 
@@ -6040,6 +9275,8 @@ No authorization required
 
 
 
+[Deprecated: Use ai-connector-add-custom-bearer-token command]
+
 ### Example
 
 ```python
@@ -6100,6 +9337,8 @@ No authorization required
 
 
 
+[Deprecated: Use ai-connector-add-custom-oauth-authorization-code command]
+
 ### Example
 
 ```python
@@ -6159,6 +9398,8 @@ No authorization required
 > CreateSecretOutput create_mcp_secret_o_auth_client_creds(create_mcp_secret_o_auth_client_creds)
 
 
+
+[Deprecated: Use ai-connector-add-custom-oauth-client-credentials command]
 
 ### Example
 

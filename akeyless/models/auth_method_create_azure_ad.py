@@ -60,6 +60,7 @@ class AuthMethodCreateAzureAD(object):
         'name': 'str',
         'owner': 'str',
         'product_type': 'list[str]',
+        'tags': 'list[str]',
         'token': 'str',
         'uid_token': 'str',
         'unique_identifier': 'str'
@@ -92,12 +93,13 @@ class AuthMethodCreateAzureAD(object):
         'name': 'name',
         'owner': 'owner',
         'product_type': 'product-type',
+        'tags': 'tags',
         'token': 'token',
         'uid_token': 'uid-token',
         'unique_identifier': 'unique-identifier'
     }
 
-    def __init__(self, access_expires=0, allowed_client_type=None, audience='https://management.azure.com/', audit_logs_claims=None, bound_group_id=None, bound_ips=None, bound_providers=None, bound_resource_id=None, bound_resource_names=None, bound_resource_types=None, bound_rg_id=None, bound_spid=None, bound_sub_id=None, bound_tenant_id=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gw_bound_ips=None, issuer='https://sts.windows.net/---bound_tenant_id---', json=False, jwks_uri='https://login.microsoftonline.com/common/discovery/keys', jwt_ttl=0, name=None, owner=None, product_type=None, token=None, uid_token=None, unique_identifier=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, access_expires=0, allowed_client_type=None, audience='https://management.azure.com/', audit_logs_claims=None, bound_group_id=None, bound_ips=None, bound_providers=None, bound_resource_id=None, bound_resource_names=None, bound_resource_types=None, bound_rg_id=None, bound_spid=None, bound_sub_id=None, bound_tenant_id=None, delete_protection=None, description=None, expiration_event_in=None, force_sub_claims=None, gw_bound_ips=None, issuer='https://sts.windows.net/---bound_tenant_id---', json=False, jwks_uri='https://login.microsoftonline.com/common/discovery/keys', jwt_ttl=0, name=None, owner=None, product_type=None, tags=None, token=None, uid_token=None, unique_identifier=None, local_vars_configuration=None):  # noqa: E501
         """AuthMethodCreateAzureAD - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -129,6 +131,7 @@ class AuthMethodCreateAzureAD(object):
         self._name = None
         self._owner = None
         self._product_type = None
+        self._tags = None
         self._token = None
         self._uid_token = None
         self._unique_identifier = None
@@ -184,6 +187,8 @@ class AuthMethodCreateAzureAD(object):
             self.owner = owner
         if product_type is not None:
             self.product_type = product_type
+        if tags is not None:
+            self.tags = tags
         if token is not None:
             self.token = token
         if uid_token is not None:
@@ -792,6 +797,29 @@ class AuthMethodCreateAzureAD(object):
         """
 
         self._product_type = product_type
+
+    @property
+    def tags(self):
+        """Gets the tags of this AuthMethodCreateAzureAD.  # noqa: E501
+
+        Add tags attached to this object  # noqa: E501
+
+        :return: The tags of this AuthMethodCreateAzureAD.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        """Sets the tags of this AuthMethodCreateAzureAD.
+
+        Add tags attached to this object  # noqa: E501
+
+        :param tags: The tags of this AuthMethodCreateAzureAD.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._tags = tags
 
     @property
     def token(self):
